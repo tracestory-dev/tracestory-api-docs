@@ -1,27 +1,1656 @@
-openapi: "3.0.0"
-info:
-  version: 1.0.0
-  title: Swagger Petstore
-  description: Multi-file boilerplate for OpenAPI Specification.
-  license:
-    name: MIT
-  contact:
-    name: API Support
-    url: http://www.example.com/support
-    email: support@example.com
-servers:
-  - url: http://petstore.swagger.io/v1
-tags:
-  - name: pets
-paths:
-  /pets:
-    $ref: "./resources/pets.yaml"
-  /pets/{petId}:
-    $ref: "./resources/pet.yaml"
-components:
-  parameters:
-    $ref: "./parameters/_index.yaml"
-  schemas:
-    $ref: "./schemas/_index.yaml"
-  responses:
-    $ref: "./responses/_index.yaml"
+{
+  "openapi": "3.0.0",
+  "info": { "title": "Tracestory API", "contact": {}, "version": "1.0" },
+  "servers": [{ "url": "https://api-sandbox.tracestory.com", "variables": {} }],
+  "paths":
+    {
+      "/organizations":
+        {
+          "get":
+            {
+              "tags": ["Organizations"],
+              "summary": "Organizations: list",
+              "operationId": "Organizations:list",
+              "parameters":
+                [
+                  {
+                    "name": "page",
+                    "in": "query",
+                    "description": "",
+                    "required": true,
+                    "style": "form",
+                    "explode": true,
+                    "schema":
+                      { "type": "integer", "format": "int32", "example": 1 },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "collection":
+                                        {
+                                          "description": "Array of organizations",
+                                          "type": "array",
+                                        },
+                                      "totalDocs":
+                                        { "description": "", "type": "number" },
+                                      "limit":
+                                        { "description": "", "type": "number" },
+                                      "totalPages":
+                                        { "description": "", "type": "number" },
+                                      "page":
+                                        { "description": "", "type": "number" },
+                                      "pagingCounter":
+                                        { "description": "", "type": "number" },
+                                      "hasPrevPage":
+                                        { "description": "", "type": "number" },
+                                      "hasNextPage":
+                                        { "description": "", "type": "number" },
+                                      "prevPage":
+                                        { "description": "", "type": "number" },
+                                      "nextPage":
+                                        { "description": "", "type": "number" },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+              "deprecated": false,
+            },
+          "post":
+            {
+              "tags": ["Organizations"],
+              "summary": "Organizations: create",
+              "operationId": "Organizations:create",
+              "parameters":
+                [
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "requestBody":
+                {
+                  "description": "",
+                  "content":
+                    {
+                      "application/json":
+                        {
+                          "schema":
+                            {
+                              "title": "OrganizationscreateRequest",
+                              "required": [],
+                              "type": "object",
+                              "properties":
+                                {
+                                  "name": { "type": "string" },
+                                  "media":
+                                    {
+                                      "title": "Media",
+                                      "required": [],
+                                      "type": "object",
+                                      "properties":
+                                        {
+                                          "network": { "type": "string" },
+                                          "whatsapp": { "type": "string" },
+                                          "other": { "type": "string" },
+                                        },
+                                      "example":
+                                        {
+                                          "network": "https://google.com",
+                                          "whatsapp": "123123123",
+                                          "other": "https://google.com",
+                                        },
+                                    },
+                                  "data":
+                                    {
+                                      "title": "Data",
+                                      "required": [],
+                                      "type": "object",
+                                      "properties":
+                                        {
+                                          "description": { "type": "string" },
+                                          "image": { "type": "string" },
+                                          "nameFile1": { "type": "string" },
+                                          "nameFile2": { "type": "string" },
+                                          "nameFile3": { "type": "string" },
+                                          "file1": { "type": "string" },
+                                          "file2": { "type": "string" },
+                                          "file3": { "type": "string" },
+                                          "alert": { "type": "boolean" },
+                                        },
+                                      "example":
+                                        {
+                                          "description": "description",
+                                          "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                          "nameFile1": "file 1",
+                                          "nameFile2": "file 2",
+                                          "nameFile3": "file 3",
+                                          "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                          "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                          "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                          "alert": true,
+                                        },
+                                    },
+                                  "logoUrl": { "type": "string" },
+                                  "country": { "type": "string" },
+                                  "state": { "type": "string" },
+                                  "city": { "type": "string" },
+                                  "address": { "type": "string" },
+                                  "coordinates": { "type": "string" },
+                                },
+                              "example":
+                                {
+                                  "name": "name",
+                                  "media":
+                                    {
+                                      "network": "https://google.com",
+                                      "whatsapp": "123123123",
+                                      "other": "https://google.com",
+                                    },
+                                  "data":
+                                    {
+                                      "description": "description",
+                                      "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                      "nameFile1": "file 1",
+                                      "nameFile2": "file 2",
+                                      "nameFile3": "file 3",
+                                      "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                      "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                      "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                      "alert": true,
+                                    },
+                                  "logoUrl": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "country": "argentina",
+                                  "state": "cordoba",
+                                  "city": "rio cuardo",
+                                  "address": "mi*** 6**",
+                                  "coordinates": "-31.501897187263943, -64.29011238332932",
+                                  "__v": 0,
+                                },
+                            },
+                          "example":
+                            {
+                              "name": "name",
+                              "media":
+                                {
+                                  "network": "https://google.com",
+                                  "whatsapp": "123123123",
+                                  "other": "https://google.com",
+                                },
+                              "data":
+                                {
+                                  "description": "description",
+                                  "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "nameFile1": "file 1",
+                                  "nameFile2": "file 2",
+                                  "nameFile3": "file 3",
+                                  "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "alert": true,
+                                },
+                              "logoUrl": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                              "country": "argentina",
+                              "state": "cordoba",
+                              "city": "rio cuardo",
+                              "address": "mi*** 6**",
+                              "coordinates": "-31.501897187263943, -64.29011238332932",
+                            },
+                        },
+                    },
+                  "required": false,
+                },
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+        },
+      "/organization/{organizationId}":
+        {
+          "get":
+            {
+              "tags": ["Organizations"],
+              "summary": "Organizations: show",
+              "operationId": "Organizations:show",
+              "parameters":
+                [
+                  {
+                    "name": "organizationId",
+                    "in": "path",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "17d876180d2123660gbm9c86",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "collection":
+                                        {
+                                          "description": "list with an organization",
+                                          "type": "array",
+                                        },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+              "deprecated": false,
+            },
+        },
+      "/organizations/{organizationId}":
+        {
+          "put":
+            {
+              "tags": ["Organizations"],
+              "summary": "Organizations: update",
+              "operationId": "Organizations:update",
+              "parameters":
+                [
+                  {
+                    "name": "organizationId",
+                    "in": "path",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "17d876180d2123660gbm9c86",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "requestBody":
+                {
+                  "description": "",
+                  "content":
+                    {
+                      "application/json":
+                        {
+                          "schema":
+                            {
+                              "title": "OrganizationsupdateRequest",
+                              "required": [],
+                              "type": "object",
+                              "properties":
+                                {
+                                  "name": { "type": "string" },
+                                  "media": { "type": "object" },
+                                  "data": { "type": "object" },
+                                  "logoUrl": { "type": "string" },
+                                  "country": { "type": "string" },
+                                  "state": { "type": "string" },
+                                  "city": { "type": "string" },
+                                  "addres": { "type": "string" },
+                                  "coordinates": { "type": "string" },
+                                },
+                              "example":
+                                {
+                                  "description": "description",
+                                  "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "nameFile1": "file 1",
+                                  "nameFile2": "file 2",
+                                  "nameFile3": "file 3",
+                                  "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "alert": true,
+                                },
+                            },
+                          "example":
+                            {
+                              "name": "name updated",
+                              "media":
+                                {
+                                  "network": "https://google.com",
+                                  "whatsapp": "123123123",
+                                  "other": "https://google.com",
+                                },
+                              "data":
+                                {
+                                  "description": "description updated",
+                                  "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "nameFile1": "file 1",
+                                  "nameFile2": "file 2",
+                                  "nameFile3": "file 3",
+                                  "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                                  "alert": false,
+                                },
+                              "logoUrl": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                              "country": "argentina",
+                              "state": "cordoba",
+                              "city": "rio cuardo",
+                              "address": "mi*** 6**",
+                              "coordinates": "-31.501897187263943, -64.29011238332932",
+                            },
+                        },
+                    },
+                  "required": true,
+                },
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+          "delete":
+            {
+              "tags": ["Organizations"],
+              "summary": "Organizations: destroy",
+              "operationId": "Organizations:destroy",
+              "parameters":
+                [
+                  {
+                    "name": "organizationId",
+                    "in": "path",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "17d876180d2123660gbm9c86",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+        },
+      "/searchOrganizations":
+        {
+          "get":
+            {
+              "tags": ["Organizations"],
+              "summary": "Organizations: search",
+              "operationId": "Organizations:search",
+              "parameters":
+                [
+                  {
+                    "name": "search",
+                    "in": "query",
+                    "description": "",
+                    "required": false,
+                    "style": "form",
+                    "explode": true,
+                    "schema":
+                      { "type": "string", "example": "nameOfOrganization" },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "collection":
+                                        {
+                                          "description": "Array of organizations",
+                                          "type": "array",
+                                        },
+                                      "totalDocs":
+                                        { "description": "", "type": "number" },
+                                      "limit":
+                                        { "description": "", "type": "number" },
+                                      "totalPages":
+                                        { "description": "", "type": "number" },
+                                      "page":
+                                        { "description": "", "type": "number" },
+                                      "pagingCounter":
+                                        { "description": "", "type": "number" },
+                                      "hasPrevPage":
+                                        { "description": "", "type": "number" },
+                                      "hasNextPage":
+                                        { "description": "", "type": "number" },
+                                      "prevPage":
+                                        { "description": "", "type": "number" },
+                                      "nextPage":
+                                        { "description": "", "type": "number" },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+              "deprecated": false,
+            },
+        },
+      "/products":
+        {
+          "get":
+            {
+              "tags": ["Products"],
+              "summary": "Products: list",
+              "operationId": "Products:list",
+              "parameters":
+                [
+                  {
+                    "name": "page",
+                    "in": "query",
+                    "description": "",
+                    "required": true,
+                    "style": "form",
+                    "explode": true,
+                    "schema":
+                      { "type": "integer", "format": "int32", "example": 0 },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "collection":
+                                        {
+                                          "description": "Array of products",
+                                          "type": "array",
+                                        },
+                                      "totalDocs":
+                                        { "description": "", "type": "number" },
+                                      "limit":
+                                        { "description": "", "type": "number" },
+                                      "totalPages":
+                                        { "description": "", "type": "number" },
+                                      "page":
+                                        { "description": "", "type": "number" },
+                                      "pagingCounter":
+                                        { "description": "", "type": "number" },
+                                      "hasPrevPage":
+                                        { "description": "", "type": "number" },
+                                      "hasNextPage":
+                                        { "description": "", "type": "number" },
+                                      "prevPage":
+                                        { "description": "", "type": "number" },
+                                      "nextPage":
+                                        { "description": "", "type": "number" },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+              "deprecated": false,
+            },
+          "post":
+            {
+              "tags": ["Products"],
+              "summary": "Products: create",
+              "operationId": "Products:create",
+              "parameters":
+                [
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "requestBody":
+                {
+                  "description": "",
+                  "content":
+                    {
+                      "application/json":
+                        {
+                          "schema":
+                            {
+                              "title": "ProductscreateRequest",
+                              "required": ["productSchema", "organization"],
+                              "type": "object",
+                              "properties":
+                                {
+                                  "dataSchema":
+                                    {
+                                      "title": "DataSchema",
+                                      "required":
+                                        [
+                                          "name",
+                                          "imageUrl",
+                                          "videoUrl",
+                                          "subTitle",
+                                          "description",
+                                          "location",
+                                        ],
+                                      "type": "object",
+                                      "properties":
+                                        {
+                                          "name": { "type": "string" },
+                                          "imageUrl":
+                                            {
+                                              "type": "string",
+                                              "nullable": true,
+                                            },
+                                          "videoUrl":
+                                            {
+                                              "type": "string",
+                                              "nullable": true,
+                                            },
+                                          "subTitle": { "type": "string" },
+                                          "description": { "type": "string" },
+                                          "location":
+                                            {
+                                              "type": "string",
+                                              "nullable": true,
+                                            },
+                                        },
+                                      "example":
+                                        {
+                                          "name": "Lechuga",
+                                          "imageUrl": null,
+                                          "videoUrl": null,
+                                          "subTitle": "YERBA",
+                                          "description": "Yerba mate proveniente de La Rioja, hecha de forma natural.",
+                                          "location": null,
+                                        },
+                                    },
+                                  "productSchema": { "type": "string" },
+                                  "organization": { "type": "string" },
+                                  "parentProduct": { "type": "string" },
+                                },
+                              "example":
+                                {
+                                  "dataSchema":
+                                    {
+                                      "name": "Lechuga",
+                                      "imageUrl": null,
+                                      "videoUrl": null,
+                                      "subTitle": "YERBA",
+                                      "description": "Yerba mate proveniente de La Rioja, hecha de forma natural.",
+                                      "location": null,
+                                    },
+                                  "productSchema": "624b28369b22439a4c743669",
+                                  "organization": "17d876180d2123660gbm9c86",
+                                },
+                            },
+                          "example":
+                            {
+                              "dataSchema":
+                                {
+                                  "identifier": "Product Name",
+                                  "imageUrl": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/4bc07158-2193-495e-b5f4-a6030844a5cf/descarga.png",
+                                  "subTitle": "Sub title ",
+                                  "marca": "marca",
+                                  "linea": "linea",
+                                  "description": "<p>Description of product</p>",
+                                  "renspa": "identification of product",
+                                  "nameFile1": "file 1",
+                                  "File1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/acef5ebd-9f78-4abb-bf5f-31cf27f1f844/test%20%2819%29.pdf",
+                                  "nameFile2": "file 2",
+                                  "File2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/fbd12120-25a2-4c3e-8b8a-b20073996c23/test%20%2819%29.pdf",
+                                  "nameFile3": "file 3",
+                                  "File3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/a3347ad4-8ed7-49ca-a3c6-408f9729c08f/test%20%2819%29.pdf",
+                                },
+                              "productSchema": "628fefed965d001c7ee3ef12",
+                              "parentProduct": "62f47c15835c99f3f1dc4738",
+                              "organization": "62f41cedc086a793ce69b413",
+                            },
+                        },
+                    },
+                  "required": true,
+                },
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+        },
+      "/products/copy":
+        {
+          "post":
+            {
+              "tags": ["Products"],
+              "summary": "Products: Copy",
+              "operationId": "Products:Copy",
+              "parameters":
+                [
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "requestBody":
+                {
+                  "description": "",
+                  "content":
+                    {
+                      "application/json":
+                        {
+                          "schema":
+                            {
+                              "title": "ProductsCopyRequest",
+                              "required": ["productId", "identifier"],
+                              "type": "object",
+                              "properties":
+                                {
+                                  "productId": { "type": "string" },
+                                  "identifier": { "type": "string" },
+                                },
+                              "example":
+                                {
+                                  "productId": "626078f379bf3d15d1bc2cc1",
+                                  "identifier": "2222222",
+                                },
+                            },
+                          "example":
+                            {
+                              "productId": "626078f379bf3d15d1bc2cc1",
+                              "identifier": "2222222",
+                            },
+                        },
+                    },
+                  "required": true,
+                },
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+        },
+      "/products/{productId}":
+        {
+          "get":
+            {
+              "tags": ["Products"],
+              "summary": "Products: show",
+              "operationId": "Products:show",
+              "parameters":
+                [
+                  {
+                    "name": "productIId",
+                    "in": "path",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "618ed8709d21fd660da99cd7",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "collection":
+                                        {
+                                          "description": "list with an organization",
+                                          "type": "array",
+                                        },
+                                      "totalDocs":
+                                        { "description": "", "type": "number" },
+                                      "limit":
+                                        { "description": "", "type": "number" },
+                                      "totalPages":
+                                        { "description": "", "type": "number" },
+                                      "page":
+                                        { "description": "", "type": "number" },
+                                      "pagingCounter":
+                                        { "description": "", "type": "number" },
+                                      "hasPrevPage":
+                                        { "description": "", "type": "number" },
+                                      "hasNextPage":
+                                        { "description": "", "type": "number" },
+                                      "prevPage":
+                                        { "description": "", "type": "number" },
+                                      "nextPage":
+                                        { "description": "", "type": "number" },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+              "deprecated": false,
+              "put":
+                {
+                  "tags": ["Products"],
+                  "summary": "Products: update",
+                  "operationId": "Products:update",
+                  "parameters":
+                    [
+                      {
+                        "name": "token",
+                        "in": "header",
+                        "description": "",
+                        "required": true,
+                        "style": "simple",
+                        "schema":
+                          {
+                            "type": "string",
+                            "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                          },
+                      },
+                      {
+                        "name": "productId",
+                        "in": "path",
+                        "description": "",
+                        "required": true,
+                        "style": "simple",
+                        "schema": { "type": "string" },
+                      },
+                    ],
+                  "requestBody":
+                    {
+                      "description": "",
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "title": "ProductsupdateRequest",
+                                  "required": [],
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "dataSchema": { "type": "object" },
+                                      "productSchema": { "type": "string" },
+                                      "parentProduct": { "type": "string" },
+                                      "organization": { "type": "string" },
+                                    },
+                                  "example":
+                                    { "dataSchema": { "image": "Tomate" } },
+                                },
+                              "example":
+                                {
+                                  "dataSchema":
+                                    {
+                                      "identifier": "Product Name Updated",
+                                      "imageUrl": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/4bc07158-2193-495e-b5f4-a6030844a5cf/descarga.png",
+                                      "subTitle": "Sub title ",
+                                      "marca": "marca updated",
+                                      "linea": "linea updated",
+                                      "description": "<p>Description of product</p>",
+                                      "renspa": "identification of product",
+                                      "nameFile1": "file 1",
+                                      "File1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/acef5ebd-9f78-4abb-bf5f-31cf27f1f844/test%20%2819%29.pdf",
+                                      "nameFile2": "file 2",
+                                      "File2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/fbd12120-25a2-4c3e-8b8a-b20073996c23/test%20%2819%29.pdf",
+                                      "nameFile3": "file 3",
+                                      "File3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/a3347ad4-8ed7-49ca-a3c6-408f9729c08f/test%20%2819%29.pdf",
+                                    },
+                                  "productSchema": "628fefed965d001c7ee3ef12",
+                                  "parentProduct": "62f47c15835c99f3f1dc4738",
+                                  "organization": "62f41cedc086a793ce69b413",
+                                },
+                            },
+                        },
+                      "required": true,
+                    },
+                  "responses": { "201": { "description": "", "headers": {} } },
+                  "deprecated": false,
+                },
+              "delete":
+                {
+                  "tags": ["Products"],
+                  "summary": "Products: destroy",
+                  "operationId": "Products:destroy",
+                  "parameters":
+                    [
+                      {
+                        "name": "token",
+                        "in": "header",
+                        "description": "",
+                        "required": true,
+                        "style": "simple",
+                        "schema":
+                          {
+                            "type": "string",
+                            "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                          },
+                      },
+                      {
+                        "name": "productId",
+                        "in": "path",
+                        "description": "",
+                        "required": true,
+                        "style": "simple",
+                        "schema": { "type": "string" },
+                      },
+                    ],
+                  "responses": { "201": { "description": "", "headers": {} } },
+                  "deprecated": false,
+                },
+            },
+        },
+      "/milestones":
+        {
+          "post":
+            {
+              "tags": ["Milestones"],
+              "summary": "Milestones: create",
+              "operationId": "Milestones:create",
+              "parameters":
+                [
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "requestBody":
+                {
+                  "description": "",
+                  "content":
+                    {
+                      "application/json":
+                        {
+                          "schema":
+                            {
+                              "title": "MilestonescreateRequest",
+                              "required":
+                                ["product", "organization", "milestoneSchema"],
+                              "type": "object",
+                              "properties":
+                                {
+                                  "product": { "type": "string" },
+                                  "organization": { "type": "string" },
+                                  "milestoneSchema": { "type": "string" },
+                                  "dataSchema":
+                                    {
+                                      "title": "DataSchema2",
+                                      "required": [''],
+                                      "type": "object",
+                                      "properties": {},
+                                      "example":
+                                        {
+                                          "ID": "identificador",
+                                          "sample": "muestra",
+                                          "certUrl": "certificador de analisis",
+                                          "hardSeeds": "semillas duras",
+                                          "deadSeeds": "semillas muertas",
+                                          "freshSeeds": "semillas frescas",
+                                          "occurred_at": "2022-01-13",
+                                          "firstCounting": "primer conteo",
+                                          "normalPlantlet": "plantulas normales",
+                                          "anomalousPlantlet": "plantulas anormales",
+                                        },
+                                    },
+                                },
+                              "example":
+                                {
+                                  "product": "618ed8709d21fd660da99cd7",
+                                  "organization": "17d876180d2123660gbm9c86",
+                                  "milestoneSchema": "114b28369b2243009c743667",
+                                  "dataSchema":
+                                    {
+                                      "ID": "identificador",
+                                      "sample": "muestra",
+                                      "certUrl": "certificador de analisis",
+                                      "hardSeeds": "semillas duras",
+                                      "deadSeeds": "semillas muertas",
+                                      "freshSeeds": "semillas frescas",
+                                      "occurred_at": "2022-01-13",
+                                      "firstCounting": "primer conteo",
+                                      "normalPlantlet": "plantulas normales",
+                                      "anomalousPlantlet": "plantulas anormales",
+                                    },
+                                },
+                            },
+                          "example":
+                            {
+                              "product": "618ed8709d21fd660da99cd7",
+                              "organization": "17d876180d2123660gbm9c86",
+                              "milestoneSchema": "114b28369b2243009c743667",
+                              "dataSchema":
+                                {
+                                  "ID": "identificador",
+                                  "sample": "muestra",
+                                  "certUrl": "certificador de analisis",
+                                  "hardSeeds": "semillas duras",
+                                  "deadSeeds": "semillas muertas",
+                                  "freshSeeds": "semillas frescas",
+                                  "occurred_at": "2022-01-13",
+                                  "firstCounting": "primer conteo",
+                                  "normalPlantlet": "plantulas normales",
+                                  "anomalousPlantlet": "plantulas anormales",
+                                },
+                            },
+                        },
+                    },
+                  "required": true,
+                },
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+          "get":
+            {
+              "tags": ["Milestones"],
+              "summary": "Milestones: list",
+              "operationId": "Milestones:list",
+              "parameters":
+                [
+                  {
+                    "name": "productId",
+                    "in": "query",
+                    "description": "",
+                    "required": true,
+                    "style": "form",
+                    "explode": true,
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "618ed8709d21fd660da99cd7",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "collection":
+                                        {
+                                          "description": "Array of milestones",
+                                          "type": "array",
+                                        },
+                                      "totalDocs":
+                                        { "description": "", "type": "number" },
+                                      "limit":
+                                        { "description": "", "type": "number" },
+                                      "totalPages":
+                                        { "description": "", "type": "number" },
+                                      "page":
+                                        { "description": "", "type": "number" },
+                                      "pagingCounter":
+                                        { "description": "", "type": "number" },
+                                      "hasPrevPage":
+                                        { "description": "", "type": "number" },
+                                      "hasNextPage":
+                                        { "description": "", "type": "number" },
+                                      "prevPage":
+                                        { "description": "", "type": "number" },
+                                      "nextPage":
+                                        { "description": "", "type": "number" },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+              "deprecated": false,
+            },
+        },
+      "/milestones/{milestoneId}":
+        {
+          "put":
+            {
+              "tags": ["Milestones"],
+              "summary": "Milestones: update",
+              "operationId": "Milestones:update",
+              "parameters":
+                [
+                  {
+                    "name": "milestoneId",
+                    "in": "path",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "6123d8180d21fd660da99c86",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "requestBody":
+                {
+                  "description": "",
+                  "content":
+                    {
+                      "application/json":
+                        {
+                          "schema":
+                            {
+                              "title": "MilestonesupdateRequest",
+                              "required": [''],
+                              "type": "object",
+                              "properties":
+                                {
+                                  "dataSchema":
+                                    {
+                                      "title": "DataSchema3",
+                                      "required": ["TEST"],
+                                      "type": "object",
+                                      "properties": {},
+                                    },
+                                },
+                              "example": { "dataSchema": {} },
+                            },
+                          "example":
+                            {
+                              "dataSchema":
+                                {
+                                  "sample": "muestra updated",
+                                  "certUrl": "certificador de analisis updated",
+                                  "hardSeeds": "semillas duras updated",
+                                },
+                            },
+                        },
+                    },
+                  "required": true,
+                },
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+          "delete":
+            {
+              "tags": ["Milestones"],
+              "summary": "Milestones: destroy",
+              "operationId": "Milestones:destroy",
+              "parameters":
+                [
+                  {
+                    "name": "milestoneId",
+                    "in": "path",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "6123d8180d21fd660da99c86",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+        },
+      "/insights":
+        {
+          "post":
+            {
+              "tags": ["insights"],
+              "summary": "insights: create",
+              "operationId": "insights:create",
+              "parameters":
+                [
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "requestBody":
+                {
+                  "description": "",
+                  "content":
+                    {
+                      "application/json":
+                        {
+                          "schema":
+                            {
+                              "title": "InsightscreateRequest",
+                              "required": ["name", "value", "product"],
+                              "type": "object",
+                              "properties":
+                                {
+                                  "name": { "type": "string" },
+                                  "value": { "type": "string" },
+                                  "product": { "type": "string" },
+                                },
+                            },
+                          "example":
+                            {
+                              "name": "Days of fermentation",
+                              "value": "30",
+                              "product": "62fe9ae8ed3008d231da2c81",
+                            },
+                        },
+                    },
+                  "required": true,
+                },
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+          "get":
+            {
+              "tags": ["insights"],
+              "summary": "insights: list",
+              "operationId": "insights:list",
+              "parameters":
+                [
+                  {
+                    "name": "productId",
+                    "in": "query",
+                    "description": "",
+                    "required": true,
+                    "style": "form",
+                    "explode": true,
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "618ed8709d21fd660da99cd7",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "Array":
+                                        {
+                                          "description": "list of maximum 3 elements",
+                                          "type": "array",
+                                        },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+              "deprecated": false,
+            },
+        },
+      "/insights/{insightId}":
+        {
+          "put":
+            {
+              "tags": ["insights"],
+              "summary": "insights: update",
+              "operationId": "insights:update",
+              "parameters":
+                [
+                  {
+                    "name": "insightsId",
+                    "in": "path",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "6123d8180d21fd660da99c86",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "requestBody":
+                {
+                  "description": "",
+                  "content":
+                    {
+                      "application/json":
+                        {
+                          "schema":
+                            {
+                              "title": "MilestonesupdateRequest",
+                              "required": [''],
+                              "type": "object",
+                              "properties":
+                                {
+                                  "name": { "type": "string" },
+                                  "value": { "type": "string" },
+                                  "product": { "type": "string" },
+                                },
+                            },
+                          "example":
+                            {
+                              "name": "Days of fermentation updated",
+                              "value": "15",
+                              "product": "62fe9ae8ed3008d231da2c81",
+                            },
+                        },
+                    },
+                  "required": true,
+                },
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+          "delete":
+            {
+              "tags": ["insights"],
+              "summary": "insights: destroy",
+              "operationId": "insights:destroy",
+              "parameters":
+                [
+                  {
+                    "name": "insightsId",
+                    "in": "path",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "6123d8180d21fd660da99c86",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses": { "201": { "description": "", "headers": {} } },
+              "deprecated": false,
+            },
+        },
+      "/productSchemas":
+        {
+          "get":
+            {
+              "tags": ["Products Schemas"],
+              "summary": "Products Schemas: list",
+              "operationId": "ProductsSchemas:list",
+              "parameters":
+                [
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "collection":
+                                        {
+                                          "description": "Array of productSchemas",
+                                          "type": "array",
+                                        },
+                                      "totalDocs":
+                                        { "description": "", "type": "number" },
+                                      "limit":
+                                        { "description": "", "type": "number" },
+                                      "totalPages":
+                                        { "description": "", "type": "number" },
+                                      "page":
+                                        { "description": "", "type": "number" },
+                                      "pagingCounter":
+                                        { "description": "", "type": "number" },
+                                      "hasPrevPage":
+                                        { "description": "", "type": "number" },
+                                      "hasNextPage":
+                                        { "description": "", "type": "number" },
+                                      "prevPage":
+                                        { "description": "", "type": "number" },
+                                      "nextPage":
+                                        { "description": "", "type": "number" },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+              "deprecated": false,
+            },
+        },
+      "/milestoneSchemas":
+        {
+          "get":
+            {
+              "tags": ["Milestones Schemas"],
+              "summary": "Milestones Schemas: list",
+              "operationId": "MilestonesSchemas:list",
+              "parameters":
+                [
+                  {
+                    "name": "productId",
+                    "in": "query",
+                    "description": "",
+                    "required": true,
+                    "style": "form",
+                    "explode": true,
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "61f0acf6bf816a342b7ce3c5",
+                      },
+                  },
+                  {
+                    "name": "token",
+                    "in": "header",
+                    "description": "",
+                    "required": true,
+                    "style": "simple",
+                    "schema":
+                      {
+                        "type": "string",
+                        "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU",
+                      },
+                  },
+                ],
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "collection":
+                                        {
+                                          "description": "Array of milestoneSchemas",
+                                          "type": "array",
+                                        },
+                                      "totalDocs":
+                                        { "description": "", "type": "number" },
+                                      "limit":
+                                        { "description": "", "type": "number" },
+                                      "totalPages":
+                                        { "description": "", "type": "number" },
+                                      "page":
+                                        { "description": "", "type": "number" },
+                                      "pagingCounter":
+                                        { "description": "", "type": "number" },
+                                      "hasPrevPage":
+                                        { "description": "", "type": "number" },
+                                      "hasNextPage":
+                                        { "description": "", "type": "number" },
+                                      "prevPage":
+                                        { "description": "", "type": "number" },
+                                      "nextPage":
+                                        { "description": "", "type": "number" },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+              "deprecated": false,
+            },
+        },
+    },
+  "tags":
+    [
+      { "name": "Organizations" },
+      { "name": "Products Schemas" },
+      { "name": "Products" },
+      { "name": "Milestones Schemas" },
+      { "name": "Milestones" },
+      { "name": "insights" },
+    ],
+  "components": {},
+}
