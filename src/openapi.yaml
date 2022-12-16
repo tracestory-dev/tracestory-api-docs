@@ -234,7 +234,32 @@
                     },
                   "required": false,
                 },
-              "responses": { "201": { "description": "", "headers": {} } },
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "_id":
+                                        {
+                                          "description": "Id of organizations",
+                                          "type": "string",
+                                        },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
               "deprecated": false,
             },
         },
@@ -723,7 +748,32 @@
                     },
                   "required": true,
                 },
-              "responses": { "201": { "description": "", "headers": {} } },
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "_id":
+                                        {
+                                          "description": "Id of organizations",
+                                          "type": "string",
+                                        },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
               "deprecated": false,
             },
         },
@@ -1019,7 +1069,7 @@
                                   "dataSchema":
                                     {
                                       "title": "DataSchema2",
-                                      "required": [''],
+                                      "required": [""],
                                       "type": "object",
                                       "properties": {},
                                       "example":
@@ -1080,7 +1130,34 @@
                     },
                   "required": true,
                 },
-              "responses": { "201": { "description": "", "headers": {} } },
+              "responses":
+                {
+                  {
+                    "200":
+                      {
+                        "description": "",
+                        "headers": {},
+                        "content":
+                          {
+                            "application/json":
+                              {
+                                "schema":
+                                  {
+                                    "type": "object",
+                                    "properties":
+                                      {
+                                        "_id":
+                                          {
+                                            "description": "Id of organizations",
+                                            "type": "string",
+                                          },
+                                      },
+                                  },
+                              },
+                          },
+                      },
+                  },
+                },
               "deprecated": false,
             },
           "get":
@@ -1207,7 +1284,7 @@
                           "schema":
                             {
                               "title": "MilestonesupdateRequest",
-                              "required": [''],
+                              "required": [""],
                               "type": "object",
                               "properties":
                                 {
@@ -1324,7 +1401,32 @@
                     },
                   "required": true,
                 },
-              "responses": { "201": { "description": "", "headers": {} } },
+              "responses":
+                {
+                  "200":
+                    {
+                      "description": "",
+                      "headers": {},
+                      "content":
+                        {
+                          "application/json":
+                            {
+                              "schema":
+                                {
+                                  "type": "object",
+                                  "properties":
+                                    {
+                                      "_id":
+                                        {
+                                          "description": "Id of organizations",
+                                          "type": "string",
+                                        },
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
               "deprecated": false,
             },
           "get":
@@ -1433,7 +1535,7 @@
                           "schema":
                             {
                               "title": "MilestonesupdateRequest",
-                              "required": [''],
+                              "required": [""],
                               "type": "object",
                               "properties":
                                 {
