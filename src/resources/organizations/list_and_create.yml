@@ -109,4 +109,12 @@ post:
     '201':
       description: ''
       headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              _id:
+                description: id of organization created
+                type: string
   deprecated: false

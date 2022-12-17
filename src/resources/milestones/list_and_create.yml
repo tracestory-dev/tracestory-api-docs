@@ -38,6 +38,14 @@ post:
     '201':
       description: ''
       headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              _id:
+                description: id of milestone created
+                type: string
   deprecated: false
 get:
   tags:
