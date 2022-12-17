@@ -1,0 +1,137 @@
+"/productSchemas":
+    post:
+      tags:
+      - Products Schemas
+      summary: 'Products Schemas: create'
+      operationId: ProductsSchemas:create
+      parameters:
+      - name: token
+        in: header
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+      requestBody:
+        description: ''
+        content:
+          application/json:
+            schema:
+              "$ref": "../../models.yaml#/components/schemas/ProductsSchemascreateRequest"
+            example:
+              name: Product Schema
+              schema:
+                type: object
+                title: ''
+                properties:
+                  identifier:
+                    type: string
+                    title: ID animal
+                  imageUrl:
+                    type: string
+                    title: Imagen
+                  videoUrl:
+                    type: string
+                    title: Video URL
+                  subTitle:
+                    type: string
+                    title: Subtítulo de producto
+                  description:
+                    type: string
+                    title: Descripción
+                  location:
+                    type: object
+                    title: Lugar de producción
+                    properties:
+                      country:
+                        type: string
+                        title: País
+                      state:
+                        type: string
+                        title: Provincia
+                      city:
+                        type: string
+                        title: Ciudad
+                      address:
+                        type: string
+                        title: Dirección
+                      coords:
+                        type: string
+                        title: Coordenadas
+              descriptor:
+                properties:
+                  imageUrl:
+                    kind: file
+                    accept: image/*
+        required: true
+      responses:
+        '201':
+          description: ''
+          headers: {}
+      deprecated: false
+  "/productSchemas/{productSchemaId}":
+    put:
+      tags:
+      - Products Schemas
+      summary: 'Products Schemas: update'
+      operationId: ProductsSchemas:update
+      parameters:
+      - name: productSchemaId
+        in: path
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: 624b28369b22439a4c743669
+      - name: token
+        in: header
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+      requestBody:
+        description: ''
+        content:
+          application/json:
+            schema:
+              "$ref": "../../models.yaml#/components/schemas/ProductsSchemasupdateRequest"
+            example:
+              descriptor:
+                propeties: {}
+        required: true
+      responses:
+        '201':
+          description: ''
+          headers: {}
+      deprecated: false
+    delete:
+      tags:
+      - Products Schemas
+      summary: 'Products Schemas: destroy'
+      operationId: ProductsSchemas:destroy
+      parameters:
+      - name: productSchemaId
+        in: path
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: 624b28369b22439a4c743669
+      - name: token
+        in: header
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+      responses:
+        '201':
+          description: ''
+          headers: {}
+      deprecated: false

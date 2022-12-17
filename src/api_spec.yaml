@@ -1,0 +1,48 @@
+openapi: 3.0.0
+info:
+  title: Tracestory API
+  contact: {}
+  version: '1.0'
+servers:
+- url: https://api-sandbox.tracestory.com
+  variables: {}
+paths:
+  "/organizations":
+    $ref: "./resources/organizations/list_and_create.yml"
+  "/organization/{organizationId}":
+    $ref: "./resources/organizations/show.yml"
+  "/organizations/{organizationId}":
+    $ref: "./resources/organizations/update_and_delete.yml"
+  "/searchOrganizations":
+    $ref: "./resources/organizations/search.yml"
+  
+  "/products":
+    $ref: "./resources/products/list_and_create.yml"
+  "/products/copy":
+    $ref: "./resources/products/copy.yml"
+  "/products/{productId}":
+    $ref: "./resources/products/show_update_delete.yml"  
+
+  "/milestones":
+    $ref: "./resources/milestones/list_and_create.yml" 
+  "/milestones/{milestoneId}":
+    $ref: "./resources/milestones/update_and_delete.yml"
+
+  "/insights":
+    $ref: "./resources/insights/list_and_create.yml"
+  "/insights/{insightId}":
+    $ref: "./resources/insights/update_and_delete.yml"
+
+  "/productSchemas":
+    $ref: "./resources/productSchemas/list.yml"   
+  
+  "/milestoneSchemas":
+    $ref: "./resources/milestoneSchemas/list.yml"
+
+tags:
+- name: Organizations
+- name: Products Schemas
+- name: Products
+- name: Milestones Schemas
+- name: Milestones
+- name: insights

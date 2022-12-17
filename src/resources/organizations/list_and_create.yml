@@ -1,0 +1,112 @@
+get:
+  tags:
+  - Organizations
+  summary: 'Organizations: list'
+  operationId: Organizations:list
+  parameters:
+  - name: page
+    in: query
+    description: ''
+    required: true
+    style: form
+    explode: true
+    schema:
+      type: integer
+      format: int32
+      example: 1
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  responses:
+    '200':
+      description: ''
+      headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              collection:
+                description: Array of organizations
+                type: array
+              totalDocs:
+                description: ''
+                type: number
+              limit:
+                description: ''
+                type: number
+              totalPages:
+                description: ''
+                type: number
+              page:
+                description: ''
+                type: number
+              pagingCounter:
+                description: ''
+                type: number
+              hasPrevPage:
+                description: ''
+                type: number
+              hasNextPage:
+                description: ''
+                type: number
+              prevPage:
+                description: ''
+                type: number
+              nextPage:
+                description: ''
+                type: number
+  deprecated: false
+post:
+  tags:
+  - Organizations
+  summary: 'Organizations: create'
+  operationId: Organizations:create
+  parameters:
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  requestBody:
+    description: ''
+    content:
+      application/json:
+        schema:
+          "$ref": "../../models.yaml#/components/schemas/OrganizationscreateRequest"
+        example:
+          name: name
+          media:
+            network: https://google.com
+            whatsapp: '123123123'
+            other: https://google.com
+          data:
+            description: description
+            image: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+            nameFile1: file 1
+            nameFile2: file 2
+            nameFile3: file 3
+            file1: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+            file2: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+            file3: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+            alert: true
+          logoUrl: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+          country: argentina
+          state: cordoba
+          city: rio cuardo
+          address: mi*** 6**
+          coordinates: "-31.501897187263943, -64.29011238332932"
+    required: false
+  responses:
+    '201':
+      description: ''
+      headers: {}
+  deprecated: false

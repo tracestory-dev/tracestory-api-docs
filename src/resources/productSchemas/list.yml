@@ -1,0 +1,54 @@
+get:
+  tags:
+  - Products Schemas
+  summary: 'Products Schemas: list'
+  operationId: ProductsSchemas:list
+  parameters:
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  responses:
+    '200':
+      description: ''
+      headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              collection:
+                description: Array of productSchemas
+                type: array
+              totalDocs:
+                description: ''
+                type: number
+              limit:
+                description: ''
+                type: number
+              totalPages:
+                description: ''
+                type: number
+              page:
+                description: ''
+                type: number
+              pagingCounter:
+                description: ''
+                type: number
+              hasPrevPage:
+                description: ''
+                type: number
+              hasNextPage:
+                description: ''
+                type: number
+              prevPage:
+                description: ''
+                type: number
+              nextPage:
+                description: ''
+                type: number
+  deprecated: false

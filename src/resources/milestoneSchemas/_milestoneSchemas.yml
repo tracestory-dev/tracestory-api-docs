@@ -1,0 +1,129 @@
+"/milestoneSchemas":
+    post:
+      tags:
+      - Milestones Schemas
+      summary: 'Milestones Schemas: create'
+      operationId: MilestonesSchemas:create
+      parameters:
+      - name: token
+        in: header
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+      requestBody:
+        description: ''
+        content:
+          application/json:
+            schema:
+              "$ref": "../../models.yaml#/components/schemas/MilestonesSchemascreateRequest"
+            example:
+              name: Resultado de muestra t
+              schema:
+                type: object
+                title: ''
+                properties:
+                  occurred_at:
+                    type: string
+                    title: Fecha
+                    format: date
+                  sample:
+                    type: string
+                    title: Muestra
+                  ID:
+                    type: string
+                    title: Identificador
+                  firstCounting:
+                    type: string
+                    title: Primer Conteo %
+                  normalPlantlet:
+                    type: string
+                    title: Plántulas normales
+                  hardSeeds:
+                    type: string
+                    title: Semillas duras
+                  freshSeeds:
+                    type: string
+                    title: Semillas frescas
+                  anomalousPlantlet:
+                    type: string
+                    title: Plántulas anormales
+                  deadSeeds:
+                    type: string
+                    title: Semillas muertas
+                  certUrl:
+                    type: string
+                    title: Ceritificado de Análisis
+              productSchema: 624b28369b22439a4c743669
+        required: true
+      responses:
+        '201':
+          description: ''
+          headers: {}
+      deprecated: false
+  "/milestoneSchemas/{milestoneSchemaId}":
+    put:
+      tags:
+      - Milestones Schemas
+      summary: 'Milestones Schemas: update'
+      operationId: MilestonesSchemas:update
+      parameters:
+      - name: milestoneSchemaId
+        in: path
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: 114b28369b2243009c743667
+      - name: token
+        in: header
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+      requestBody:
+        description: ''
+        content:
+          application/json:
+            schema:
+              "$ref": "../../models.yaml#/components/schemas/MilestonesSchemasupdateRequest"
+            example:
+              name: Update milistoneSchema name
+        required: true
+      responses:
+        '201':
+          description: ''
+          headers: {}
+      deprecated: false
+    delete:
+      tags:
+      - Milestones Schemas
+      summary: 'Milestones Schemas: destroy'
+      operationId: MilestonesSchemas:destroy
+      parameters:
+      - name: milestoneSchemaId
+        in: path
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: 114b28369b2243009c743667
+      - name: token
+        in: header
+        description: ''
+        required: true
+        style: simple
+        schema:
+          type: string
+          example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+      responses:
+        '201':
+          description: ''
+          headers: {}
+      deprecated: false

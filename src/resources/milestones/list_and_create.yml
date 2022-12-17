@@ -1,0 +1,104 @@
+post:
+  tags:
+  - Milestones
+  summary: 'Milestones: create'
+  operationId: Milestones:create
+  parameters:
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  requestBody:
+    description: ''
+    content:
+      application/json:
+        schema:
+          "$ref": "../../models.yaml#/components/schemas/MilestonescreateRequest"
+        example:
+          product: 618ed8709d21fd660da99cd7
+          organization: 17d876180d2123660gbm9c86
+          milestoneSchema: 114b28369b2243009c743667
+          dataSchema:
+            ID: identificador
+            sample: muestra
+            certUrl: certificador de analisis
+            hardSeeds: semillas duras
+            deadSeeds: semillas muertas
+            freshSeeds: semillas frescas
+            occurred_at: '2022-01-13'
+            firstCounting: primer conteo
+            normalPlantlet: plantulas normales
+            anomalousPlantlet: plantulas anormales
+    required: true
+  responses:
+    '201':
+      description: ''
+      headers: {}
+  deprecated: false
+get:
+  tags:
+  - Milestones
+  summary: 'Milestones: list'
+  operationId: Milestones:list
+  parameters:
+  - name: productId
+    in: query
+    description: ''
+    required: true
+    style: form
+    explode: true
+    schema:
+      type: string
+      example: 618ed8709d21fd660da99cd7
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  responses:
+    '200':
+      description: ''
+      headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              collection:
+                description: Array of milestones
+                type: array
+              totalDocs:
+                description: ''
+                type: number
+              limit:
+                description: ''
+                type: number
+              totalPages:
+                description: ''
+                type: number
+              page:
+                description: ''
+                type: number
+              pagingCounter:
+                description: ''
+                type: number
+              hasPrevPage:
+                description: ''
+                type: number
+              hasNextPage:
+                description: ''
+                type: number
+              prevPage:
+                description: ''
+                type: number
+              nextPage:
+                description: ''
+                type: number
+  deprecated: false
