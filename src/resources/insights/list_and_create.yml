@@ -24,7 +24,7 @@ post:
           product: 62fe9ae8ed3008d231da2c81
     required: true
   responses:
-    '201':
+    '200':
       description: ''
       headers: {}
       content:

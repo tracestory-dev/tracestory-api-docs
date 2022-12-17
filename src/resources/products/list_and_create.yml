@@ -102,7 +102,7 @@ post:
           organization: 62f41cedc086a793ce69b413
     required: true
   responses:
-    '201':
+    '200':
       description: ''
       headers: {}
       content:

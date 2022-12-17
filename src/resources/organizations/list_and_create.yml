@@ -106,7 +106,7 @@ post:
           coordinates: "-31.501897187263943, -64.29011238332932"
     required: false
   responses:
-    '201':
+    '200':
       description: ''
       headers: {}
       content:
