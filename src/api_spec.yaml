@@ -1,0 +1,63 @@
+openapi: 3.0.0
+info:
+  title: Tracestory API
+  contact: {}
+  version: '1.0'
+  description: >
+    <p>The Tracestory API is a powerful tool for developers who need to track information related to products. With support for creating, editing, deleting, and updating products, insights, milestones, product schemas, and milestone schemas, this API provides flexible functionality to meet a variety of needs.</p>
+    <p>Each product in the API is associated with a product schema, which defines the structure of the product's data. Similarly, each milestone in the API is associated with a milestone schema, which defines the structure of the milestone's data. Users can create new schemas, update existing schemas, and delete schemas as needed.</p>
+    <p>In addition to providing the ability to manage product and milestone data, the API also supports detailed logging of all changes. To access the API and obtain an authentication token, users must contact the API support team.</p>
+    <h2>Authentication</h2>
+    <p>To access the Tracestory API, users must obtain an authentication token. To do so, users must contact the API support team.</p>
+    <h2>Products</h2>
+    <p>Products are an essential part of this API and each product is associated with a product schema that defines the structure of the product's data. The API supports creating new products, updating existing products, and deleting products. Additionally, each product can have a maximum of 3 insights, which provide additional information about the product.</p>
+
+    <h2>Milestones</h2>
+    <p>Milestones are another key feature of this API and each milestone is associated with a milestone schema that defines the structure of the milestone's data. The API supports creating new milestones, updating existing milestones, and deleting milestones.</p>
+
+    <h2>Product Schemas and Milestone Schemas</h2>
+    <p>Product schemas and milestone schemas define the structure of the product and milestone data, respectively. Users can create new schemas, update existing schemas, and delete schemas.</p>
+
+servers:
+- url: https://api-sandbox.tracestory.com
+  variables: {}
+paths:
+  "/organizations":
+    $ref: "./resources/organizations/list_and_create.yml"
+  "/organization/{organizationId}":
+    $ref: "./resources/organizations/show.yml"
+  "/organizations/{organizationId}":
+    $ref: "./resources/organizations/update_and_delete.yml"
+  "/searchOrganizations":
+    $ref: "./resources/organizations/search.yml"
+  
+  "/products":
+    $ref: "./resources/products/list_and_create.yml"
+  "/products/copy":
+    $ref: "./resources/products/copy.yml"
+  "/products/{productId}":
+    $ref: "./resources/products/show_update_delete.yml"  
+
+  "/milestones":
+    $ref: "./resources/milestones/list_and_create.yml" 
+  "/milestones/{milestoneId}":
+    $ref: "./resources/milestones/update_and_delete.yml"
+
+  "/insights":
+    $ref: "./resources/insights/list_and_create.yml"
+  "/insights/{insightId}":
+    $ref: "./resources/insights/update_and_delete.yml"
+
+  "/productSchemas":
+    $ref: "./resources/productSchemas/list.yml"   
+  
+  "/milestoneSchemas":
+    $ref: "./resources/milestoneSchemas/list.yml"
+
+tags:
+- name: Organizations
+- name: Products Schemas
+- name: Products
+- name: Milestones Schemas
+- name: Milestones
+- name: insights

@@ -1,0 +1,116 @@
+get:
+  tags:
+  - Products
+  summary: 'Products: list'
+  operationId: Products:list
+  parameters:
+  - name: page
+    in: query
+    description: ''
+    required: true
+    style: form
+    explode: true
+    schema:
+      type: integer
+      format: int32
+      example: 0
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  responses:
+    '200':
+      description: ''
+      headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              collection:
+                description: Array of products
+                type: array
+              totalDocs:
+                description: ''
+                type: number
+              limit:
+                description: ''
+                type: number
+              totalPages:
+                description: ''
+                type: number
+              page:
+                description: ''
+                type: number
+              pagingCounter:
+                description: ''
+                type: number
+              hasPrevPage:
+                description: ''
+                type: number
+              hasNextPage:
+                description: ''
+                type: number
+              prevPage:
+                description: ''
+                type: number
+              nextPage:
+                description: ''
+                type: number
+  deprecated: false
+post:
+  tags:
+  - Products
+  summary: 'Products: create'
+  operationId: Products:create
+  parameters:
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  requestBody:
+    description: ''
+    content:
+      application/json:
+        schema:
+          "$ref": "../../models.yaml#/components/schemas/ProductscreateRequest"
+        example:
+          dataSchema:
+            identifier: Product Name
+            imageUrl: https://tracestory-prod.s3.sa-east-1.amazonaws.com/4bc07158-2193-495e-b5f4-a6030844a5cf/descarga.png
+            subTitle: 'Sub title '
+            marca: marca
+            linea: linea
+            description: "<p>Description of product</p>"
+            renspa: identification of product
+            nameFile1: file 1
+            File1: https://tracestory-prod.s3.sa-east-1.amazonaws.com/acef5ebd-9f78-4abb-bf5f-31cf27f1f844/test%20%2819%29.pdf
+            nameFile2: file 2
+            File2: https://tracestory-prod.s3.sa-east-1.amazonaws.com/fbd12120-25a2-4c3e-8b8a-b20073996c23/test%20%2819%29.pdf
+            nameFile3: file 3
+            File3: https://tracestory-prod.s3.sa-east-1.amazonaws.com/a3347ad4-8ed7-49ca-a3c6-408f9729c08f/test%20%2819%29.pdf
+          productSchema: 628fefed965d001c7ee3ef12
+          parentProduct: 62f47c15835c99f3f1dc4738
+          organization: 62f41cedc086a793ce69b413
+    required: true
+  responses:
+    '200':
+      description: ''
+      headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              _id:
+                description: id of product created
+                type: string
+  deprecated: false

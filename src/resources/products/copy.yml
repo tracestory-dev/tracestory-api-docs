@@ -1,0 +1,29 @@
+post:
+  tags:
+  - Products
+  summary: 'Products: Copy'
+  operationId: Products:Copy
+  parameters:
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  requestBody:
+    description: ''
+    content:
+      application/json:
+        schema:
+          "$ref": "../../models.yaml#/components/schemas/ProductsCopyRequest"
+        example:
+          productId: 626078f379bf3d15d1bc2cc1
+          identifier: '2222222'
+    required: true
+  responses:
+    '201':
+      description: ''
+      headers: {}
+  deprecated: false

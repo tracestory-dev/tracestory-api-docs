@@ -5,7 +5,7 @@ on:
     branches: [master]
 
 jobs:
-  gh-release:
+  release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
@@ -17,7 +17,12 @@ jobs:
           npm ci
           npm run build
           npm run html
-      - name: Deploy to GitHub Pages
-        run : npm run deploy
+      - name: Deploy to AWS S3
+        run : |
+          cd infrastructure
+          npx cdk deploy
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          AWS_REGION: us-east-1

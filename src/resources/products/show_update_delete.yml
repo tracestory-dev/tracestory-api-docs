@@ -1,0 +1,139 @@
+get:
+  tags:
+  - Products
+  summary: 'Products: show'
+  operationId: Products:show
+  parameters:
+  - name: productIId
+    in: path
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: 618ed8709d21fd660da99cd7
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  responses:
+    '200':
+      description: ''
+      headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              collection:
+                description: list with an organization
+                type: array
+              totalDocs:
+                description: ''
+                type: number
+              limit:
+                description: ''
+                type: number
+              totalPages:
+                description: ''
+                type: number
+              page:
+                description: ''
+                type: number
+              pagingCounter:
+                description: ''
+                type: number
+              hasPrevPage:
+                description: ''
+                type: number
+              hasNextPage:
+                description: ''
+                type: number
+              prevPage:
+                description: ''
+                type: number
+              nextPage:
+                description: ''
+                type: number
+  deprecated: false
+  put:
+    tags:
+    - Products
+    summary: 'Products: update'
+    operationId: Products:update
+    parameters:
+    - name: token
+      in: header
+      description: ''
+      required: true
+      style: simple
+      schema:
+        type: string
+        example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+    - name: productId
+      in: path
+      description: ''
+      required: true
+      style: simple
+      schema:
+        type: string
+    requestBody:
+      description: ''
+      content:
+        application/json:
+          schema:
+            "$ref": "../../models.yaml#/components/schemas/ProductsupdateRequest"
+          example:
+            dataSchema:
+              identifier: Product Name Updated
+              imageUrl: https://tracestory-prod.s3.sa-east-1.amazonaws.com/4bc07158-2193-495e-b5f4-a6030844a5cf/descarga.png
+              subTitle: 'Sub title '
+              marca: marca updated
+              linea: linea updated
+              description: "<p>Description of product</p>"
+              renspa: identification of product
+              nameFile1: file 1
+              File1: https://tracestory-prod.s3.sa-east-1.amazonaws.com/acef5ebd-9f78-4abb-bf5f-31cf27f1f844/test%20%2819%29.pdf
+              nameFile2: file 2
+              File2: https://tracestory-prod.s3.sa-east-1.amazonaws.com/fbd12120-25a2-4c3e-8b8a-b20073996c23/test%20%2819%29.pdf
+              nameFile3: file 3
+              File3: https://tracestory-prod.s3.sa-east-1.amazonaws.com/a3347ad4-8ed7-49ca-a3c6-408f9729c08f/test%20%2819%29.pdf
+            productSchema: 628fefed965d001c7ee3ef12
+            parentProduct: 62f47c15835c99f3f1dc4738
+            organization: 62f41cedc086a793ce69b413
+      required: true
+    responses:
+      '201':
+        description: ''
+        headers: {}
+    deprecated: false
+  delete:
+    tags:
+    - Products
+    summary: 'Products: destroy'
+    operationId: Products:destroy
+    parameters:
+    - name: token
+      in: header
+      description: ''
+      required: true
+      style: simple
+      schema:
+        type: string
+        example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+    - name: productId
+      in: path
+      description: ''
+      required: true
+      style: simple
+      schema:
+        type: string
+    responses:
+      '201':
+        description: ''
+        headers: {}
+    deprecated: false

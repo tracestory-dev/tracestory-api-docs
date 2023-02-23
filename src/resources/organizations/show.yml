@@ -1,0 +1,35 @@
+get:
+  tags:
+  - Organizations
+  summary: 'Organizations: show'
+  operationId: Organizations:show
+  parameters:
+  - name: organizationId
+    in: path
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: 17d876180d2123660gbm9c86
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  responses:
+    '200':
+      description: ''
+      headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              collection:
+                description: list with an organization
+                type: array
+  deprecated: false

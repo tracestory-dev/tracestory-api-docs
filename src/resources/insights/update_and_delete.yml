@@ -1,0 +1,65 @@
+put:
+  tags:
+  - insights
+  summary: 'insights: update'
+  operationId: insights:update
+  parameters:
+  - name: insightsId
+    in: path
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: 6123d8180d21fd660da99c86
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  requestBody:
+    description: ''
+    content:
+      application/json:
+        schema:
+          "$ref": "../../models.yaml#/components/schemas/InsightscreateupdateRequest"
+        example:
+          name: Days of fermentation updated
+          value: '15'
+          product: 62fe9ae8ed3008d231da2c81
+    required: true
+  responses:
+    '201':
+      description: ''
+      headers: {}
+  deprecated: false
+delete:
+  tags:
+  - insights
+  summary: 'insights: destroy'
+  operationId: insights:destroy
+  parameters:
+  - name: insightsId
+    in: path
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: 6123d8180d21fd660da99c86
+  - name: token
+    in: header
+    description: ''
+    required: true
+    style: simple
+    schema:
+      type: string
+      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  responses:
+    '201':
+      description: ''
+      headers: {}
+  deprecated: false

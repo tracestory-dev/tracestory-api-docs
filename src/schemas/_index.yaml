@@ -1,4 +1,1071 @@
-Pet:
-  $ref: "./Pet.yaml"
-Error:
-  $ref: "./Error.yaml"
+OrganizationscreateRequest:
+  title: OrganizationscreateRequest
+  required: []
+  type: object
+  properties:
+    name:
+      type: string
+    media:
+      "$ref": "../models.yaml#/components/schemas/Media"
+    data:
+      "$ref": "../models.yaml#/components/schemas/Data"
+    logoUrl:
+      type: string
+    country:
+      type: string
+    state:
+      type: string
+    city:
+      type: string
+    address:
+      type: string
+    coordinates:
+      type: string
+  example:
+    name: name
+    media:
+      network: https://google.com
+      whatsapp: '123123123'
+      other: https://google.com
+    data:
+      description: description
+      image: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+      nameFile1: file 1
+      nameFile2: file 2
+      nameFile3: file 3
+      file1: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+      file2: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+      file3: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+      alert: true
+    logoUrl: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+    country: argentina
+    state: cordoba
+    city: rio cuardo
+    address: mi*** 6**
+    coordinates: "-31.501897187263943, -64.29011238332932"
+    __v: 0
+Media:
+  title: Media
+  required: []
+  type: object
+  properties:
+    network:
+      type: string
+    whatsapp:
+      type: string
+    other:
+      type: string
+  example:
+    network: https://google.com
+    whatsapp: '123123123'
+    other: https://google.com
+Data:
+  title: Data
+  required: []
+  type: object
+  properties:
+    description:
+      type: string
+    image:
+      type: string
+    nameFile1:
+      type: string
+    nameFile2:
+      type: string
+    nameFile3:
+      type: string
+    file1:
+      type: string
+    file2:
+      type: string
+    file3:
+      type: string
+    alert:
+      type: boolean
+  example:
+    description: description
+    image: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+    nameFile1: file 1
+    nameFile2: file 2
+    nameFile3: file 3
+    file1: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+    file2: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+    file3: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+    alert: true
+OrganizationsupdateRequest:
+  title: OrganizationsupdateRequest
+  required: []
+  type: object
+  properties:
+    name:
+      type: string
+    media:
+      type: object
+    data:
+      type: object
+    logoUrl:
+      type: string
+    country:
+      type: string
+    state:
+      type: string
+    city:
+      type: string
+    addres:
+      type: string
+    coordinates:
+      type: string
+  example:
+    description: description
+    image: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+    nameFile1: file 1
+    nameFile2: file 2
+    nameFile3: file 3
+    file1: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+    file2: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+    file3: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
+    alert: true
+ProductsSchemascreateRequest:
+  title: ProductsSchemascreateRequest
+  required:
+  - name
+  - schema
+  - descriptor
+  type: object
+  properties:
+    name:
+      type: string
+    schema:
+      "$ref": "../models.yaml#/components/schemas/Schema"
+    descriptor:
+      "$ref": "../models.yaml#/components/schemas/Descriptor"
+  example:
+    name: Test product Schema
+    schema:
+      type: object
+      title: ''
+      properties:
+        identifier:
+          type: string
+          title: ID animal
+        imageUrl:
+          type: string
+          title: Imagen
+        videoUrl:
+          type: string
+          title: Video URL
+        subTitle:
+          type: string
+          title: Subtítulo de producto
+        description:
+          type: string
+          title: Descripción
+        location:
+          type: object
+          title: Lugar de producción
+          properties:
+            country:
+              type: string
+              title: País
+            state:
+              type: string
+              title: Provincia
+            city:
+              type: string
+              title: Ciudad
+            address:
+              type: string
+              title: Dirección
+            coords:
+              type: string
+              title: Coordenadas
+    descriptor:
+      properties:
+        imageUrl:
+          kind: file
+          accept: image/*
+Schema:
+  title: Schema
+  required:
+  - type
+  - title
+  - properties
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+    properties:
+      "$ref": "../models.yaml#/components/schemas/Properties"
+  example:
+    type: object
+    title: ''
+    properties:
+      identifier:
+        type: string
+        title: ID animal
+      imageUrl:
+        type: string
+        title: Imagen
+      videoUrl:
+        type: string
+        title: Video URL
+      subTitle:
+        type: string
+        title: Subtítulo de producto
+      description:
+        type: string
+        title: Descripción
+      location:
+        type: object
+        title: Lugar de producción
+        properties:
+          country:
+            type: string
+            title: País
+          state:
+            type: string
+            title: Provincia
+          city:
+            type: string
+            title: Ciudad
+          address:
+            type: string
+            title: Dirección
+          coords:
+            type: string
+            title: Coordenadas
+Properties:
+  title: Properties
+  required:
+  - identifier
+  - imageUrl
+  - videoUrl
+  - subTitle
+  - description
+  - location
+  type: object
+  properties:
+    identifier:
+      "$ref": "../models.yaml#/components/schemas/Identifier"
+    imageUrl:
+      "$ref": "../models.yaml#/components/schemas/ImageUrl"
+    videoUrl:
+      "$ref": "../models.yaml#/components/schemas/VideoUrl"
+    subTitle:
+      "$ref": "../models.yaml#/components/schemas/SubTitle"
+    description:
+      "$ref": "../models.yaml#/components/schemas/Description"
+    location:
+      "$ref": "../models.yaml#/components/schemas/Location"
+  example:
+    identifier:
+      type: string
+      title: ID animal
+    imageUrl:
+      type: string
+      title: Imagen
+    videoUrl:
+      type: string
+      title: Video URL
+    subTitle:
+      type: string
+      title: Subtítulo de producto
+    description:
+      type: string
+      title: Descripción
+    location:
+      type: object
+      title: Lugar de producción
+      properties:
+        country:
+          type: string
+          title: País
+        state:
+          type: string
+          title: Provincia
+        city:
+          type: string
+          title: Ciudad
+        address:
+          type: string
+          title: Dirección
+        coords:
+          type: string
+          title: Coordenadas
+Identifier:
+  title: Identifier
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: ID animal
+ImageUrl:
+  title: ImageUrl
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Imagen
+VideoUrl:
+  title: VideoUrl
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Video URL
+SubTitle:
+  title: SubTitle
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Subtítulo de producto
+Description:
+  title: Description
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Descripción
+Location:
+  title: Location
+  required:
+  - type
+  - title
+  - properties
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+    properties:
+      "$ref": "../models.yaml#/components/schemas/Properties1"
+  example:
+    type: object
+    title: Lugar de producción
+    properties:
+      country:
+        type: string
+        title: País
+      state:
+        type: string
+        title: Provincia
+      city:
+        type: string
+        title: Ciudad
+      address:
+        type: string
+        title: Dirección
+      coords:
+        type: string
+        title: Coordenadas
+Properties1:
+  title: Properties1
+  required:
+  - country
+  - state
+  - city
+  - address
+  - coords
+  type: object
+  properties:
+    country:
+      "$ref": "../models.yaml#/components/schemas/Country"
+    state:
+      "$ref": "../models.yaml#/components/schemas/State"
+    city:
+      "$ref": "../models.yaml#/components/schemas/City"
+    address:
+      "$ref": "../models.yaml#/components/schemas/Address"
+    coords:
+      "$ref": "../models.yaml#/components/schemas/Coords"
+  example:
+    country:
+      type: string
+      title: País
+    state:
+      type: string
+      title: Provincia
+    city:
+      type: string
+      title: Ciudad
+    address:
+      type: string
+      title: Dirección
+    coords:
+      type: string
+      title: Coordenadas
+Country:
+  title: Country
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: País
+State:
+  title: State
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Provincia
+City:
+  title: City
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Ciudad
+Address:
+  title: Address
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Dirección
+Coords:
+  title: Coords
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Coordenadas
+Descriptor:
+  title: Descriptor
+  required:
+  - properties
+  type: object
+  properties:
+    properties:
+      "$ref": "../models.yaml#/components/schemas/Properties2"
+  example:
+    properties:
+      imageUrl:
+        kind: file
+        accept: image/*
+Properties2:
+  title: Properties2
+  required:
+  - imageUrl
+  type: object
+  properties:
+    imageUrl:
+      "$ref": "../models.yaml#/components/schemas/ImageUrl1"
+  example:
+    imageUrl:
+      kind: file
+      accept: image/*
+ImageUrl1:
+  title: ImageUrl1
+  required:
+  - kind
+  - accept
+  type: object
+  properties:
+    kind:
+      type: string
+    accept:
+      type: string
+  example:
+    kind: file
+    accept: image/*
+ProductsSchemasupdateRequest:
+  title: ProductsSchemasupdateRequest
+  required: []
+  type: object
+  properties:
+    name:
+      type: string
+    descriptor:
+      "$ref": "../models.yaml#/components/schemas/Descriptor1"
+  example:
+    descriptor:
+      propeties: '20'
+Descriptor1:
+  title: Descriptor1
+  required: []
+  type: object
+  properties: {}
+  example:
+    propeties: '20'
+ProductscreateRequest:
+  title: ProductscreateRequest
+  required:
+  - productSchema
+  - organization
+  type: object
+  properties:
+    dataSchema:
+      "$ref": "../models.yaml#/components/schemas/DataSchema"
+    productSchema:
+      type: string
+    organization:
+      type: string
+    parentProduct:
+      type: string
+  example:
+    dataSchema:
+      name: Lechuga
+      imageUrl:
+      videoUrl:
+      subTitle: YERBA
+      description: Yerba mate proveniente de La Rioja, hecha de forma natural.
+      location:
+    productSchema: 624b28369b22439a4c743669
+    organization: 17d876180d2123660gbm9c86
+DataSchema:
+  title: DataSchema
+  required:
+  - name
+  - imageUrl
+  - videoUrl
+  - subTitle
+  - description
+  - location
+  type: object
+  properties:
+    name:
+      type: string
+    imageUrl:
+      type: string
+      nullable: true
+    videoUrl:
+      type: string
+      nullable: true
+    subTitle:
+      type: string
+    description:
+      type: string
+    location:
+      type: string
+      nullable: true
+  example:
+    name: Lechuga
+    imageUrl:
+    videoUrl:
+    subTitle: YERBA
+    description: Yerba mate proveniente de La Rioja, hecha de forma natural.
+    location:
+ProductsCopyRequest:
+  title: ProductsCopyRequest
+  required:
+  - productId
+  - identifier
+  type: object
+  properties:
+    productId:
+      type: string
+    identifier:
+      type: string
+  example:
+    productId: 626078f379bf3d15d1bc2cc1
+    identifier: '2222222'
+ProductsupdateRequest:
+  title: ProductsupdateRequest
+  required: []
+  type: object
+  properties:
+    dataSchema:
+      type: object
+    productSchema:
+      type: string
+    parentProduct:
+      type: string
+    organization:
+      type: string
+  example:
+    dataSchema:
+      image: Tomate
+DataSchema1:
+  title: DataSchema1
+  required:
+  - image
+  type: object
+  properties:
+    image:
+      type: string
+  example:
+    image: Tomate
+MilestonesSchemascreateRequest:
+  title: MilestonesSchemascreateRequest
+  required:
+  - name
+  - schema
+  - productSchema
+  type: object
+  properties:
+    name:
+      type: string
+    schema:
+      "$ref": "../models.yaml#/components/schemas/Schema1"
+    productSchema:
+      type: string
+  example:
+    name: Resultado de muestra t
+    schema:
+      type: object
+      title: ''
+      properties:
+        occurred_at:
+          type: string
+          title: Fecha
+          format: date
+        sample:
+          type: string
+          title: Muestra
+        ID:
+          type: string
+          title: Identificador
+        firstCounting:
+          type: string
+          title: Primer Conteo %
+        normalPlantlet:
+          type: string
+          title: Plántulas normales
+        hardSeeds:
+          type: string
+          title: Semillas duras
+        freshSeeds:
+          type: string
+          title: Semillas frescas
+        anomalousPlantlet:
+          type: string
+          title: Plántulas anormales
+        deadSeeds:
+          type: string
+          title: Semillas muertas
+        certUrl:
+          type: string
+          title: Ceritificado de Análisis
+    productSchema: 624b28369b22439a4c743669
+Schema1:
+  title: Schema1
+  required:
+  - type
+  - title
+  - properties
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+    properties:
+      "$ref": "../models.yaml#/components/schemas/Properties3"
+  example:
+    type: object
+    title: ''
+    properties:
+      occurred_at:
+        type: string
+        title: Fecha
+        format: date
+      sample:
+        type: string
+        title: Muestra
+      ID:
+        type: string
+        title: Identificador
+      firstCounting:
+        type: string
+        title: Primer Conteo %
+      normalPlantlet:
+        type: string
+        title: Plántulas normales
+      hardSeeds:
+        type: string
+        title: Semillas duras
+      freshSeeds:
+        type: string
+        title: Semillas frescas
+      anomalousPlantlet:
+        type: string
+        title: Plántulas anormales
+      deadSeeds:
+        type: string
+        title: Semillas muertas
+      certUrl:
+        type: string
+        title: Ceritificado de Análisis
+Properties3:
+  title: Properties3
+  required:
+  - occurred_at
+  - sample
+  - ID
+  - firstCounting
+  - normalPlantlet
+  - hardSeeds
+  - freshSeeds
+  - anomalousPlantlet
+  - deadSeeds
+  - certUrl
+  type: object
+  properties:
+    occurred_at:
+      "$ref": "../models.yaml#/components/schemas/OccurredAt"
+    sample:
+      "$ref": "../models.yaml#/components/schemas/Sample"
+    ID:
+      "$ref": "../models.yaml#/components/schemas/ID"
+    firstCounting:
+      "$ref": "../models.yaml#/components/schemas/FirstCounting"
+    normalPlantlet:
+      "$ref": "../models.yaml#/components/schemas/NormalPlantlet"
+    hardSeeds:
+      "$ref": "../models.yaml#/components/schemas/HardSeeds"
+    freshSeeds:
+      "$ref": "../models.yaml#/components/schemas/FreshSeeds"
+    anomalousPlantlet:
+      "$ref": "../models.yaml#/components/schemas/AnomalousPlantlet"
+    deadSeeds:
+      "$ref": "../models.yaml#/components/schemas/DeadSeeds"
+    certUrl:
+      "$ref": "../models.yaml#/components/schemas/CertUrl"
+  example:
+    occurred_at:
+      type: string
+      title: Fecha
+      format: date
+    sample:
+      type: string
+      title: Muestra
+    ID:
+      type: string
+      title: Identificador
+    firstCounting:
+      type: string
+      title: Primer Conteo %
+    normalPlantlet:
+      type: string
+      title: Plántulas normales
+    hardSeeds:
+      type: string
+      title: Semillas duras
+    freshSeeds:
+      type: string
+      title: Semillas frescas
+    anomalousPlantlet:
+      type: string
+      title: Plántulas anormales
+    deadSeeds:
+      type: string
+      title: Semillas muertas
+    certUrl:
+      type: string
+      title: Ceritificado de Análisis
+OccurredAt:
+  title: OccurredAt
+  required:
+  - type
+  - title
+  - format
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+    format:
+      type: string
+  example:
+    type: string
+    title: Fecha
+    format: date
+Sample:
+  title: Sample
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Muestra
+ID:
+  title: ID
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Identificador
+FirstCounting:
+  title: FirstCounting
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Primer Conteo %
+NormalPlantlet:
+  title: NormalPlantlet
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Plántulas normales
+HardSeeds:
+  title: HardSeeds
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Semillas duras
+FreshSeeds:
+  title: FreshSeeds
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Semillas frescas
+AnomalousPlantlet:
+  title: AnomalousPlantlet
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Plántulas anormales
+DeadSeeds:
+  title: DeadSeeds
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Semillas muertas
+CertUrl:
+  title: CertUrl
+  required:
+  - type
+  - title
+  type: object
+  properties:
+    type:
+      type: string
+    title:
+      type: string
+  example:
+    type: string
+    title: Ceritificado de Análisis
+MilestonesSchemasupdateRequest:
+  title: MilestonesSchemasupdateRequest
+  required: []
+  type: object
+  properties:
+    name:
+      type: string
+    schema:
+      type: object
+  example:
+    name: Test Update milistoneSchema name
+MilestonescreateRequest:
+  title: MilestonescreateRequest
+  required:
+  - product
+  - organization
+  - milestoneSchema
+  type: object
+  properties:
+    product:
+      type: string
+    organization:
+      type: string
+    milestoneSchema:
+      type: string
+    dataSchema:
+      "$ref": "../models.yaml#/components/schemas/DataSchema2"
+  example:
+    product: 618ed8709d21fd660da99cd7
+    organization: 17d876180d2123660gbm9c86
+    milestoneSchema: 114b28369b2243009c743667
+    dataSchema:
+      ID: identificador
+      sample: muestra
+      certUrl: certificador de analisis
+      hardSeeds: semillas duras
+      deadSeeds: semillas muertas
+      freshSeeds: semillas frescas
+      occurred_at: '2022-01-13'
+      firstCounting: primer conteo
+      normalPlantlet: plantulas normales
+      anomalousPlantlet: plantulas anormales
+InsightscreateRequest:
+  title: InsightscreateRequest
+  required:
+  - name
+  - value
+  - product
+  type: object
+  properties:
+    name:
+      type: string
+    value:
+      type: string
+    product:
+      type: string
+DataSchema2:
+  title: DataSchema2
+  required: []
+  type: object
+  properties: {}
+  example:
+    ID: identificador
+    sample: muestra
+    certUrl: certificador de analisis
+    hardSeeds: semillas duras
+    deadSeeds: semillas muertas
+    freshSeeds: semillas frescas
+    occurred_at: '2022-01-13'
+    firstCounting: primer conteo
+    normalPlantlet: plantulas normales
+    anomalousPlantlet: plantulas anormales
+MilestonesupdateRequest:
+  title: MilestonesupdateRequest
+  required: []
+  type: object
+  properties:
+    dataSchema:
+      "$ref": "../models.yaml#/components/schemas/DataSchema3"
+  example:
+    dataSchema: {}
+InsightscreateupdateRequest:
+  title: MilestonesupdateRequest
+  required: []
+  type: object
+  properties:
+    name:
+      type: string
+    value:
+      type: string
+    product:
+      type: string
+DataSchema3:
+  title: DataSchema3
+  required:
+  - TEST
+  type: object
+  properties: {}
