@@ -24,6 +24,6 @@
     "@apidevtools/swagger-cli": "^4.0.4",
     "@stoplight/spectral": "^6.1.0",
     "react-is": "^18.2.0",
-    "redoc-cli": "^0.13.19"
+    "redoc-cli": "^0.13.21"
   }
 }
