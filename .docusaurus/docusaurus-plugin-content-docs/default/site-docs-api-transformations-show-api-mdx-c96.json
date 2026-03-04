@@ -1,0 +1,35 @@
+{
+  "id": "api/transformations-show",
+  "title": "Transformations: show",
+  "description": "Transformations: show",
+  "source": "@site/docs/api/transformations-show.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/transformations-show",
+  "permalink": "/docs/api/transformations-show",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "transformations-show",
+    "title": "Transformations: show",
+    "description": "Transformations: show",
+    "sidebar_label": "Transformations: show",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJytV1tPIzcU/itH5mUXDbe0tGVUVQrsLewSWAibbnZR49gnGQePPWt7QoYo/706ngmQ0EpUal7i2Ofmz9+5ZMECn3iWfmM9x40fW5fzoKzx7CZhtkAXf3UkSzcFUp/ZO5awgjueY0BHVhbM8BxZyoK9RcMSpgxLWYZcomMJk+iFUwXps5SxhDn8USqHkqXBlZgwHypN6l7lhUaWMC8yzDlLFyxURTwJTpkJSxjOeZRJmR/18qPD4vj+59PO9X3noKs6vmMuD8VJ55fObfHnl5PTo12sTrOvre5M9g/3r/qf1bnqtM5+/e2oOxX3g/zd7eD99U/nby7zbutrNeCcD/od9enk9EC0vlRX/fw4yk+7+iwfqEH/VH/tdw4G+eD27P31fbffnZ69eUvyxdc/P6vz6dtWd9qed6ed1nlPH+0eFq3fyln/x35/fH3G/xqPc350MMlbH2bZ8UdZfJzNB5n+0BKtz9dsuUweUVyDvCNXgBY8ZP8rnMvlDWn7whqPns5b+/v09cxF/ZYkskyYsCagCSTIi0IrEePcm3qSXjz3ZkdTFIFI44hbQdW+hNUaRe1j02XbOV6BHYM1COt4sGRll5MQWyYs2MD1Gyv8P8beSJsyH6Ejca1yFV4mGi1f8Am+0HTBJ/hiSWUmJ7Y0Ad3LVDLuLxzOLl7sI+O+i/PwcoXiP5k3/8F2/SHyFg4FD8TWMdceN/m8WW+gKTg5hsxSQZpgpBLlQsr21rnh9xabybMk/qObrSpV6TTVphAKn+7t8ULteG7kyM53g+MCfbCu2hU2Zwmbcaf4SMe3j6mizNhGXqsQE6z3oAHtiw6rM4OLUKcJuazvdLC7/yxvt2BdG95YUeZoQoz7u/lutragXYYMTWgyjDZ7GW4qlh49nPZ78Or06rwLfRxBj+rwaxhbB3zNxC60tY5aVDTQBw9N9QAOM66VjJZiHQdlYgDWqfuoDHUV2K2D24IP9g6CfRok0tHBLmxvn48CVwZ4NBfD2d7+bgBgB05qkKCypQNf+YA5cJkro3xwPFgH1tGlIGS4ET6gkYVVJkDh7ExJlDCqakPWTbhpAm0cRbceuENQ3pco4U6FDHyBQo2VAKG5yj0oI3QplZnAkAtBCdmRQ+BGwrD06DpySLdq0a06URRry4TPZYPiw+XaUjboBQvDNfiGDX51FMNj5A7dEAqHYzVv1N9F4qYbminUwvA7XXVnehd2oo8/hqunWBOnzR3Y3r60GneOuUcJbSHQ+wi9sxpeXR63T15vb6dw7dHVEHHv1cSgBGc1eggZDyBxrEx8COWgQJcrT5T2tf2Lh40mbjL4uOlhbLUmjmQIBQ8BnYGhQ29LJ7BXFZjyWP6HtbkTm+fWQDvuebI1dMjlMIHhnVMBaSFRY72KjGk0LxubQEZrzad08CRfOCtLEeI6V5ryx+DTk6vYttbPV3srmOt3/6TGKCqhsQa6oVnGZwjcAM4LVc9PEFSODYaS2EJADHFeDGvqkXI/Q8qSmjJRFX1CjIa89AHsKo0M3tVCpHQVrMP6pwePonSoq8hYgzN0ZMfW+ZOTW6EVmrDjlUQQVuLqNivA11PsrXPW+RWHft4/gGvDG3qhJHDP6H3NhNJUmbpoPIRGGj8RHUZKSkr6FL48SsCoDKCML8djJSiodVJ9N++sg5wuJzFwpT1Ys1kC6Jr8Kd0T8FgXiyuCQoUK4rthxCZWvdjbrA85j7NGM2f9W6tZK9QPU0zAedgrNFeGrMU2smja0LeNkc2zhGaxjSnuJmGZ9YHEF4sR93jt9HJJ2z9KdBVLv9089pzYq6TytP6XVrl4HMTYq8tmBnwNj713PeLV0GSq2Np0iXWjvsXqn2bO5c1yNfb9/7E0Ppt/Cw/B0AxcH1G9KsKTs2eDJvXjh5ng/dseWy7/Bi1eei4=",
+    "sidebar_class_name": "get api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Transformations: list",
+    "permalink": "/docs/api/transformations-list"
+  },
+  "next": {
+    "title": "Transformations: update",
+    "permalink": "/docs/api/transformations-update"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "api/organizations-get",
+  "title": "Organizations: get",
+  "description": "Get a single organization by ID.",
+  "source": "@site/docs/api/organizations-get.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/organizations-get",
+  "permalink": "/docs/api/organizations-get",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "organizations-get",
+    "title": "Organizations: get",
+    "description": "Get a single organization by ID.",
+    "sidebar_label": "Organizations: get",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJzVVllz2zYQ/is7yEuioXyl46ScTmcU56gyaZPx0TzYnhIiViISEGCApW1Vw//eWYCSRTup3cfqRSS43x4f9loJkosg8nPx0S+k1X9L0s4GcZkJ16CPb1Ml8uHnfIEkMqEwlF43fCRy8Q4JJARtFwbBbYnDbAnT1zsX9sI+efIEPqGvdQis58Ie47dWe1Q5FG5gwaNUxQYiqYJP0ssaCX24sOOh+FQVOZxWCK3V31oErdCSnmv04OYDXy6syETAsvWaliI/X4lXKD36SUuVyM8vu8tMNBtDUcDKGkUuhvZEJjQH3Uiq7jHxKE9EJnwfvMjJt5iJQEvDpoKuG4PsaFlhLUW+ErRs4hfy2i5EJvBGRplc7L9QL18c7r/cUwf7B88PD/cWs/rn8uWh6DgWj6FxNmBgJQd7e/w3dHb7YsEjeY1XqCC0ZYkhzFtjliITpbOElhgum8boMsrvfgmsY3XfUTf7giXnSOM5j0gnD/7S6nvR/ItH09eiy/o7+E/ACOkyYdzCnXnzMPqDWzg4O/7AoNK1lvzyYdBRL9jx7Ul6hJMnUYxtxAx80ABLdZmQSnkM4WHApBeMUTivtJWEj8AdbQl38ZeJn/b27ycMlwondUoBmEttUIko/fz70s6vLyUJwxi0De18rkuNlqC57QiCzSpsPJaSuDLm0gTMRI1UOe5DqfPEssvF7nZB7a6GJdrFSvdX6zpuOQlERdSEfHdXNnocpFUzd7NDXpYYyPnlTulqkYkr6bWcmUhbLCNt5y5SqCkW3ekGAZNP074+ZMn10WWCTabo93f27hH9BIZoeO3KtkZLfYPilgdDkvmQm8odYBswwPvPp/D0/cnHP+AzzuDUfUX7DObOgxyo2IGJMRHFXQcDBejbD0i4kkarqIkYD9rC8N4qlAr9poX/5q6B3LaTyJ/2d2A0+jgjqS3IqC66MxpdWAAYw1EiCZau9RCWgbAGqWptdSAvyXlwnoMCqvCO+4BWNU5zsnh3pRUqnipR0bC9R0PRbADpEXQILSq41lRBaLDUc11CaaSuA2hbmlZpu4BClrHkp6oAaRUUbUA/TQPogKOaRlFMmpmf457FTXATpXr2yEExoK/o+UteFGniFNB4nOubHv7W+VpSfgeZQxKGXzjU8ZdrGkcbv25G40CcD8cwGh07g+NXMqCCSWzjkXrvDDw9fjU5ejYa5XAW0CeKZAh6YVGBdwYDUCUJFM61jReh/XZ9Jv23I7z3mxVuzXWYO2M4RyqERhKht1B4DK71JZ4uG8xlGYlJ6o5cXTsLk3gWWFcRx38GxbXXhPyg0GB6ihnTI497ncBKE3KwRrB8451qS4rPtTZcPxa3v5zE4TX8vj5b05zu/YOeY7ksDSai+zSr5BWCtIA3jU4bE5CusedQcbYwEQXeNEVKPQZ/rpCrJKVMhGLIOKOhbgOBW5eRxeskxKATch7Ta4C4xqBZxoy1eIWe9bhUPzWbLQ3313HQCqF0CtfRrAkfltgb7x0vV4nan/b24czKPr1QMbm/8/3aBZeptqlpbFxjxHNOh5lWios+hz9vJWDW0g+bPpt86zzUHJxCktoEcPZuC+Aw5Xa6ZxAwNYuTfqODeG8YuYldj+dS4wLVMu4p/S43XGbhO9vs6nbj+R8ttv2EJ7yh3cZIbTn8Ni0/aWSeizs7aH5nr73MROUCseRqNZMBz7zpOj7+1iJvROeXt/MxzlWlAz/fzuofEvl0Tcqzx8X0o4j6Q2mXcVablt9EJr7i8v6i3l12mUj9N7qbhLgtNrQFv7fV8tjfbB3v3pyKrvsH9mWnsw==",
+    "sidebar_class_name": "get api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Organizations: destroy",
+    "permalink": "/docs/api/organizations-destroy"
+  },
+  "next": {
+    "title": "Organizations: list",
+    "permalink": "/docs/api/organizations-list"
+  }
+}

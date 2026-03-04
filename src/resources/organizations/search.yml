@@ -1,0 +1,51 @@
+get:
+  tags:
+    - Organizations
+  summary: 'Organizations: search'
+  operationId: Organizations:search
+  description: |
+    Search organizations by name or other criteria.
+
+    ### Permissions
+    Required: `organizations:read`
+
+    ### Query Parameters
+    - `query`: Search query string
+    - `page`: Page number for pagination
+  security:
+    - BearerAuth: []
+  parameters:
+    - name: query
+      in: query
+      description: Search query
+      required: false
+      style: form
+      schema:
+        type: string
+    - name: page
+      in: query
+      description: Page number for pagination
+      required: false
+      style: form
+      schema:
+        type: integer
+        example: 1
+  responses:
+    '200':
+      description: Search results retrieved successfully
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              collection:
+                type: array
+                description: Array of organizations
+              totalDocs:
+                type: number
+                description: Total number of documents
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
+  deprecated: false

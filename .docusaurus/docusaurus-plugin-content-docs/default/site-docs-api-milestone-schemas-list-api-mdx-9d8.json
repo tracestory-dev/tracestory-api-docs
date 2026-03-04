@@ -1,0 +1,35 @@
+{
+  "id": "api/milestone-schemas-list",
+  "title": "Milestone Schemas: list",
+  "description": "Retrieve a paginated list of milestone schemas.",
+  "source": "@site/docs/api/milestone-schemas-list.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/milestone-schemas-list",
+  "permalink": "/docs/api/milestone-schemas-list",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "milestone-schemas-list",
+    "title": "Milestone Schemas: list",
+    "description": "Retrieve a paginated list of milestone schemas.",
+    "sidebar_label": "Milestone Schemas: list",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJzdVllvGzcQ/isD+iURVj6SPC2KAsrVOkga11aaB9vAUuSsxIRLboZc2aqg/14MubosOyj6WL94Rc758ZtjKaKcBlFei0/GYojeIVypGTYyiNtC+BZJRuPduRblVqSXKK0JURRCY1BkWpYTpbjESAbnCBJaOTVORtTAkuBraDZeQrZxfONu3NHREVwgNSYE4124cZf4ozOEuoSqeeiUUOpqrfVnh7SAC0mywYgUbtwQqlZOsSrhQk4RXNdMkKD2tI7GeJelyOtOxXNdlfDe2IgEkwX0p3D+9saJQgRUHZm4EOX1UrxGSUijLs5EeX27ui1Eu3GcBJxsUJSC/YtCGEbjBwd4gNHToYlCUJ+8KGtpAxYixIVlu7WnhmNKQIhyKeKi5XPjIk6RRCHwXjYty56tVsU2nnWmPw/qMRD+SzghknFTsWKACEPrXcDA9y9OT/nfvtePTzEDqCeShtAphSHUnbUctvIuootsS7atNSohd/ItsMHlYUB+8g0VE7UlJnQ0ORzlrUWVw9jISiJ5CM2ITx+NUqwKEX2U9q1XYcdOftwDQ2MWXb+8r0F71TXoYhCr9FeIV6dnhyAx59DFPlOopbGoRZJ++bi0J/P3rjAMwbjQ1bVRBl2Edltugt1qbAkV1+rmnRuMM891P8UEnmTei5OHBZmqhObrGujIilLMYmxDeXIiWzMM0umJvz+OJBVr0uJYeWbOXJKRE5teI7HFuNonDE1MDBtvNGB0cd6/vFT88qtCsMuc8Nnx6QHSR7CvDW97qPsOwP0D9nHlw/EMHyp2AQN8+DqGZx+uPv8BX3ECY/8d3fNUunLPxDGMrE1aXDYYYoC+fkDCXFqjk6XI+mAc7D/VDKVG2rTE3/0dRL8bJPLV2TEMBp8nURoHMplL4QwGNw4AhvAmgwQL3xGERYjYgNSNcSZEktETeOKkIM7wQfiATrfeMD/Iz41Gze0gGfI0la4PtHeU3AaQhGBC6FDDnYkzCC0qUxsFykrTBDBO2U4bN4VKKuU7xz0XpNNQdQHpPHfzF5zVeRLFbJnxuexR3CQ30rpHL3qo9uCrevxyFFXu1hW0hLW579Xfe2pkLB9olpCF4RdOdfjtLg6Tj183c2ZP/CYNkMHg0lscvpYBNYxSg0rQk7fw7PL16M3zwaCELwEpQyRDMFOHGshbDBBnMoLG2rj0EIZ2SzLb347EPm42uDMnofbWMkdmCK2MEclBRRh8RwrHixZLmdpblc298U3jHYzSWWBbVZqlBVR3ZCLyh0aL+Ssxpte87G0CG82au3QILN/PjPS9aRG7N3272Ltfn61hzu/+0dSoFspiBrqn2UzyTuEA71uTlxKIpsEeQ81sYSAqvG+rTD1W/jpDrpJMmaSKoWBGQ9Px4FmXkcO7LMRKV9ET5p8B0gqAdpEY63COxHZ8rp+G3SrLLXUYjEZQXuM6mzXg+yX2jsjzopKhfXV6Bl+c7OmFmsH9xO/rplymxuWmsQmNNV4yHSZGay76Ev7aSsCki0/2eXb53hM0nJzGKI0N4N3DFsBpyl26FxAwN4urfhvKKyImbFLX41HU+hAbmWZpv3ccrJQlPLYxLrcD/f+1PParQMT7eNJaaRzDlObjsp+m1+Jgmt4WYuZD5LvlciIDfiG7WvFx3tp4xmoTeG5uR/WTeP500Xw0vu+42K6wc2k7FhG8Tf57r09skj/zt7Oibp3ebneEtHEXInf4BEJW5Mbbxh2tg42QrWxWmd/ejcVq9Q8XiJQL",
+    "sidebar_class_name": "get api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/docs/api/tracestory-api"
+  },
+  "next": {
+    "title": "Milestone Schemas: show",
+    "permalink": "/docs/api/milestone-schemas-show"
+  }
+}

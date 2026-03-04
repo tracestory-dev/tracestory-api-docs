@@ -1,0 +1,1 @@
+{"parameters":[{"name":"organizationId","in":"path","description":"The unique identifier of organization","required":true,"style":"simple","schema":{"type":"string","example":"17d876180d2123660gbm9c86"}}]}

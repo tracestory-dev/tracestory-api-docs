@@ -1,0 +1,35 @@
+{
+  "id": "api/products-list",
+  "title": "Products: list",
+  "description": "Retrieve a paginated list of products.",
+  "source": "@site/docs/api/products-list.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/products-list",
+  "permalink": "/docs/api/products-list",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "products-list",
+    "title": "Products: list",
+    "description": "Retrieve a paginated list of products.",
+    "sidebar_label": "Products: list",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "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",
+    "sidebar_class_name": "get api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Products: get",
+    "permalink": "/docs/api/products-get"
+  },
+  "next": {
+    "title": "Products: update",
+    "permalink": "/docs/api/products-update"
+  }
+}

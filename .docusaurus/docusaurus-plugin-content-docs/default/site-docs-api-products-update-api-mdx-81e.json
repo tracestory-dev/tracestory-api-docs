@@ -1,0 +1,35 @@
+{
+  "id": "api/products-update",
+  "title": "Products: update",
+  "description": "Update an existing product by ID.",
+  "source": "@site/docs/api/products-update.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/products-update",
+  "permalink": "/docs/api/products-update",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "products-update",
+    "title": "Products: update",
+    "description": "Update an existing product by ID.",
+    "sidebar_label": "Products: update",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJzNVktv2zgQ/isD5tIach5tT8JiASdtsSl22yCP7SExoLE4tthSpEpScbyG//tiSFmW4xQF9rQ+ycN5fvNci4ALL/J7ceWsbMvgxTQTtiGHQVlzKUXev+RtIzGQyIQkXzrVMIfIxV0kAxqgJ+WDMgtokgjMVnD5/vjBPJijoyO4Ilcr75U1/sFc049WOZI5FM3WwNKpQEXPjqGCK3RYUyDnH8y4Z72URQ63FUFr1I+WQEkyQc0VObDzrfUHIzLhqWydCiuR36/FOaEjN2lDJfL76WaaiaZXHxkM1iRy0VsRmVAcYoOhOoj7V/ZFJlwXpMiDaykTPqw0G/CqbjQj6cuKahT5WoRVE1+CU2YhNuwcS5MP51aumOMl1GUPtcSAIhOlNYFMYH5sGq3KmMeTb56F1kN7KkRXttlNyb1OJvdcvxes+yZJTrOtp3b2jWKQjeN6CYp89HLHu4uq5x1q3YHGWve1DN5ewCYTKKXiwFBfDeQY5E0mrFugUf9gQupAPBPK35neghywzKzVhCaaoCeMSTqIaehbn4bPXDkb/j3PeiT4xhqfQntzenqYzS4L0HbqfFuW5P281XrFHr87PTsU4kJmV1KOYY5Kk0zcb1/mtq6DpWOGMSjj2/lclYpMgGbXoREDSY2jkj0S+Ry1p0zUFCrLY6FpY/K5M3Jxsu3hk3XfPJvYfu5x21yt0yIXVQiNz09OsFFjj0bO7NNxcFiSD9atjktbi0w8olM40xGw2Apcv9e7dvjwX3LDvTy3w9q/7e3C5Oqy6x4suXs2mWDHE3Rnx6cH3X8E+9Lw3pZtTSZEfNMMg/0MMZGHxjPB1pOHT19v4dWnmy+f4SvN4NZ+J/Ma5tYB7qk4honWUaobDh66agOER9RKRk2B5UEZ2E96RSjJ9fP4D7uEYIdOEj+dHcNo9GUWUBnAqC66Mxo9GAAYw0UCCVa2deBXPlANKGtllA8Og3VgHQcFoaJn7gMZ2VjFlebso5IkeUVERcOm7QxFsx7QESjvW5KwVKEC31Cp5qqEUqOqPShT6lby2imwLG1reD0AGglF68ldyrhR3nBUl5GVkmbGp6sp3wc3kbJDL1go9uArOvySF0VaJgU0jubqqRP/aF2NIX8mmUNiht841PG3ZRhHG7/3u26PnYljGI2urabxOXqSMInjIELvrIZX1+eTi9ejUQ53nlyCCL1XC0MSnNXkIVQYQNJcmZgI5YbNnfTv9nHnNyscLGmYW625RiqCBkMgZ6Bw5G3rSrpdNZRjGYFJ6i5sXVsDk0jzrKtwhLLIoEiLPYNCkqb0FSumk7zudAIrTZLDcvDMvx0w/F0rzf1jaPiShsD++5a2hTnl/U81p3JVakpAd2VW4WN3xDQqXT8QVE0dhpKrhYEo6KkpUumx8NeKuEtSyURR8hlXNNStD2C3bWRomZhY6CZYR+mvh3ihkF7FijX0SI712NQ/NZstNQ/nsVeSoLSSttFsAd9vsQ/OWb6WErTvTs/gzmBXXiQZ3L84v2bBbapMGhq9ayzxlsthpqTkps/h7x0HzNrw043BJj9aBzUHJymg0h6seT4COEwclnsGntKwuOmONYh5o4hNnHq81BrrQ41xoXdnWn+YwsuX6Xp3Df2/j9Tu+gj0FE4ajcpwvHFdrrsFe7+9Sb3IRL67T6eZqKwPzLBez9DTndObDZN/tOT46p3utmncwlJ5/t4t9J9C9mob/etfRvGzGDoimlVc6rrlfyIT32m1d2ZvpptMpOkanUzvF8mVMU+FgfzBXcsHQn+WXN3dikzMupu5tpJFHC75+MRlMm9jtPEai7S10GgWLS6YN6nk379CY6SK",
+    "sidebar_class_name": "put api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Products: list",
+    "permalink": "/docs/api/products-list"
+  },
+  "next": {
+    "title": "Qr/{id}",
+    "permalink": "/docs/api/qr"
+  }
+}

@@ -1,0 +1,105 @@
+get:
+  tags:
+    - Products
+  summary: 'Products: get'
+  operationId: Products:get
+  description: |
+    Get a single product by ID.
+
+    ### Permissions
+    Required: `products:read`
+
+    ### Path Parameters
+    - `productId`: The unique identifier of product
+  security:
+    - BearerAuth: []
+  parameters:
+    - name: productId
+      in: path
+      description: The unique identifier of product
+      required: true
+      style: simple
+      schema:
+        type: string
+        example: 62fe9ae8ed3008d231da2c81
+  responses:
+    '200':
+      description: Product retrieved successfully
+      content:
+        application/json:
+          schema:
+            $ref: "../../models.yaml#/components/schemas/ProductResponse"
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
+  deprecated: false
+put:
+  tags:
+    - Products
+  summary: 'Products: update'
+  operationId: Products:update
+  description: |
+    Update an existing product by ID.
+
+    ### Permissions
+    Required: `products:write`
+
+    ### Path Parameters
+    - `productId`: The unique identifier of product
+  security:
+    - BearerAuth: []
+  parameters:
+    - name: productId
+      in: path
+      description: The unique identifier of product
+      required: true
+      style: simple
+      schema:
+        type: string
+  requestBody:
+    description: Updated product data
+    content:
+      application/json:
+        schema:
+          $ref: "../../models.yaml#/components/schemas/ProductsupdateRequest"
+    required: true
+  responses:
+    '200':
+      description: Product updated successfully
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
+  deprecated: false
+delete:
+  tags:
+    - Products
+  summary: 'Products: delete'
+  operationId: Products:delete
+  description: |
+    Delete a product by ID.
+
+    ### Permissions
+    Required: `products:delete`
+
+    ### Path Parameters
+    - `productId`: The unique identifier of product
+  security:
+    - BearerAuth: []
+  parameters:
+    - name: productId
+      in: path
+      description: The unique identifier of product
+      required: true
+      style: simple
+      schema:
+        type: string
+  responses:
+    '204':
+      description: Product deleted successfully
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
+  deprecated: false

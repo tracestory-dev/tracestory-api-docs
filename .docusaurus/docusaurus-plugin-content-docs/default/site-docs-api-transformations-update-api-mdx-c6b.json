@@ -1,0 +1,35 @@
+{
+  "id": "api/transformations-update",
+  "title": "Transformations: update",
+  "description": "<h3>Warning</h3> <p>This endpoint <strong>allows only</strong> update the dataSchema of the milestone destination, which includes the ability to change milestone aspects as well as add or remove origins.</p>",
+  "source": "@site/docs/api/transformations-update.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/transformations-update",
+  "permalink": "/docs/api/transformations-update",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "transformations-update",
+    "title": "Transformations: update",
+    "description": "<h3>Warning</h3> <p>This endpoint <strong>allows only</strong> update the dataSchema of the milestone destination, which includes the ability to change milestone aspects as well as add or remove origins.</p>",
+    "sidebar_label": "Transformations: update",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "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",
+    "sidebar_class_name": "put api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Transformations: show",
+    "permalink": "/docs/api/transformations-show"
+  },
+  "next": {
+    "title": "Welcome to Tracestory API Documentation",
+    "permalink": "/docs/intro"
+  }
+}

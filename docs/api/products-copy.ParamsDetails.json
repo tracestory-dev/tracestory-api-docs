@@ -1,0 +1,1 @@
+{"parameters":[{"name":"productId","in":"query","description":"ID of a single product to copy (deprecated in favor of body productIds)","schema":{"type":"string"}},{"name":"insights","in":"query","description":"Whether to copy insights as well","schema":{"type":"boolean"}}]}

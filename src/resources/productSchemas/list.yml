@@ -1,0 +1,51 @@
+get:
+  tags:
+    - Product Schemas
+  summary: 'Product Schemas: list'
+  operationId: ProductSchemas:list
+  description: |
+    Retrieve a paginated list of product schemas.
+
+    ### Permissions
+    Required: `productSchemas:read`
+
+    ### Query Parameters
+    - `page`: Page number for pagination
+    - `productId`: Filter by product ID
+  security:
+    - BearerAuth: []
+  parameters:
+    - name: page
+      in: query
+      description: Page number for pagination
+      required: false
+      style: form
+      schema:
+        type: integer
+        example: 1
+    - name: productId
+      in: query
+      description: Filter by product ID
+      required: false
+      style: form
+      schema:
+        type: string
+  responses:
+    '200':
+      description: List of product schemas retrieved successfully
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              collection:
+                type: array
+                description: Array of product schemas
+              totalDocs:
+                type: number
+                description: Total number of documents
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
+  deprecated: false

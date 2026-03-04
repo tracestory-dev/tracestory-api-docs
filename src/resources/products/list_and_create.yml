@@ -1,0 +1,113 @@
+get:
+  tags:
+    - Products
+  summary: 'Products: list'
+  operationId: Products:list
+  description: |
+    Retrieve a paginated list of products.
+
+    ### Permissions
+    Required: `products:read`
+
+    ### Query Parameters
+    Includes standard pagination and filtering by organization, product schema, and search terms.
+  security:
+    - BearerAuth: []
+  parameters:
+    - name: search
+      in: query
+      description: Search by name or identifier
+      schema: { type: string }
+    - name: productSchema
+      in: query
+      description: Filter by product schema ID
+      schema: { type: string }
+    - name: currentPage
+      in: query
+      description: Page number
+      schema: { type: integer, default: 1 }
+    - name: organizationId
+      in: query
+      description: Filter by organization ID
+      schema: { type: string }
+    - name: limit
+      in: query
+      description: Results per page
+      schema: { type: integer, default: 10 }
+    - name: is1toN
+      in: query
+      schema: { type: boolean }
+    - name: isTransforming
+      in: query
+      schema: { type: boolean }
+    - name: dashboard
+      in: query
+      schema: { type: boolean }
+    - name: notInProductSchema
+      in: query
+      schema: { type: string }
+    - name: order
+      in: query
+      schema: { type: string, enum: [asc, desc] }
+    - name: sort
+      in: query
+      schema: { type: string }
+  responses:
+    '200':
+      description: List of products retrieved successfully
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              collection:
+                type: array
+                items:
+                  $ref: "../../models.yaml#/components/schemas/ProductResponse"
+              totalDocs: { type: integer }
+              limit: { type: integer }
+              totalPages: { type: integer }
+              page: { type: integer }
+              pagingCounter: { type: integer }
+              hasPrevPage: { type: boolean }
+              hasNextPage: { type: boolean }
+              prevPage: { type: integer, nullable: true }
+              nextPage: { type: integer, nullable: true }
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
+  deprecated: false
+post:
+  tags:
+    - Products
+  summary: 'Products: create'
+  operationId: Products:create
+  description: |
+    Create a new product.
+
+    ### Permissions
+    Required: `products:write`
+  security:
+    - BearerAuth: []
+  requestBody:
+    description: Product data to create
+    content:
+      application/json:
+        schema:
+          $ref: "../../models.yaml#/components/schemas/ProductscreateRequest"
+    required: true
+  responses:
+    '201':
+      description: Product created successfully
+      content:
+        application/json:
+          schema:
+            $ref: "../../models.yaml#/components/schemas/ProductResponse"
+    '400':
+      description: Bad Request - Validation error
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
+  deprecated: false

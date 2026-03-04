@@ -1,0 +1,35 @@
+{
+  "id": "api/transformations-destroy",
+  "title": "Transformations: destroy",
+  "description": "<p>When you delete a transformation, not only will the document itself be deleted, but also the milestones that record the transformation of both destination and each origin.</p> <p>If the target product of the deleted transformation has no other associated transformation, the product itself will also be deleted.</p>",
+  "source": "@site/docs/api/transformations-destroy.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/transformations-destroy",
+  "permalink": "/docs/api/transformations-destroy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "transformations-destroy",
+    "title": "Transformations: destroy",
+    "description": "<p>When you delete a transformation, not only will the document itself be deleted, but also the milestones that record the transformation of both destination and each origin.</p> <p>If the target product of the deleted transformation has no other associated transformation, the product itself will also be deleted.</p>",
+    "sidebar_label": "Transformations: destroy",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJztVt9T2zgQ/ld2xEubMQHS4654GGbCj7amJbQQmpLCXBRpHQtkyZXkEJPJ/34j2QGSXp+uj/cUR9pdffvtp9XOiaMTS+LvpG+osqk2OXVCK0tuI8LRMiMK/5/EZL84GGSooNIlcJToECi4Fa8IlHaglazgQUgJLkPgmpU5KgfCWZQpjLHx5hGMSwdUWh0McyHROq3QgsuoA4NMGx62Vk8BncJYuww4WidUvUYVB6QsA23ERKj2/lZxAPvFQZLWEaiZoIPCaF4y5yMEbDWQ9fgZtaA0aJehAWqtZoL+bBaFEMuITXYh7ZDSc54BC4mILtAEz4STeJ3v2CdjdEUiUlBDc3RofF3mRNEcSUycvkdFIiJ8LTKkHA1ZLxGJiMEfpTDISexMiRGxrpLe3Yq8kEgiYlmGOSXxnLiqCDvOCDUhEcEZDTYxseN+vrdbHD7+cZpcPSY7PZHYRF3ssqPkz+S++Pb16HSvjdVpdt3pTflgd/ty8EWci6Rz9tfbvd4dexzm7+6H76/enB9f5L3OdTWklA4Hifh0dLrDOl+ry0F+GOzvevIsH4rh4FReD5KdYT68P3t/9dgb9O7Ojk+8fXH97Ys4vzvp9O66s95d0jnvy732btF5W04HP7YH6dUZ/TtNc7q3M8k7H6bZ4UdefJzOhpn80GGdL1dksYieWVxhPeFLQgvqst9K52Jx671toZVF6/c72zv+56cj6lp6k8Vi4SEUBpnXG4lTKi1GJEeXaa+ZWlBBIi4jMdlaTcduzdfzW3iIaKZLMZVGevk4V9h4a4sWYtNSxcd61naGMn//TNVmOicRmVIj6FhijezWE5XqkKhwgYP+kwd0PyckIkwrR5nz9hHxR9Y57rS3f6J2A1a94bhpEwH3jbpRGxvQLV2Gygn2tNjPcN2xtGjhdNCHV6eX5z0Y4Bj6/qq8hlQboCsh2tCVMnj5uqJ1FpoCA4UplYKHSOGqgVABgDbisWkLoVDtGtwGfNAP4PRLkOi3dtrQap2PHRUKaAgX4LRaNwoANuGoJsm3UQO2sg5zoDwXSlhnqNMGtPFJhe6yCh9Q8UILFfrYVHDkMK7qQNpMqGqANgeFYy1QgyCsLZHDg3AZ2AKZSAUDJqnILQjFZMmFmsCIMqZL5RI+Cu10VFo0CR/5rDo+qySYYh3Z83PRsPiUXJfzhj2nYbRC36jhr0YxOkRq0IygMJiKWeP+Lgg3XvOMoTaGfZ/q5t2D2wxnHIyWpVgx94ub0GpdaImbh9Qihy5jaG2g3mgJry4Ou0evW60YriyamiJqrZgo5GC0XL5AHFOhQiGEgQJNLqyXtK3jf35aaHD7gM+LFlItpdeIfyWoc2gUjAxaXRqG/arAmLJATB3uSOe5VtANa9bHGhmkfBTB6MEIh/6jvv/+Kyim8bxoYoIPWnu+lIP19s0zFb6fH9oXO5ehj63uL9eWNNd1/yRSZBWTWBPdyCyjUwSqAGeFqF85cCLHhkPu1eKJGOGsGNXS885hoKCNZIIr2ihMGHlpHejlNVL4UBt5p0unDdZ/LVhkpUFZBcUqnKLxcXR9f3J/LJMCldu0giMwzXGZzZLw1St2Yow2dqmhP7Z34ErRRl7IPblnvr5q4q+pUHXTeILmPd54OYwF5/7Sx/D12SLMO0LZMk0F86BWRXWj3mkDuU+Oo6NCWvCDzSo+nyZ9KfcILNbN4tJTIVwFoW4YuAldjywiUmjrcqp8/26ewvUBBJ4nkJVePQ99HZX7fwb87zNgMyQ4nLmtQlKhfG3CozxvHvXvazOKJZEfPtbGltuIZNo6bz6fj6nFKyMXC7/8o0RTkfj77fMLHl5+Lqz/fp4qflnkVxfN0PMafoW4WaSqCoOCLLGeZe6x+rcha3G7WM45vx9Lc2YzHj+B8RPL0+B0fPLppH9CFot/ACTEkOM=",
+    "sidebar_class_name": "delete api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Transformations: create",
+    "permalink": "/docs/api/transformations-create"
+  },
+  "next": {
+    "title": "Transformations: list",
+    "permalink": "/docs/api/transformations-list"
+  }
+}

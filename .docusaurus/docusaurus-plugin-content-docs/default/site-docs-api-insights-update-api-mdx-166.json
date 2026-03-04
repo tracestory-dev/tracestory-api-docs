@@ -1,0 +1,35 @@
+{
+  "id": "api/insights-update",
+  "title": "insights: update",
+  "description": "insights: update",
+  "source": "@site/docs/api/insights-update.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/insights-update",
+  "permalink": "/docs/api/insights-update",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "insights-update",
+    "title": "insights: update",
+    "description": "insights: update",
+    "sidebar_label": "insights: update",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJy1Vm1T2zgQ/is76peWMZCYwoHn5mZ4a2taQgukKWmZi2KtYwVbciU5YDL57zeSHJMA9+0un5zV7mr32We1OyeGTjSJfhIuNJ9kRpPbgMgSFTVcipiRqD2JqpJRgyQgJVW0QIPKWs6JoAWu6MWMBIQLEpGSmowEhKFOFC+tQxIREhCFvyuukJHIqAoDok2dWw+aF2VuL9BJhgUl0ZyYunQnRnExIQHBB+p0IrLXDXfYfne/w8Juyvb2OoweHCT7e2SxCNqYjLxDsQwnQ8pQ/W8B6fF1cbBbHj2+P4v7j3G3x2Mdi8vd5Djei+/KH9+Pzw62sD7LbsLejA12O1eDb/yCx+H5H/sHvWnyOCw+3A0/9ncuTi6LXnhTDymlw0HMvxyfdZPwe301KI6c/rSXnxdDPhyc5TeDuDsshnfnH/uPvUFven5yavXLmx/f+MX0NOxNDx960zi8uM4PtnbLcL+aDX53Bmn/nP6dpgU96E6K8NMsO/rMys+zh2GWfwqT8FufLBa3HhfU5kiy2ub+ArdECoPC2DNaljlPHGu2p9oqzFdR48ZhdM5z1EYK1J5Ml/6CtRL8vA2WKMvxFBN7WirLScNRW2++uM9rsQjIjObV6yelkqxKzCtni8VKEVvinNBag0whRVWgMC4v8DFbejcXke4uWfFN9sIUDyjuI9vpdPZZuNNlNEz2u/6WdZY5gS6l0D6psNN9FWPPWqvinDAsFSYujCilucbndG7bFdp+LdBk0rZyWTkwbVtGZHupuT1vvmK2sFxHNVu2dqVy2zjGlDra3qYl39RUsLF82DKKJraUqt5KZOEgUZyOc/SR3gbEsuDyiUCnLzBue2iJZit4QvSpglykcpVK120AcPg1bshIXYktE1Bpj0d3q/Oi5d/AujWcyKRq6/xL/BJv3sBhZTIUpiG1FV5n+Nyw0qjhbHANb8+uLnowwDFc2zfnHaRSAV1zsQWHee6smr7S0FACKMxozpnz5N4s4MIFIBV/9OTzPNjywb2BT/IejFwNEu1Rdws2Ni7GhnIB1Llz4Wxs/BIAsAnHHiSoZaVA19pgAZQVXHBtFDVSgVQ2KTAZPgsfULBScmGgVHLGGTIY196RVBMqmkCbi9y1GqhC4FpXyOCemwx0iQlPeQJJTnmhgYskrxgXExjRJJGVMDEbARUMRpVGFbORzSq0WcVOFb1ni09DLt0md8hYg56RMFqDb9Tg56MYHSFVqEZQKkz5Q2P+QaqCmuiZZQReGf60qW5O782mu+Ov0bIUa+pWuAkbG5cyx80jqpHBYZKg1g56JXN4e3l0ePxuYyOCvkblIaJa84lABkrmqMFk1ADDlAtXCK6gRFVwbSmtvf+vraCJ2zp8EmpIZZ5bjmQIJTUGlYCRQi0rleB1XWJEEweMd3csi0IKOHQybX2NFFI2CmB0r7hB+8EwR//lGNNYXjY+wTr1lqt00Fa/6Wf3XbQjYOXkyk2K9fOlbAmzr/sXnmJSJzl6oBuaZXSGQAXgQ8n96gKGF9hgyCxbLBAjfChHnnrWeJCh7RJPGWeKOrCMhqLSBuSyjQTeeyVrdGWkQv9Xg8akUpjXjrECZ6isH+n7p7DXJjlHYTY1ZwiJZLjMZgn4eoudKiWVXnLofacLfUEbeiGz4J7b+oqJbVMu/KPRhmYtdiwdxpwx2/QRfH/SgHFlgAtdpSlPbFDrpPolPkgFhU2OoaE81yDF8yfApklX6R6ARv9YXFkouKnB1Q0dNu7Vc+NXalNQsfL4vzKm1t7odk4bfDDbZU65sI7cQJo3I2xlaw1I1A4xu8JmUhurMJ+Pqca+yhcLK/5doar9irGcV27OMa7t97/M1PnTokPeXjZT/B2Q4PUYGyEV9cpsIwG5w3p9TV7cLpbz/b+Pwt+2XIDbMOxy7I+OvbdN27crGi8WOTvL2w3ia/+aBGTcLISFZNZE0Xu7wdF7n6d0AbulxsnmJKdiUtGJ1fUu7e8fwaJTbA==",
+    "sidebar_class_name": "put api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "insights: list",
+    "permalink": "/docs/api/insights-list"
+  },
+  "next": {
+    "title": "Milestones: create",
+    "permalink": "/docs/api/milestones-create"
+  }
+}

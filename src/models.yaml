@@ -1,0 +1,34 @@
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: |-
+        JWT Bearer Token Authentication via [Zitadel](https://zitadel.com) (open source).
+
+        Include your JWT token in the Authorization header.
+
+        **Identity Provider:** `https://auth.tracestory.com`
+
+        **How to obtain a token:**
+        - **Client Credentials (M2M):** `POST https://auth.tracestory.com/oauth/v2/token` with `grant_type=client_credentials`
+        - **Authorization Code Flow:** Authorize at `https://auth.tracestory.com/oauth/v2/authorize`, exchange code at token endpoint
+        - **OIDC Discovery:** `https://auth.tracestory.com/.well-known/openid-configuration`
+
+        **Token format:**
+        Authorization: Bearer <your-jwt-token>
+
+        **Token payload includes:**
+        - `accountId`: Account identifier
+        - `userId`: User identifier
+        - `iss`: Token issuer (`https://auth.tracestory.com`)
+        - `aud`: Token audience
+        - `iat`: Issued at timestamp
+        - `exp`: Expiration timestamp
+  parameters:
+    $ref: "./parameters/_index.yaml"
+  schemas:
+    $ref: "./schemas/_index.yaml"
+  responses:
+    $ref: "./responses/_index.yaml"

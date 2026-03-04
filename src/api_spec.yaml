@@ -1,0 +1,88 @@
+openapi: 3.0.0
+info:
+  title: Tracestory API
+  contact: {}
+  version: '1.0'
+  description: |-
+    # Tracestory API Documentation
+
+    ## Authentication
+
+    The Tracestory API uses [Zitadel](https://zitadel.com) (open source) as its identity provider. All API requests require a valid JWT token obtained from `https://auth.tracestory.com`.
+
+    ### How to Authenticate
+
+    1. **Obtain a JWT Token**
+       - Use the Zitadel OAuth2/OIDC endpoints at `https://auth.tracestory.com`
+       - **Client Credentials** (machine-to-machine): `POST https://auth.tracestory.com/oauth/v2/token` with `grant_type=client_credentials`
+       - **Authorization Code Flow** (user-facing apps): Authorize at `https://auth.tracestory.com/oauth/v2/authorize`, exchange code at `https://auth.tracestory.com/oauth/v2/token`
+       - **OIDC Discovery**: `https://auth.tracestory.com/.well-known/openid-configuration`
+       - Tokens are issued with specific claims including `accountId` and `userId`
+
+    2. **Include Token in Requests**
+       - Add token to `Authorization` header with `Bearer` prefix
+       - Format: `Authorization: Bearer <your-jwt-token>`
+
+    ### Authorization
+
+    - **Role-Based Access Control (RBAC)**: Users are assigned roles that define their permissions
+    - **Permission Format**: Permissions follow the pattern `resourceType:action`
+    - **Common Actions**: `read`, `write`, `delete`, `admin`
+    - **Resource Types**: `organizations`, `products`, `milestones`, `productSchemas`, `milestoneSchemas`
+
+    ### Token Lifecycle
+
+    - Tokens have an expiration time defined in the `exp` claim
+    - When a token expires, you must obtain a new token from `https://auth.tracestory.com/oauth/v2/token`
+    - Store tokens securely and never expose them in client-side code
+
+    ### Common Authentication Errors
+
+    - **401 Unauthorized**: Missing, expired, or invalid token
+    - **403 Forbidden**: Valid token but insufficient permissions
+
+    For more details on authentication and authorization, see the Security Schemes section.
+servers:
+- url: https://api.tracestory.com
+  variables: {}
+paths:
+  "/organizations":
+    $ref: "./resources/organizations/list_and_create.yml"
+  "/organization/{organizationId}":
+    $ref: "./resources/organizations/show.yml"
+  "/organizations/{organizationId}":
+    $ref: "./resources/organizations/update_and_delete.yml"
+  "/searchOrganizations":
+    $ref: "./resources/organizations/search.yml"
+
+  "/products":
+    $ref: "./resources/products/list_and_create.yml"
+  "/products/copy":
+    $ref: "./resources/products/copy.yml"
+  "/products/{productId}":
+    $ref: "./resources/products/show_update_delete.yml"
+
+
+  "/milestones":
+    $ref: "./resources/milestones/list_and_create.yml"
+  "/milestones/{milestoneId}":
+    $ref: "./resources/milestones/update_and_delete.yml"
+  "/milestoneSchemas":
+    $ref: "./resources/milestoneSchemas/_milestoneSchemas.yml"
+
+  "/productSchemas":
+    $ref: "./resources/productSchemas/_productSchemas.yml"
+
+  "/milestoneSchemas/{id}":
+    $ref: "./resources/milestoneSchemas/show.yml"
+
+  "/qr/{id}":
+    $ref: "./resources/qr/_qrSchemas.yml"
+
+tags:
+- name: Organizations
+- name: Products
+- name: Milestones
+- name: Products Schemas
+- name: Milestones Schemas
+

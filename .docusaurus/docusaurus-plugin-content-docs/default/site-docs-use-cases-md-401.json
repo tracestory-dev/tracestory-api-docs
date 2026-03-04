@@ -1,0 +1,19 @@
+{
+  "id": "use-cases",
+  "title": "Use Cases",
+  "description": "This page describes the traceability use cases for the Tracestory API, focusing on real-world supply chain scenarios. Each use case demonstrates the typical API interaction workflow and maps to Critical Tracking Events (CTEs) and Key Data Elements (KDEs) that can be recorded via the API.",
+  "source": "@site/docs/use-cases.md",
+  "sourceDirName": ".",
+  "slug": "/use-cases",
+  "permalink": "/docs/use-cases",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Welcome to Tracestory API Documentation",
+    "permalink": "/docs/intro"
+  }
+}

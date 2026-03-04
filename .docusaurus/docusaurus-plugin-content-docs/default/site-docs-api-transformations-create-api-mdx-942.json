@@ -1,0 +1,35 @@
+{
+  "id": "api/transformations-create",
+  "title": "Transformations: create",
+  "description": "<p>When creating a transformation, a milestone is generated in the destination product that identifies its origins and adds other relevant data. For each origin, a milestone is also recorded that describes its relationship with the destination product. Additionally, a document is generated that details the transformation's specifics.</p> <p>It is not possible to create a transformation in the first stage of the production process, as it is the starting point and no transformation has occurred.</p>",
+  "source": "@site/docs/api/transformations-create.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/transformations-create",
+  "permalink": "/docs/api/transformations-create",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "transformations-create",
+    "title": "Transformations: create",
+    "description": "<p>When creating a transformation, a milestone is generated in the destination product that identifies its origins and adds other relevant data. For each origin, a milestone is also recorded that describes its relationship with the destination product. Additionally, a document is generated that details the transformation's specifics.</p> <p>It is not possible to create a transformation in the first stage of the production process, as it is the starting point and no transformation has occurred.</p>",
+    "sidebar_label": "Transformations: create",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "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",
+    "sidebar_class_name": "post api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Qr/{id}",
+    "permalink": "/docs/api/qr"
+  },
+  "next": {
+    "title": "Transformations: destroy",
+    "permalink": "/docs/api/transformations-destroy"
+  }
+}

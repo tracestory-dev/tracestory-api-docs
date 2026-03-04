@@ -1,0 +1,34 @@
+post:
+  tags:
+    - Products
+  summary: 'Products: copy'
+  operationId: Products:copy
+  description: |
+    Copy products.
+
+    ### Permissions
+    Required: `products:write`
+  security:
+    - BearerAuth: []
+  parameters:
+    - name: productId
+      in: query
+      description: ID of a single product to copy (deprecated in favor of body productIds)
+      schema: { type: string }
+  requestBody:
+    description: Product copy data
+    content:
+      application/json:
+        schema:
+          $ref: "../../models.yaml#/components/schemas/ProductsCopyRequest"
+    required: true
+  responses:
+    '201':
+      description: Product(s) copied successfully
+    '400':
+      description: Bad Request
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
+  deprecated: false

@@ -1,0 +1,35 @@
+{
+  "id": "api/insights-list",
+  "title": "insights: list",
+  "description": "insights: list",
+  "source": "@site/docs/api/insights-list.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/insights-list",
+  "permalink": "/docs/api/insights-list",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "insights-list",
+    "title": "insights: list",
+    "description": "insights: list",
+    "sidebar_label": "insights: list",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJy1VlFvGjkQ/isj56VFhABt0rA6nUTStN20IW0CpaGpDrMeWJNde2t7CRvEfz+NdyEh0Ul3D5eXLPbM+JtvvvF4xRyfWRb8ZFJZOYudZb/qTGdouJNahYIF250gkdaxOsu44Sk6NOS3YoqnyAKWGS3yyIWC1ZlULGC/czQFqzOBNjIyo3AsYKzODP7OpUHBAmdyrDPrioQiTLVJWZ3hMku0wO1uFGPKWbBirsjIzDoj1cwb8jTznketYxTH75od0W5NxdFRU/BOJxLv2Hpd3wJ0+g7VBlyMXKD5L+is9If9O0B20k87h9nJw9vzcPAQtnoytKG6OoxOw6PwLvvx/fS808DiPL5p9xZieNi8Hn6TlzJsX7w77vTm0cMo/XA3+jh4c/n+Ku21b4oR53w0DOWX0/NW1P5eXA/TE28/7yUX6UiOhufJzTBsjdLR3cXHwUNv2JtfvD8j++zmxzd5OT9r9+bdZW8eti/7SadxmLWP88Xwd3M4HVzwv6bTlHdas7T9aRGffBbZ58VyFCef2lH724Ct17+IF5tpZdFS5u1mk/69IK+klUzWdRZp5VA5MuRZlsjIS+pgbsl69ZJHPZlj5AVmSIBOlmd1jeHFy9NIjKCnkPKlTPMU3gAmmKJyltU3Ebl3XZd/VOvMYMQdFXfKE4vPy79VOlRST9HFmnpghqXyXcwCdrDtlTqzaBabTshNQtJyLrPBwQHP5L7lSkz0suEMj9A6bYpGpEnkC24knyQ+Q0+vVFPtuZDOK6i/9YDu15CVbPLIldTSkSXkVqP5QsV7sOsN73WUEzW+ALfqVu3tQTd3MSpXVYUW+zE+d8wtWjgf9uHV+fVlD4Y4gT610WuYagN8J0QDuknivaiF0DoLVS8BhwVPpPCRfBuCVB6ANvLBO0OpnEYJbg8+6Xtw+ilIpK1WA2q1y4njUgH34TycWu1WAcA+nJYkQaFzA7awDlPgIpVKWme40wa0oaTAxfgMPqASmZbKQWb0QgoUMCnKQNrMuKqAVgf5Yy1wgyCtzVHAvXQx2AwjOZURRAmXqQWpoiQXUs1gzKNI58qFYgxcCRjnFk0oxpRVm7IKvSmWkYmfq4rFbXJdISr2nIbxDn3jir8SxfgEuUEzhszgVC4r9w/apNwFzzwDKI3hD0p1f37v9v0Zf443pdgxp8V9qNWudIL7J9yigG4UobWeeqMTeHV10j19XasFMLBoSoq4tXKmUIDRCVpwMXcgcCqVL4Q0kKFJpSVJ2zL+1+1ChZsCPi5amOokIY3ECBl3Do2CsUGrcxNhv8gw4JEnpgx3qtNUK+j6NUuxxga5GNdhfG+kQ/oQmGD55RVTeV5VMYGClp5P5WDJvhp9/juVCfWPwqc71/6q293frG1oLuv+RU4xKqIES6IrmcV8gcAV4DKT5WAGJ1OsOBSkFiJijMtsXEqPnIcxUpeUkvGuaOukaEhzujs3baTwvjQip2unDZY/LViMcoNJ4RWrcIGG4uiyf1I6NkokKrdvpUCItMBNNhvCd1vszBht7EZDb5stGCheyQsFkXtB9VUzalOpyktjC4083pAcJlIIavoAvj9awCR3IJXNp1MZEahdUd2qD9pASskJdFwmFrR6fgVQmvyp3OtgsbwsrokK6QrwdUPPjb/12LrOMm1dyv1Uqx4bLybJzg29HXkOl+4gS7hUFMbPj1U1ZXZfZLG2jtZWqwm3ODDJek3L5RuLZo+QlubJP0y21eMwZq+uqhfOa3iclLtA7rB49qJb8CQnO0azajO8WPDz13oz9P8vFJtn2yOC+qraopsnc0/2XjwzCO12hn8867P1+m+QCc3c",
+    "sidebar_class_name": "get api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "insights: destroy",
+    "permalink": "/docs/api/insights-destroy"
+  },
+  "next": {
+    "title": "insights: update",
+    "permalink": "/docs/api/insights-update"
+  }
+}

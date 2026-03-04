@@ -1,0 +1,1 @@
+{"parameters":[{"name":"productId","in":"query","description":"Filter by product ID","required":true,"style":"form","explode":true,"schema":{"type":"string","example":"618ed8709d21fd660da99cd7"}},{"name":"page","in":"query","description":"Page number for pagination","required":false,"style":"form","schema":{"type":"integer","example":1}}]}

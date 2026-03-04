@@ -1,0 +1,90 @@
+put:
+  tags:
+    - Milestones
+  summary: 'Milestones: update'
+  operationId: Milestones:update
+  description: |
+    Update an existing milestone by ID.
+
+    ### Permissions
+    Required: `milestones:write`
+
+    ### Notes
+    - The `updated_by` and `updated_type` fields are automatically set from the authenticated user
+    - The milestone must exist for the specified product
+  security:
+    - BearerAuth: []
+  parameters:
+    - name: milestoneId
+      in: path
+      description: The unique identifier of the milestone
+      required: true
+      style: simple
+      schema:
+        type: string
+        example: 62fe9ae8ed3008d231da2c81
+  requestBody:
+    description: Updated milestone data
+    content:
+      application/json:
+        schema:
+          "$ref": "../../models.yaml#/components/schemas/MilestonesupdateRequest"
+        example:
+          dataSchema:
+            ID: identificador-updated
+            sample: muestra-updated
+            occurred_at: '2022-06-15'
+          product: 618ed8709d21fd660da99cd7
+          organization: 17d876180d2123660gbm9c86
+    required: true
+  responses:
+    '200':
+      description: Milestone updated successfully
+      headers: {}
+      content:
+        application/json:
+          schema:
+            "$ref": "../../models.yaml#/components/schemas/MilestoneResponse"
+    '400':
+      $ref: "../../models.yaml#/components/responses/BadRequest"
+    '401':
+      $ref: "../../models.yaml#/components/responses/Unauthorized"
+    '403':
+      $ref: "../../models.yaml#/components/responses/Forbidden"
+    '404':
+      $ref: "../../models.yaml#/components/responses/NotFound"
+  deprecated: false
+delete:
+  tags:
+    - Milestones
+  summary: 'Milestones: destroy'
+  operationId: Milestones:destroy
+  description: |
+    Delete a milestone by ID.
+
+    ### Permissions
+    Required: `milestones:delete`
+
+    **Warning**: This action cannot be undone.
+  security:
+    - BearerAuth: []
+  parameters:
+    - name: milestoneId
+      in: path
+      description: The unique identifier of the milestone
+      required: true
+      style: simple
+      schema:
+        type: string
+        example: 62fe9ae8ed3008d231da2c81
+  responses:
+    '200':
+      description: Milestone deleted successfully
+      headers: {}
+    '401':
+      $ref: "../../models.yaml#/components/responses/Unauthorized"
+    '403':
+      $ref: "../../models.yaml#/components/responses/Forbidden"
+    '404':
+      $ref: "../../models.yaml#/components/responses/NotFound"
+  deprecated: false
