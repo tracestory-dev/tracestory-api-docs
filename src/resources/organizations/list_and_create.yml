@@ -150,8 +150,13 @@ post:
           coordinates: "-31.501897187263943, -64.29011238332932"
     required: true
   responses:
+<<<<<<< HEAD
     '201':
       description: Organization created successfully
+=======
+    '200':
+      description: ''
+>>>>>>> origin/me-olvide-por-pelotudo
       headers: {}
       content:
         application/json:
@@ -159,6 +164,7 @@ post:
             type: object
             properties:
               _id:
+<<<<<<< HEAD
                 type: string
                 description: The ID of created organization
               name:
@@ -176,3 +182,8 @@ post:
     '403':
       $ref: "../../models.yaml#/components/responses/Forbidden"
   deprecated: false
+=======
+                description: id of organization created
+                type: string
+  deprecated: false
+>>>>>>> origin/me-olvide-por-pelotudo

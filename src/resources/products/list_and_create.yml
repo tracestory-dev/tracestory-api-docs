@@ -79,6 +79,7 @@ post:
               description: Organization ID
     required: true
   responses:
+<<<<<<< HEAD
     '201':
       description: Product created successfully
     '401':
@@ -86,3 +87,17 @@ post:
     '403':
       description: Authorization failed - insufficient permissions
   deprecated: false
+=======
+    '200':
+      description: ''
+      headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              _id:
+                description: id of product created
+                type: string
+  deprecated: false
+>>>>>>> origin/me-olvide-por-pelotudo
