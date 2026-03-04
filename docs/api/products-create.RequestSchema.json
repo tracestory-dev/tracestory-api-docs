@@ -1,0 +1,1 @@
+{"title":"Body","body":{"description":"Product data to create","content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","description":"Product name"},"description":{"type":"string","description":"Product description"},"organizationId":{"type":"string","description":"Organization ID"}}}}},"required":true}}

@@ -1,0 +1,35 @@
+{
+  "id": "api/products-copy",
+  "title": "Products: copy",
+  "description": "Copy a product.",
+  "source": "@site/docs/api/products-copy.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/products-copy",
+  "permalink": "/docs/api/products-copy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "products-copy",
+    "title": "Products: copy",
+    "description": "Copy a product.",
+    "sidebar_label": "Products: copy",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJytVktvGzcQ/isD+pIIKz+SnBZFAdlJUAdtYvjRHGwDS5GzEhMuueFwbW8F/fdiyF09HLe9VAdBImeGM99881iJKBckyltxEbzuVCRxXwjfYpDReHeuRbm5KZVve1EIjaSCaflelOLMtz1IaLPQ4Z27cwcHB3CBoTFExju6c5f4ozMBdQlVOxp7DCZidedEIQhVF0zsRXm7EqcoA4ZZF5eivL1f3xci4I8OKZ563Yty9ez5wTlg30DLKEUhlHcRXWRh2bbWqBTL0TdijZUgtcRG8q/YtyhK4effUEVRiDZw5NEg8e3gKmOwEaUYjFv8BML5e/A1xCWOOED0ySWxLoSTDf63ic+yQah9SFaUbw3q0ZhY8ycDwTCKMoYO0wG13lF2983xyb/CwwapUwqJ6s7a5Nq7l3QYe3RxgA1qaSzqLP32ZWkfzF+7wjAF46ira6MMugjtlgyCA9HYBlQycii1tISFaDAuPbOt9ZRSIZkA4mjky9FAPsLwgIESVbpgRSmWMbZUHh3J1kxJOj33T4cxSIUUfegPlW9EIR5kMHJuE1JrJhWT4XJLrA9PsmktPkv7Nlc5h+P/dSGMq31KqomsJq43L8Ls4nwgoVRMwnUh2OUM18nh8U+pP4B9bXjvVdegiwnTXFGwnxU+vF7ic8WOkODT12t49enqy2f4inO49t/RvU7MknsmDmFmbdIaCoxgIBhIeJDW6GQpsj4YB/uJXqLUGDbl/pt/ZMrvOIl8dXIIk8mXeZTGgUzmkjuTyZ0DgCmcZZCg910A6iliA1I3xhmKQUYfwAcOKhXFvvuATrfeMLuCfzAaNcz7bMiHhXSDo8ND6VkCGRAMUYcaHk1cArWoTG0UKCtNQ2Ccsp02bgGVVMp3Lp7rCqTTUHWE4VxXHNUbjuo8iWK2zPgMbKJNcDOtB/Sih2oPvmrAL3tR5Z5XQRuwNk+D+kcfGhnLZ5olZGH4hUOdfnuM0/TGr9WYij1xPpzCZHLpLU5PJaGGWWoBCfrgLby6PJ2dvZ5MSrghDBkiSWQWDjUEb5EgLmUEjbVxKREm7BZ0tr9t94PfbHBnBkDtrWWOcIuUMWJwUAUk3wWF132LpVQJmGzuzDeNdzBLZ8S2qoBSVwVUeW4UUGm0mH8lxgyal4NNYKNZc5cOxPJjT+HfjbFcPw53b67ShNi/H89GmHPefzc1ql5ZzEAPNFvKBwTpAJ9akwcpRNPggKFmtjAQFT61VaYeK39dIldJpkxSRSqY0dB0FMGPZeTwMQux0lX0AfNfgjRI0faJsQ4fMLAdn+un4WeV5YY8JaN5yGgcoxkB3y+xDyH4QCOH3h2fwI2TA71QM7h/cH7dgsvUuNw0Nq6xxlumw9xozUVfwp9bCZh38R+nBD/50QdoODiNURpL4N3zFsBhyl26F0CYm8XVsFNAyhsmbFLX4+bNM6aRaRkYGvtmx4GXlpzVdqX4P/adYRGI+BSPWiuNY5/SMFsNc+92nEKUJknb81a25MlY3orVai4Jb4Jdr/n4R4eBV6f77ZRLm1Mhco9Jo/I79sn3FMWUayMNRduxIz8tSTwgNwP54svVtSjEfFi/Gq9ZJ8hHUaTvUgjeGFN1sUA6Wwkr3aKTC5bNNvnzNwZJsEk=",
+    "sidebar_class_name": "post api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Product Schemas: list",
+    "permalink": "/docs/api/product-schemas-list"
+  },
+  "next": {
+    "title": "Products: create",
+    "permalink": "/docs/api/products-create"
+  }
+}

@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"","headers":{},"content":{"application/json":{"schema":{"type":"object","properties":{"Array":{"description":"list of maximum 3 elements","type":"array"}}}}}}}}

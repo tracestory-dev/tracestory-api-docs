@@ -3,6 +3,42 @@ info:
   title: Tracestory API
   contact: {}
   version: '1.0'
+  description: |-
+    # Tracestory API Documentation
+
+    ## Authentication
+
+    The Tracestory API uses JWT (JSON Web Token) for authentication. All API requests require a valid JWT token in Authorization header.
+
+    ### How to Authenticate
+
+    1. **Obtain a JWT Token**
+       - Contact your system administrator or use the authentication endpoint provided by your organization
+       - Tokens are issued with specific claims including `accountId` and `userId`
+
+    2. **Include Token in Requests**
+       - Add token to `Authorization` header with `Bearer` prefix
+       - Format: `Authorization: Bearer <your-jwt-token>`
+
+    ### Authorization
+
+    - **Role-Based Access Control (RBAC)**: Users are assigned roles that define their permissions
+    - **Permission Format**: Permissions follow the pattern `resourceType:action`
+    - **Common Actions**: `read`, `write`, `delete`, `admin`
+    - **Resource Types**: `organizations`, `products`, `milestones`, `productSchemas`, `milestoneSchemas`
+
+    ### Token Lifecycle
+
+    - Tokens have an expiration time defined in the `exp` claim
+    - When a token expires, you must obtain a new token
+    - Store tokens securely and never expose them in client-side code
+
+    ### Common Authentication Errors
+
+    - **401 Unauthorized**: Missing or invalid token
+    - **403 Forbidden**: Valid token but insufficient permissions
+
+    For more details on authentication and authorization, see the Security Schemes section.
 servers:
 - url: https://api-sandbox.tracestory.com
   variables: {}
@@ -15,29 +51,26 @@ paths:
     $ref: "./resources/organizations/update_and_delete.yml"
   "/searchOrganizations":
     $ref: "./resources/organizations/search.yml"
-  
+
   "/products":
     $ref: "./resources/products/list_and_create.yml"
   "/products/copy":
     $ref: "./resources/products/copy.yml"
   "/products/{productId}":
-    $ref: "./resources/products/show_update_delete.yml"  
+    $ref: "./resources/products/show_update_delete.yml"
 
   "/milestones":
-    $ref: "./resources/milestones/list_and_create.yml" 
+    $ref: "./resources/milestones/list_and_create.yml"
   "/milestones/{milestoneId}":
-    $ref: "./resources/milestones/update_and_delete.yml"
 
-  "/insights":
-    $ref: "./resources/insights/list_and_create.yml"
-  "/insights/{insightId}":
-    $ref: "./resources/insights/update_and_delete.yml"
+  "/milestoneSchemas":
+    $ref: "./resources/milestoneSchemas/_milestoneSchemas.yml"
 
   "/productSchemas":
-    $ref: "./resources/productSchemas/list.yml"   
-  
-  "/milestoneSchemas":
-    $ref: "./resources/milestoneSchemas/list.yml"
+    $ref: "./resources/productSchemas/_productSchemas.yml"
+
+  "/milestoneSchemas/{id}":
+    $ref: "./resources/milestoneSchemas/show.yml"
 
 tags:
 - name: Organizations
@@ -45,4 +78,3 @@ tags:
 - name: Products
 - name: Milestones Schemas
 - name: Milestones
-- name: insights

@@ -1,54 +1,51 @@
 get:
   tags:
-  - Products Schemas
-  summary: 'Products Schemas: list'
-  operationId: ProductsSchemas:list
+    - Product Schemas
+  summary: 'Product Schemas: list'
+  operationId: ProductSchemas:list
+  description: |
+    Retrieve a paginated list of product schemas.
+
+    ### Permissions
+    Required: `productSchemas:read`
+
+    ### Query Parameters
+    - `page`: Page number for pagination
+    - `productId`: Filter by product ID
+  security:
+    - BearerAuth: []
   parameters:
-  - name: token
-    in: header
-    description: ''
-    required: true
-    style: simple
-    schema:
-      type: string
-      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+    - name: page
+      in: query
+      description: Page number for pagination
+      required: false
+      style: form
+      schema:
+        type: integer
+        example: 1
+    - name: productId
+      in: query
+      description: Filter by product ID
+      required: false
+      style: form
+      schema:
+        type: string
   responses:
     '200':
-      description: ''
-      headers: {}
+      description: List of product schemas retrieved successfully
       content:
         application/json:
           schema:
             type: object
             properties:
               collection:
-                description: Array of productSchemas
                 type: array
+                description: Array of product schemas
               totalDocs:
-                description: ''
                 type: number
-              limit:
-                description: ''
-                type: number
-              totalPages:
-                description: ''
-                type: number
-              page:
-                description: ''
-                type: number
-              pagingCounter:
-                description: ''
-                type: number
-              hasPrevPage:
-                description: ''
-                type: number
-              hasNextPage:
-                description: ''
-                type: number
-              prevPage:
-                description: ''
-                type: number
-              nextPage:
-                description: ''
-                type: number
+                description: Total number of documents
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
   deprecated: false

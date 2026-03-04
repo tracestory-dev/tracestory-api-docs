@@ -1,0 +1,148 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "api/tracestory-api",
+          "docs": [
+            {
+              "id": "api/insights-create",
+              "path": "/docs/api/insights-create",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/insights-destroy",
+              "path": "/docs/api/insights-destroy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/insights-list",
+              "path": "/docs/api/insights-list",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/insights-update",
+              "path": "/docs/api/insights-update",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/milestones-create",
+              "path": "/docs/api/milestones-create",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/milestones-destroy",
+              "path": "/docs/api/milestones-destroy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/milestones-list",
+              "path": "/docs/api/milestones-list",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/milestones-update",
+              "path": "/docs/api/milestones-update",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/organizations-create",
+              "path": "/docs/api/organizations-create",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/organizations-destroy",
+              "path": "/docs/api/organizations-destroy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/organizations-get",
+              "path": "/docs/api/organizations-get",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/organizations-list",
+              "path": "/docs/api/organizations-list",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/organizations-search",
+              "path": "/docs/api/organizations-search",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/organizations-update",
+              "path": "/docs/api/organizations-update",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/product-schemas-list",
+              "path": "/docs/api/product-schemas-list",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/products-copy",
+              "path": "/docs/api/products-copy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/products-create",
+              "path": "/docs/api/products-create",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/products-delete",
+              "path": "/docs/api/products-delete",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/products-get",
+              "path": "/docs/api/products-get",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/products-list",
+              "path": "/docs/api/products-list",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/products-update",
+              "path": "/docs/api/products-update",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/tracestory-api",
+              "path": "/docs/api/tracestory-api",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "use-cases",
+              "path": "/docs/use-cases",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/api/tracestory-api",
+                "label": "Introduction"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

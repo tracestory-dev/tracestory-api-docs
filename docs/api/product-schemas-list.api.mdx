@@ -1,0 +1,77 @@
+---
+id: product-schemas-list
+title: "Product Schemas: list"
+description: "Retrieve a paginated list of product schemas."
+sidebar_label: "Product Schemas: list"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVllvGzcQ/isD+iURVj6SPC2KAsrVOkgbx1aaB8vAUuSsxIRLboZc2aqg/14Mubp8BEUf6xevyDk/fnOsRJSzIMprcUFedyrClZpjI4O4KYRvkWQ03p1rUW4E+vvSmhBFITQGRaZlKVGKS4xkcIEgoZUz42REDSwJvoa29xCyheOJm7ijoyO4QGpMCMa7MHGX+KMzhLqEqj10SCh1tdH53CEt4UKSbDAihYkbQtXKGVYlXMgZguuaKRLUnjaRGO+yVDZ7rqsS3hsbkWC63AZ3/nbiRCECqo5MXIryeiVeoySkURfnory+Wd8Uot06TgJONihKwf5FIQwj8YMDfIDP06GJQlCfuihraQMWIsSlZbu1p4ZjSkCIciXisuVz4yLOkEQh8E42LcuerdfFLp5Npj8P6jEQ/ks4IZJxM7FmgAhD613AwPcvTk/536HXj4+zAqinkIbQKYUh1J21HLTyLqKLbEm2rTUq4XbyLbC51cNw/PQbKqZoS0zkaHIwyluLKgexlZVE8iEwIz59JEaxLkT0Udq3XoU9K/lhH5gZs+jm1X0N2quuQReDWKe/Qrw6PXsIEPMNXezzhFoai1ok6ZePS3syf+8LwxCMC11dG2XQRWh3hSbYrcaWUHGNbt+4wTj3XO0zTNBJ5rw4OSzFVB+02LC/IytKMY+xDeXJiWzNMEinp/7uOJJUGKKn5bHyzJmFJCOnNr1E4olxtU8Impi4Nd5qwOjivH91qfjV14Vglznds+PTBzgfwaE2vO2B7mufOwccosqH4zneV+wCBvjwdQzPPlx9+hO+4hTG/ju656lo5YGJYxhZm7S4YDDEAH3lgISFtEYnS5H1wTg4fKg5So20bYW/+1uIfj9I5KuzYxgMPk2jNA5kMpfCGQwmDgCG8CaDBEvfEYRliNiA1I1xJkSS0RN44qQgzvFe+IBOt94wO8gvjEbNjSAZ8jSTrg+0d5TcBpCEYELoUMOtiXMILSpTGwXKStMEME7ZThs3g0oq5TvH3Rak01B1Aek89/EXnNV5EsVsmfG57FHcJjfSukcveqgO4Kt6/HIUVe7TFbSEtbnr1d97amQs72mWkIXhF051+O02DpOPX7cT5kB8kkbHYHDpLQ5fy4AaRqk5JejJW3h2+Xr05vlgUMKXgJQhkiGYmUMN5C0GiHMZQWNtXHoIQ/sFme3vRmEfNxvcm49Qe2uZI3OEVsaI5KAiDL4jheNli6VMra3K5t74pvEORukssK0qTdECqlsyEflDo8X8lRjTa172NoGNZs19OgSW75tC+m6M5fpxuH/Tt4uD+83ZBub87h9NjWqpLGage5rNJW8SDvCuNXkRgWga7DHUzBYGosK7tsrUY+Wvc+QqyZRJqhgKZjQ0HY+cTRk5vM1CrHQVPWH+GSANf7TLxFiHCyS243P9NOxWWW6ow2A0gvIaN9lsAD8ssXdEnleUDO2r0zP44mRPL9QM7h/8vm7GZWpcbhrb0FjjJdNharTmoi/hr50ETLv4ZJdnl+89QcPJaYzS2ADe3W8BnKbcp3sBAXOzuOr3oLwWYsImdT0eRK0PsZFpjvYbx70lsoTHtsTVbpT/fxbGfgWIeBdPWiuNY4DSZFz1U/Ra3JuiN4WY+xD5ZrWayoBfyK7XfJz3NJ6t2gSel7sB/SSSP10tH43uOy53S+tC2o5FBO+P/97rE7vjz/ztLaU7pze73SDt2IXInT2BkBW54bZxT+vBFshWtgvMb+/GYr3+B6hNiyY=
+sidebar_class_name: "get api-method"
+info_path: docs/api/tracestory-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Product Schemas: list"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/productSchemas"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieve a paginated list of product schemas.
+
+### Permissions
+Required: `productSchemas:read`
+
+### Query Parameters
+- `page`: Page number for pagination
+- `productId`: Filter by product ID
+
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./product-schemas-list.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./product-schemas-list.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./product-schemas-list.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

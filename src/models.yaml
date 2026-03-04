@@ -1,4 +1,27 @@
 components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: |-
+        JWT Bearer Token Authentication.
+
+        Include your JWT token in the Authorization header.
+
+        **How to obtain a token:**
+        Contact your system administrator or refer to authentication documentation.
+
+        **Token format:**
+        Authorization: Bearer <your-jwt-token>
+
+        **Token payload includes:**
+        - `accountId`: Account identifier
+        - `userId`: User identifier
+        - `iss`: Token issuer
+        - `aud`: Token audience
+        - `iat`: Issued at timestamp
+        - `exp`: Expiration timestamp
   parameters:
     $ref: "./parameters/_index.yaml"
   schemas:

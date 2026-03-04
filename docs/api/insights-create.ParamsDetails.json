@@ -1,0 +1,1 @@
+{"parameters":[{"name":"token","in":"header","description":"","required":true,"style":"simple","schema":{"type":"string","example":"sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU"}}]}

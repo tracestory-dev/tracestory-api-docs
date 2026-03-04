@@ -1,0 +1,35 @@
+{
+  "id": "api/organizations-create",
+  "title": "Organizations: create",
+  "description": "Create a new organization.",
+  "source": "@site/docs/api/organizations-create.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/organizations-create",
+  "permalink": "/docs/api/organizations-create",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "organizations-create",
+    "title": "Organizations: create",
+    "description": "Create a new organization.",
+    "sidebar_label": "Organizations: create",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJztWW1vGzcS/isD5sO1giTrxbEt4XCA7TQ4F02Ts53LBzuIRsuRxGSX3JJcy4qg/14MuZJ3ZdmFi8K9AxwYiJbkzJAPZ4YPOUvhcerE8Eq8t1PU6jt6ZbQTn5vC5GTD15kUw3r3MLGEnkRTSHKJVTm3iqE4Dc2AoGkOpiLRvtbX+tWrV/CBbKacYyXX+px+K5QlOYSRqamfW+VptJbhYeQ8nBi5uNbHaQoTRal0gJbABNuYAt0mlHvwM+MIMrTfSAI6sKUNGC9gYQpbm9Y/HLhkRhm2r7VoCkdJYZVfiOHVUpwQWrLHhZ+J4dXn1eemsHEePA0xXG4tvYoPSPQI3sAGpsRoT9qzGOZ5qpIwbu+rY9mliJPgX175lLbhjmpKGEScCK+JJ9YUfpGzhBl/pYR7c8s75xU5Vqgxo6A4jnLeKj0Vq6bISKqayXeh4Ynayc+N/bbTwHyG3mGe7+w0fkZ2R8+qKegWszylmnox8z53w729qTHTlNqJyUTVguj2+vFPbHTvkmH9vDnVdb/h76ctu7b1O1anMpzuRp23461Kqftob+/R3v7O3smDWicPapw8qA1Tsr7SMzYmJdTbG1SPgerXBoTNNniLCTlv7KKVWyPbrt922CJ0vtVtY4bfjca5423ae0097A32D1uT1wNs7Q/wsDXoDw5aSbd/OKYO0pGc7LE1tFNs53oqasiGdUFX1ACNjT1RwzE2stOU8D3XbMs9eU5z/eczV3qPtwWxw6Rmaj7adKejJabQ3i529jnP2XOnVMjSu/xWSkvOPWDKWKk0etrVv5V5QtqM/1Vy5V+fkO7y0UssvcTSH8RSJZSey/wmPgXaKWmvNB+WZWSKxFhpxtwSI1JYZSAp0EojKsEoMtVoNOCg0RBbYSha/W77dad7NDjsHh32DvqD/X4TWgf77d6g0+32+kf9fm/QZ1f78uVGDDu74/QiNECVNf09YXsMLk6lSjNhYix4cl7pKeSFzY0j9/dG9SmTmUnJQ+GNSYqM+Wk9yv9TYKr8Ai48aolWuq2AP6dpkSLPF05NlqcKdUIv8f8S/2h9Pf6Pb9pwgRreofVKQ4yvP5cIVpwB7sh6iYsllxvt4sne63T/4IIWb1QSXJEk5NykSNOFaIoZoSTLOlZPubM9elf4ouR9trF9cb6cEZy9ATPZzKyaP9bkfyereZhcbaXKMBHRPZRHhwfdo47sdXv9g4POdJwNkqMD0Xw8l953vFJ18CzuDQ6zClb3O537G3CCEsorNLRA6RtMlQSl88I/6Yb8KNoZObfz7lWBojqTezvxk7XGQqkGYt+Y87afEYQpRw8iHncP4435mo01KDu8kt8XOKrKRDxBlYbNh/BKUkbg8yHzUWPhZ8aq7ySfBg3eX0hh6RGAaqbWCPV3I8SjagCx/7hiMlGJIu0hv3tVembA3ho7VlKSfjpa9UU9DtadmVWESlJuKeFMIYYTTB0x2/EzwyGem+DXOfLTldirPa2FVy57E5Lc1VIUtYjGXLUcajk2t+27Y6UkSTdoFY7TgM2Kn8MYz/O7J7GfXi5PL5enF/L0v315agqlJ6b6+nm5QQCOP5yV2RMTHzkQJ4oYUt12516KewV16c09IuSa+HwP9ROOG5nsbAkWjhz8/OkSfvj54v2v8InGcGm+kf4xXJ3qZ0sbuATAUuX5unnkB4wndNDkWR6UhvoBEineph7xbzPnh/rKJIm7um1oNN6PPSoNGNSF6TQa1xoAWnAaQYoVBbdwnjJAmSmtnLd8I+IjvHC062gkLXOj+NSy5kbJB0oTpaFgNlY6lHMFSZgrPwOXU8LXN0hSVJkDpZO0kHy6jDAJXncmR4BawqhwZM9kKKb0eFVnYShFzYxPmcPdZnHHUpboeQOjGnyjEr84i1GskYwgtzRRt6X4W2Mz9MMtySHEwfBPXmrr69y3go1/bco8teHc2IJG49yk1DpBRxKOA1UP0FuTwg/nJ8enPzYaQ/joyEaI0Dk11STBmpQc+Bl6kDRROmyEslWiEPXf1aPKebPCSpEKJiZN2UdmBDl6T1bDyJIzhU3ocpHTEJMATFR3arLMaDgObY51jSyhHDVhFGtaTRhJSin+Ch5TSp6XOoGVRsnawc3jOUUViQ+/M5Vy/Giq9lwEalPvX7etYY77/ouaULJIUopAl242wxsC1EC3uYq1P/AqoxJDJusBiBHd5qPoeiz8aUYcJdFlgii5Jns0ZIXzYNZhxEXBMIiFLryxFD8dhMIbpYvgsZpuyLIeE+MnY7NJykSv5ZQkSIyk9WrWgNdDLHAvt/ah/U4XqmyTwX0X6TWH6fomspkaS/RhQ7l4+H/vRsC48A+yTzb5lmkfL06SR5U6MHo7BfAyaxSwCY5isrgoa5AQ9o0CNiHrMdthZpehrnCselkWdtdll3eU+P+9RFsycU+3fi9PUYW7cRGvv5HwXgmzXcmeMSEeXonlcoyOPtp0teLm3wris5nLfWtyG0q963eAwJC/EZ/MpxG/Fgdn4MJpwdO4d71YNdcSnK1y/+jYzxXO/uH9xaVoinFZW86MZBmLc65M4lwMBVPhPC5puIxtS5GinhaR3Uad/O93Z9rJmg==",
+    "sidebar_class_name": "post api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Milestones: update",
+    "permalink": "/docs/api/milestones-update"
+  },
+  "next": {
+    "title": "Organizations: destroy",
+    "permalink": "/docs/api/organizations-destroy"
+  }
+}

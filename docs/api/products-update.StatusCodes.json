@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Product updated successfully"},"401":{"description":"Authentication failed"},"403":{"description":"Authorization failed - insufficient permissions"}}}

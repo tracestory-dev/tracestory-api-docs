@@ -1,0 +1,35 @@
+{
+  "id": "api/products-update",
+  "title": "Products: update",
+  "description": "Update an existing product by ID.",
+  "source": "@site/docs/api/products-update.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/products-update",
+  "permalink": "/docs/api/products-update",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "products-update",
+    "title": "Products: update",
+    "description": "Update an existing product by ID.",
+    "sidebar_label": "Products: update",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJzNVktv2zgQ/isD5tIach5tT8JiASdtsSl2t0Ee20MSQLQ4sthSpMqh4mgN//fFkLJsxy16XZ9kcp7ffJyZlQhyQSK/F1feqa4MJB4z4Vr0MmhnL5XIx5u8a5UMKDKhkEqvW5YQubiLxyAt4LOmoO0C2qQC8x4u3x8/2Ad7dHQEV+gbTaSdpQd7jd877VHlULQbB0uvAxajuAw1XEkvGwzo6cFOR9FLVeRwWyN0Vn/vELRCG3Sl0YOrNt4frMgEYdl5HXqR36/EOUqPftaFWuT3j+vHTLSj+ShgZYMiF6MXkQnNKbYy1Ad5/8q/yIQfkhR58B1mgkJv2AHppjWMJJU1NlLkKxH6Nt4Er+1CrDk41kYK5071LPEj1NUItZJBikyUzga0geVl2xpdxjqefCVWWh36c/OvGENtPVc9aCS+TUAcRPUCgsOo1+v1y6zjAbXOUjL95vT0MJuBY9ANWVFXlkhUdcb07Pbd6dmhEheScU85QiW1QZWk3/5Y2nn9764wTEFb6qpKlxptgHbLULGO2bYeS45I5JU0hJloMNSOn0XbRdiYGbk42XD4ZDWSZx3p55825Oq8EbmoQ2gpPzmRrZ6StGruno+DlyVScL4/Ll0jMvEkvZZzEwGLVOD6XW/p8OFZRgKNldpU4CVHt4XTtnKxYjpECt6OPmF2dTkwR5bMnHUmOOhk4ez49MDqEexrw3tXdg3aELFN7xf2q8OH/GBeKHaEBJ++3MKrTzef/4YvOIdb9w3ta6icB7ln4hhmxkSt4WEQDEwDCU/SaBUtBdYHbWG/4DVKhX7sRX+4JQS3GyTy1dkxTCaf50FqCzKai+FMJg8WAKZwkUCC3nUeqKeADUjVaKspeBmcB+c5KQg1vggf0KrWaWaZd09aoeL2GA05v5B2CHRwFN0SSI+giTpUsNShBmqx1JUuoTRSNwTalqZT3HILWZaus9waQVoFRUfoL1Xspm84q8soisky4zPwicbkZkoN6AUHxR58xYBfiqJIjbSA1mOlnwf1j843MuQvNHNIwvAbpzr9ugzT6OP3sc/vifPhFCaTa2dwei4JFcxiK4jQe2fg1fX57OL1ZJLDHaFPEEkivbCowDuDBKGWARRW2sZCaL/7sJP97Swa4maDOwMKKmcMc6RGaGUI6C0UHsl1vsTbvsVclhGYZO7CNY2zMItnxLYKj1IVGRRpqGVQKDSYviJjBs3rwSaw0aS5Swdi+U1z4e9GG34/FndvbmJb37/fnG1gTnX/U1dY9qXBBPRAs1o+DQO81WnyQ9ANDhgqZgsDUeBzWyTqsfKXGvmVJMpEVaSMGQ1NRwHc5hlZXCYhVroJzmP6SxCnM5o+MtbiE3q249L7adhtabgxT0krhNIp3GSzAXz/iX3w3vGmkKB9d3oGd1YO9ELF4P7F9bULfqbapqYxhsYab5kOc60UP/oc/tlKwLwLP50W7PKj89BwcgqD1IbA2ZctgNOUu3TPgDA1i5thUYFYN4zYxK7Hzbt1FBppd/r9uJTBj7ey1XYT+H8vaMMGEfA5nLRGasv5xlG5Gobr/WYfI5GJfLubPWaidhRYYLWaS8I7b9ZrPv7eoeeN73E7SeMEVpr4ezvMfwrZq032r3+Zxc9yGA6l7eNANx3/E5n4hv3eirl+XGciddcYZLq/SKFMuSvs6B/sdLwcjCvJ1d2tyMR82Bcbp1jFyyVvonKZ3LuYbdzE4tlKGGkXnVywbDLJv/8AnqdHLw==",
+    "sidebar_class_name": "put api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Products: list",
+    "permalink": "/docs/api/products-list"
+  },
+  "next": {
+    "title": "Welcome to Tracestory API Documentation",
+    "permalink": "/docs/intro"
+  }
+}

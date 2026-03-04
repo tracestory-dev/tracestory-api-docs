@@ -1,0 +1,35 @@
+{
+  "id": "api/milestones-create",
+  "title": "Milestones: create",
+  "description": "Create a new milestone.",
+  "source": "@site/docs/api/milestones-create.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/milestones-create",
+  "permalink": "/docs/api/milestones-create",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "milestones-create",
+    "title": "Milestones: create",
+    "description": "Create a new milestone.",
+    "sidebar_label": "Milestones: create",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJytVttuGzkM/RVCeWmNcdK0fRosFnDSFptiuw1y2TwkAUaWaI9ajTQVNXFcw/++oDS2x0m7F2D9YNgSSZGHh5eViHJOorwVn4xFit4hiftC+BaDjMa7My3KwV2pAsqIohAaSQXTsowoxWk6BgkOF9BsxA/v3J07ODiAcwyNITLe0Z27wG+dCahLqJqd4UUwEas7JwpBqLpg4lKUtytxgjJgmHSxFuXt/fq+EAG/dUjxxOulKFdPHNm6ClpGCdHD1mPlXUQXWUe2rTUqBXj0hVhxJUjV2Ej+FZctilL46RdUURSiDQxHNEh862SDAymKwbj5M0B2fiT59ZP7f68+PF8nX3SnIqfln2ycZ1E4e5eeZxD+y7ssv+ZPRpwzJsoYOkwH1HpHGZDXr47/Lg8Zfw3UKYVEs87aJTv09kdqnGd0sc8NzKSxqLP0mx9L+2C+D4VhDMZRN5sZZdBFaHfUE+uUhjagYo9EOZOWsBANxtozz1tPKd+SySaOduxMpAwPGChxsgtWlKKOsaXy6Ei2ZkzS6al/PIxBKtYJy0PlG1GIBxmMnNqE1JrZy3S72DH4/aNsWos7Yv0sM9vjAQMGsim7m//rQhg38yndJrJ1cbV1DCbnZ301SMXVsC4ER5afOT589ezpA9jXhndedQ26mHDPNQ77mePDqxqfKnaEBB9vruDFx8vPf8ANTuHKf0X3EmY+gNwzcQgTa5NWX/AEPQ9BwoO0RidLkfXBONgnQ41SY9g2oN/8gnvBwEnkq+NDGI0+T6M0DmQyl9wZje4cAIzhNIMES98FoCVFbEDqxjhDMcjoA/jAQUGs8Yn7gE633jADg38wGjVMl9mQD3Ppekf7h9KzBDIgGKIONSxMrIFaVGZmFCgrTUNgnLKdNm4OlVTKdy6e6Qqk01B1hOFMVxzVa47qLIlitsz49KSjbXATrXv0oodqD76qxy97UeUeXEEbcGYee/UPPjQylk80S8jC8AuHOv6yiOP0xq/VJhV74nw4htHowlscn0hCDZPUJhL0wVt4cXEyOX05GpVwTRgyRJLIzB1qCN4iQaxlBI0z41IiTBgWfba/G0C932xwMJVg5q1ljtQIrYwRg4MqIPkuKLxatlhKlYDJ5k5903gHk3RGbKsKKHVVQJXnWAGVRov5V2JMr3nR2wQ2mjWHdCCW7ys8/d71oMHNZRpV+/ebsw3MOe+/mxmqpbKYge5pVssHBOkAH1uTxzxE02CPoWa2MBAVPrZVph4r39TIVZIpk1SRCmY0NB1F8Jsy4hUgCbHSZfQB81+CNNjRLhNjHT5gYDs+10/DzyrLTXtMRiMor3ETzQbw/RJ7H4IPtOHQ21fHcO1kTy/UDO4nzq+bc5kal5vG1jXWeMN0mBqtuehL+HMnAdMu/nSS8JMffICGg9MYpbEE3j1tARymHNK9AMLcLC77HQdS3jBhk7peGvKeYiPdYCgMNjD48Qq22u03/+821i8MER/jUWulSWtImoCrflLeimZveax5jJa3YrWaSsLrYNdrPv7WYeCd7n43FdNKV4jcbNJo/YpLDiCHMuYiSUPUduzDs7WNB+p2ep9/vrwShZj2e2HjNesEuRBF+i6F4MU2lRkLpLOVsNLNOzln2WyTP38BsgvtHg==",
+    "sidebar_class_name": "post api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "insights: update",
+    "permalink": "/docs/api/insights-update"
+  },
+  "next": {
+    "title": "Milestones: destroy",
+    "permalink": "/docs/api/milestones-destroy"
+  }
+}

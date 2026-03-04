@@ -1,29 +1,50 @@
 {
-  "name": "openapi-boilerplate",
-  "version": "0.1.1",
-  "description": "Multi-file boilerplate for Open API Specification.",
-  "main": "index.js",
+  "name": "tracestory-api-docs",
+  "version": "1.0.0",
+  "private": true,
   "scripts": {
-    "build": "swagger-cli bundle src/api_spec.yaml --outfile build/api_spec.yaml --type yaml",
-    "test": "npm run build && spectral lint build/api_spec.yaml",
-    "preview": "npm run build && redoc-cli serve build/api_spec.yaml --options.onlyRequiredInSamples",
-    "html": "npm run build && redoc-cli bundle build/api_spec.yaml  --output build/index.html --options.onlyRequiredInSamples",
-    "clean": "rm -r build",
-    "deploy": "./ci/deploy.sh"
+    "docusaurus": "docusaurus",
+    "start": "docusaurus start",
+    "build": "docusaurus build",
+    "deploy": "docusaurus deploy",
+    "clear": "docusaurus clear",
+    "serve": "docusaurus serve",
+    "write-heading-ids": "docusaurus write-heading-ids",
+    "bundle:api": "swagger-cli bundle src/api_spec.yaml -o src/bundle.yaml",
+    "bundle:api:remove-unused": "swagger-cli bundle src/api_spec.yaml -o src/bundle.yaml --dereference",
+    "prebuild:api": "npm run bundle:api",
+    "build:api": "docusaurus gen-api-docs tracestoryApi",
+    "build:all": "npm run build:api && npm run build"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/dgarcia360/openapi-boilerplate.git"
-  },
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/dgarcia360/openapi-boilerplate/issues"
-  },
-  "homepage": "https://github.com/dgarcia360/openapi-boilerplate#readme",
   "dependencies": {
+    "@docusaurus/core": "^3.9.2",
+    "@docusaurus/preset-classic": "^3.9.2",
+    "@docusaurus/theme-common": "^3.9.2",
+    "@mdx-js/react": "^3.0.0",
+    "clsx": "^2.1.0",
+    "docusaurus-plugin-openapi-docs": "^4.7.1",
+    "docusaurus-theme-openapi-docs": "^4.7.1",
+    "prism-react-renderer": "^2.3.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
     "@apidevtools/swagger-cli": "^4.0.4",
-    "@stoplight/spectral": "^6.1.0",
-    "react-is": "^18.2.0",
-    "redoc-cli": "^0.13.19"
+    "@docusaurus/module-type-aliases": "^3.9.2",
+    "@docusaurus/tsconfig": "^3.9.2",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.2.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
   }
 }

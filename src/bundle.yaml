@@ -1,0 +1,1826 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Tracestory API",
+    "contact": {},
+    "version": "1.0",
+    "description": "# Tracestory API Documentation\n\n## Authentication\n\nThe Tracestory API uses JWT (JSON Web Token) for authentication. All API requests require a valid JWT token in Authorization header.\n\n### How to Authenticate\n\n1. **Obtain a JWT Token**\n   - Contact your system administrator or use the authentication endpoint provided by your organization\n   - Tokens are issued with specific claims including `accountId` and `userId`\n\n2. **Include Token in Requests**\n   - Add token to `Authorization` header with `Bearer` prefix\n   - Format: `Authorization: Bearer <your-jwt-token>`\n\n### Authorization\n\n- **Role-Based Access Control (RBAC)**: Users are assigned roles that define their permissions\n- **Permission Format**: Permissions follow the pattern `resourceType:action`\n- **Common Actions**: `read`, `write`, `delete`, `admin`\n- **Resource Types**: `organizations`, `products`, `milestones`, `productSchemas`, `milestoneSchemas`\n\n### Token Lifecycle\n\n- Tokens have an expiration time defined in the `exp` claim\n- When a token expires, you must obtain a new token\n- Store tokens securely and never expose them in client-side code\n\n### Common Authentication Errors\n\n- **401 Unauthorized**: Missing or invalid token\n- **403 Forbidden**: Valid token but insufficient permissions\n\nFor more details on authentication and authorization, see the Security Schemes section."
+  },
+  "servers": [
+    {
+      "url": "https://api-sandbox.tracestory.com",
+      "variables": {}
+    }
+  ],
+  "paths": {
+    "/organizations": {
+      "get": {
+        "tags": [
+          "Organizations"
+        ],
+        "summary": "Organizations: list",
+        "operationId": "Organizations:list",
+        "description": "Retrieve a paginated list of organizations accessible to the authenticated user.\n\n### Permissions\nRequired: `organizations:read`\n\n### Query Parameters\n- `page`: Page number for pagination (starts at 1)\n\n### Response\nReturns a paginated list of organizations with pagination metadata.\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "description": "Page number for pagination",
+            "required": true,
+            "style": "form",
+            "explode": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "example": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of organizations retrieved successfully",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "collection": {
+                      "description": "Array of organizations",
+                      "type": "array"
+                    },
+                    "totalDocs": {
+                      "description": "Total number of documents",
+                      "type": "number"
+                    },
+                    "limit": {
+                      "description": "Number of items per page",
+                      "type": "number"
+                    },
+                    "totalPages": {
+                      "description": "Total number of pages",
+                      "type": "number"
+                    },
+                    "page": {
+                      "description": "Current page number",
+                      "type": "number"
+                    },
+                    "pagingCounter": {
+                      "description": "Current page counter",
+                      "type": "number"
+                    },
+                    "hasPrevPage": {
+                      "description": "Whether there is a previous page",
+                      "type": "number"
+                    },
+                    "hasNextPage": {
+                      "description": "Whether there is a next page",
+                      "type": "number"
+                    },
+                    "prevPage": {
+                      "description": "Previous page number",
+                      "type": "number"
+                    },
+                    "nextPage": {
+                      "description": "Next page number",
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            },
+            "examples": {
+              "organizations_list": {
+                "summary": "Example response with organizations list",
+                "value": {
+                  "collection": [
+                    {
+                      "_id": "17d876180d2123660gbm9c86",
+                      "name": "Sample Organization",
+                      "logoUrl": "https://example.com/logo.png",
+                      "country": "argentina",
+                      "state": "cordoba",
+                      "city": "rio cuarto",
+                      "address": "Main Street 123",
+                      "coordinates": "-31.501897187263943, -64.29011238332932",
+                      "media": {
+                        "network": "https://example.com",
+                        "whatsapp": "543511234567",
+                        "other": "https://other-link.com"
+                      },
+                      "data": {
+                        "description": "Organization description",
+                        "image": "https://example.com/image.png",
+                        "nameFile1": "File 1",
+                        "nameFile2": "File 2",
+                        "nameFile3": "File 3",
+                        "file1": "https://example.com/file1.pdf",
+                        "file2": "https://example.com/file2.pdf",
+                        "file3": "https://example.com/file3.pdf",
+                        "alert": true
+                      }
+                    }
+                  ],
+                  "totalDocs": 1,
+                  "limit": 10,
+                  "totalPages": 1,
+                  "page": 1,
+                  "pagingCounter": 1,
+                  "hasPrevPage": false,
+                  "hasNextPage": false
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication failed or missing",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Unauthorized",
+                      "description": "Error message describing the authentication failure"
+                    }
+                  }
+                },
+                "example": {
+                  "message": "Unauthorized"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Forbidden",
+                      "description": "Error message describing the authorization failure"
+                    }
+                  }
+                },
+                "example": {
+                  "message": "Forbidden"
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      },
+      "post": {
+        "tags": [
+          "Organizations"
+        ],
+        "summary": "Organizations: create",
+        "operationId": "Organizations:create",
+        "description": "Create a new organization.\n\n### Permissions\nRequired: `organizations:write`\n\n### Request Body\nAll fields are optional except those marked as required by your organization's schema.\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "requestBody": {
+          "description": "Organization data to create",
+          "content": {
+            "application/json": {
+              "schema": {
+                "title": "OrganizationscreateRequest",
+                "required": [],
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "media": {
+                    "title": "Media",
+                    "required": [],
+                    "type": "object",
+                    "properties": {
+                      "network": {
+                        "type": "string"
+                      },
+                      "whatsapp": {
+                        "type": "string"
+                      },
+                      "other": {
+                        "type": "string"
+                      }
+                    },
+                    "example": {
+                      "network": "https://google.com",
+                      "whatsapp": "123123123",
+                      "other": "https://google.com"
+                    }
+                  },
+                  "data": {
+                    "title": "Data",
+                    "required": [],
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      },
+                      "nameFile1": {
+                        "type": "string"
+                      },
+                      "nameFile2": {
+                        "type": "string"
+                      },
+                      "nameFile3": {
+                        "type": "string"
+                      },
+                      "file1": {
+                        "type": "string"
+                      },
+                      "file2": {
+                        "type": "string"
+                      },
+                      "file3": {
+                        "type": "string"
+                      },
+                      "alert": {
+                        "type": "boolean"
+                      }
+                    },
+                    "example": {
+                      "description": "description",
+                      "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                      "nameFile1": "file 1",
+                      "nameFile2": "file 2",
+                      "nameFile3": "file 3",
+                      "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                      "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                      "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                      "alert": true
+                    }
+                  },
+                  "logoUrl": {
+                    "type": "string"
+                  },
+                  "country": {
+                    "type": "string"
+                  },
+                  "state": {
+                    "type": "string"
+                  },
+                  "city": {
+                    "type": "string"
+                  },
+                  "address": {
+                    "type": "string"
+                  },
+                  "coordinates": {
+                    "type": "string"
+                  }
+                },
+                "example": {
+                  "name": "name",
+                  "media": {
+                    "network": "https://google.com",
+                    "whatsapp": "123123123",
+                    "other": "https://google.com"
+                  },
+                  "data": {
+                    "description": "description",
+                    "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                    "nameFile1": "file 1",
+                    "nameFile2": "file 2",
+                    "nameFile3": "file 3",
+                    "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                    "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                    "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                    "alert": true
+                  },
+                  "logoUrl": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "country": "argentina",
+                  "state": "cordoba",
+                  "city": "rio cuardo",
+                  "address": "mi*** 6**",
+                  "coordinates": "-31.501897187263943, -64.29011238332932",
+                  "__v": 0
+                }
+              },
+              "example": {
+                "name": "Sample Organization",
+                "media": {
+                  "network": "https://google.com",
+                  "whatsapp": "123123123",
+                  "other": "https://google.com"
+                },
+                "data": {
+                  "description": "A sample organization for testing purposes",
+                  "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "nameFile1": "Certification Document",
+                  "nameFile2": "Quality Standards",
+                  "nameFile3": "Regulatory Compliance",
+                  "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "alert": true
+                },
+                "logoUrl": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                "country": "argentina",
+                "state": "cordoba",
+                "city": "rio cuarto",
+                "address": "Av. San Martin 123",
+                "coordinates": "-31.501897187263943, -64.29011238332932"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Organization created successfully",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "_id": {
+                      "type": "string",
+                      "description": "The ID of created organization"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "logoUrl": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "example": {
+                  "_id": "17d876180d2123660gbm9c86",
+                  "name": "Sample Organization",
+                  "logoUrl": "https://example.com/logo.png"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad request - invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Bad request",
+                      "description": "Error message describing the validation error"
+                    }
+                  }
+                },
+                "example": {
+                  "message": "Bad request"
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/paths/~1organizations/get/responses/401"
+          },
+          "403": {
+            "$ref": "#/paths/~1organizations/get/responses/403"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/organization/{organizationId}": {
+      "get": {
+        "tags": [
+          "Organizations"
+        ],
+        "summary": "Organizations: get",
+        "operationId": "Organizations:get",
+        "description": "Get a single organization by ID.\n\n### Permissions\nRequired: `organizations:read`\n\n### Path Parameters\n- `organizationId`: The unique identifier of organization\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "organizationId",
+            "in": "path",
+            "description": "The unique identifier of organization",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "17d876180d2123660gbm9c86"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Organization retrieved successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "_id": {
+                      "type": "string",
+                      "description": "Organization ID"
+                    },
+                    "name": {
+                      "type": "string",
+                      "description": "Organization name"
+                    },
+                    "logoUrl": {
+                      "type": "string",
+                      "description": "Logo URL"
+                    },
+                    "country": {
+                      "type": "string",
+                      "description": "Country"
+                    },
+                    "state": {
+                      "type": "string",
+                      "description": "State"
+                    },
+                    "city": {
+                      "type": "string",
+                      "description": "City"
+                    },
+                    "address": {
+                      "type": "string",
+                      "description": "Address"
+                    },
+                    "coordinates": {
+                      "type": "string",
+                      "description": "Coordinates"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/organizations/{organizationId}": {
+      "put": {
+        "tags": [
+          "Organizations"
+        ],
+        "summary": "Organizations: update",
+        "operationId": "Organizations:update",
+        "description": "Update an existing organization by ID.\n\n### Permissions\nRequired: `organizations:write`\n\n### Path Parameters\n- `organizationId`: The unique identifier of organization\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "organizationId",
+            "in": "path",
+            "description": "The unique identifier of organization",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "17d876180d2123660gbm9c86"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Updated organization data",
+          "content": {
+            "application/json": {
+              "schema": {
+                "title": "OrganizationsupdateRequest",
+                "required": [],
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "media": {
+                    "type": "object"
+                  },
+                  "data": {
+                    "type": "object"
+                  },
+                  "logoUrl": {
+                    "type": "string"
+                  },
+                  "country": {
+                    "type": "string"
+                  },
+                  "state": {
+                    "type": "string"
+                  },
+                  "city": {
+                    "type": "string"
+                  },
+                  "addres": {
+                    "type": "string"
+                  },
+                  "coordinates": {
+                    "type": "string"
+                  }
+                },
+                "example": {
+                  "description": "description",
+                  "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "nameFile1": "file 1",
+                  "nameFile2": "file 2",
+                  "nameFile3": "file 3",
+                  "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "alert": true
+                }
+              },
+              "example": {
+                "name": "Updated Organization Name",
+                "media": {
+                  "network": "https://google.com",
+                  "whatsapp": "123123123",
+                  "other": "https://google.com"
+                },
+                "data": {
+                  "description": "Updated organization description",
+                  "image": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "nameFile1": "Updated File 1",
+                  "nameFile2": "Updated File 2",
+                  "nameFile3": "Updated File 3",
+                  "file1": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "file2": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "file3": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                  "alert": false
+                },
+                "logoUrl": "https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png",
+                "country": "argentina",
+                "state": "cordoba",
+                "city": "rio cuarto",
+                "address": "Updated Address 456",
+                "coordinates": "-31.501897187263943, -64.29011238332932"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Organization updated successfully",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "example": {
+                  "_id": "17d876180d2123660gbm9c86",
+                  "name": "Updated Organization Name"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/paths/~1organizations/post/responses/400"
+          },
+          "401": {
+            "$ref": "#/paths/~1organizations/get/responses/401"
+          },
+          "403": {
+            "$ref": "#/paths/~1organizations/get/responses/403"
+          },
+          "404": {
+            "$ref": "#/paths/~1milestones~1%7BmilestoneId%7D/put/responses/404"
+          }
+        },
+        "deprecated": false
+      },
+      "delete": {
+        "tags": [
+          "Organizations"
+        ],
+        "summary": "Organizations: destroy",
+        "operationId": "Organizations:destroy",
+        "description": "Delete an organization by ID.\n\n### Permissions\nRequired: `organizations:delete`\n\n### Path Parameters\n- `organizationId`: The unique identifier of organization\n\n**Warning**: This action cannot be undone.\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "organizationId",
+            "in": "path",
+            "description": "The unique identifier of organization",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "17d876180d2123660gbm9c86"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Organization deleted successfully",
+            "headers": {}
+          },
+          "401": {
+            "$ref": "#/paths/~1organizations/get/responses/401"
+          },
+          "403": {
+            "$ref": "#/paths/~1organizations/get/responses/403"
+          },
+          "404": {
+            "$ref": "#/paths/~1milestones~1%7BmilestoneId%7D/put/responses/404"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/searchOrganizations": {
+      "get": {
+        "tags": [
+          "Organizations"
+        ],
+        "summary": "Organizations: search",
+        "operationId": "Organizations:search",
+        "description": "Search organizations by name or other criteria.\n\n### Permissions\nRequired: `organizations:read`\n\n### Query Parameters\n- `query`: Search query string\n- `page`: Page number for pagination\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "description": "Search query",
+            "required": false,
+            "style": "form",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "Page number for pagination",
+            "required": false,
+            "style": "form",
+            "schema": {
+              "type": "integer",
+              "example": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Search results retrieved successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "collection": {
+                      "type": "array",
+                      "description": "Array of organizations"
+                    },
+                    "totalDocs": {
+                      "type": "number",
+                      "description": "Total number of documents"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/products": {
+      "get": {
+        "tags": [
+          "Products"
+        ],
+        "summary": "Products: list",
+        "operationId": "Products:list",
+        "description": "Retrieve a paginated list of products.\n\n### Permissions\nRequired: `products:read`\n\n### Query Parameters\n- `page`: Page number for pagination\n- `organizationId`: Filter by organization ID\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "description": "Page number for pagination",
+            "required": false,
+            "style": "form",
+            "schema": {
+              "type": "integer",
+              "example": 1
+            }
+          },
+          {
+            "name": "organizationId",
+            "in": "query",
+            "description": "Filter by organization ID",
+            "required": false,
+            "style": "form",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of products retrieved successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "collection": {
+                      "type": "array",
+                      "description": "Array of products"
+                    },
+                    "totalDocs": {
+                      "type": "number",
+                      "description": "Total number of documents"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      },
+      "post": {
+        "tags": [
+          "Products"
+        ],
+        "summary": "Products: create",
+        "operationId": "Products:create",
+        "description": "Create a new product.\n\n### Permissions\nRequired: `products:write`\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "requestBody": {
+          "description": "Product data to create",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "description": "Product name"
+                  },
+                  "description": {
+                    "type": "string",
+                    "description": "Product description"
+                  },
+                  "organizationId": {
+                    "type": "string",
+                    "description": "Organization ID"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Product created successfully"
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/products/copy": {
+      "post": {
+        "tags": [
+          "Products"
+        ],
+        "summary": "Products: copy",
+        "operationId": "Products:copy",
+        "description": "Copy a product.\n\n### Permissions\nRequired: `products:write`\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "requestBody": {
+          "description": "Product copy data",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "productId": {
+                    "type": "string",
+                    "description": "ID of the product to copy"
+                  },
+                  "name": {
+                    "type": "string",
+                    "description": "Name for the copied product"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Product copied successfully"
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/products/{productId}": {
+      "get": {
+        "tags": [
+          "Products"
+        ],
+        "summary": "Products: get",
+        "operationId": "Products:get",
+        "description": "Get a single product by ID.\n\n### Permissions\nRequired: `products:read`\n\n### Path Parameters\n- `productId`: The unique identifier of product\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "productId",
+            "in": "path",
+            "description": "The unique identifier of product",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "62fe9ae8ed3008d231da2c81"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Product retrieved successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "_id": {
+                      "type": "string",
+                      "description": "Product ID"
+                    },
+                    "name": {
+                      "type": "string",
+                      "description": "Product name"
+                    },
+                    "description": {
+                      "type": "string",
+                      "description": "Product description"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      },
+      "put": {
+        "tags": [
+          "Products"
+        ],
+        "summary": "Products: update",
+        "operationId": "Products:update",
+        "description": "Update an existing product by ID.\n\n### Permissions\nRequired: `products:write`\n\n### Path Parameters\n- `productId`: The unique identifier of product\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "productId",
+            "in": "path",
+            "description": "The unique identifier of product",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Updated product data",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Product updated successfully"
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      },
+      "delete": {
+        "tags": [
+          "Products"
+        ],
+        "summary": "Products: delete",
+        "operationId": "Products:delete",
+        "description": "Delete a product by ID.\n\n### Permissions\nRequired: `products:delete`\n\n### Path Parameters\n- `productId`: The unique identifier of product\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "productId",
+            "in": "path",
+            "description": "The unique identifier of product",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Product deleted successfully"
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/milestones": {
+      "get": {
+        "tags": [
+          "Milestones"
+        ],
+        "summary": "Milestones: list",
+        "operationId": "Milestones:list",
+        "description": "Retrieve a paginated list of milestones.\n\n### Permissions\nRequired: `milestones:read`\n\n### Query Parameters\n- `page`: Page number for pagination\n- `productId`: Filter by product ID\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "description": "Page number for pagination",
+            "required": false,
+            "style": "form",
+            "schema": {
+              "type": "integer",
+              "example": 1
+            }
+          },
+          {
+            "name": "productId",
+            "in": "query",
+            "description": "Filter by product ID",
+            "required": false,
+            "style": "form",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of milestones retrieved successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "collection": {
+                      "type": "array",
+                      "description": "Array of milestones"
+                    },
+                    "totalDocs": {
+                      "type": "number",
+                      "description": "Total number of documents"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      },
+      "post": {
+        "tags": [
+          "Milestones"
+        ],
+        "summary": "Milestones: create",
+        "operationId": "Milestones:create",
+        "description": "Create a new milestone.\n\n### Permissions\nRequired: `milestones:write`\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "requestBody": {
+          "description": "Milestone data to create",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "description": "Milestone name"
+                  },
+                  "description": {
+                    "type": "string",
+                    "description": "Milestone description"
+                  },
+                  "productId": {
+                    "type": "string",
+                    "description": "Product ID"
+                  },
+                  "date": {
+                    "type": "string",
+                    "description": "Milestone date"
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Milestone created successfully"
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/milestones/{milestoneId}": {
+      "put": {
+        "tags": [
+          "Milestones"
+        ],
+        "summary": "Milestones: update",
+        "operationId": "Milestones:update",
+        "description": "Update an existing milestone by ID.\n\n### Permissions\nRequired: `milestones:write`\n\n### Path Parameters\n- `milestoneId`: The unique identifier of milestone\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "milestoneId",
+            "in": "path",
+            "description": "The unique identifier of milestone",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "62fe9ae8ed3008d231da2c81"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Updated milestone data",
+          "content": {
+            "application/json": {
+              "schema": {
+                "title": "MilestonesupdateRequest",
+                "required": [],
+                "type": "object",
+                "properties": {
+                  "dataSchema": {
+                    "title": "DataSchema3",
+                    "required": [
+                      "TEST"
+                    ],
+                    "type": "object",
+                    "properties": {}
+                  }
+                },
+                "example": {
+                  "dataSchema": {}
+                }
+              },
+              "example": {
+                "name": "Updated Milestone Name",
+                "description": "Updated milestone description",
+                "productId": "62fe9ae8ed3008d231da2c81",
+                "date": "2023-12-31"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Milestone updated successfully",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "example": {
+                  "_id": "62fe9ae8ed3008d231da2c81",
+                  "name": "Updated Milestone Name"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/paths/~1organizations/post/responses/400"
+          },
+          "401": {
+            "$ref": "#/paths/~1organizations/get/responses/401"
+          },
+          "403": {
+            "$ref": "#/paths/~1organizations/get/responses/403"
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Not Found!",
+                      "description": "Error message describing what was not found"
+                    }
+                  }
+                },
+                "example": {
+                  "message": "Not Found!"
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      },
+      "delete": {
+        "tags": [
+          "Milestones"
+        ],
+        "summary": "Milestones: destroy",
+        "operationId": "Milestones:destroy",
+        "description": "Delete a milestone by ID.\n\n### Permissions\nRequired: `milestones:delete`\n\n### Path Parameters\n- `milestoneId`: The unique identifier of milestone\n\n**Warning**: This action cannot be undone.\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "milestoneId",
+            "in": "path",
+            "description": "The unique identifier of milestone",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "62fe9ae8ed3008d231da2c81"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Milestone deleted successfully",
+            "headers": {}
+          },
+          "401": {
+            "$ref": "#/paths/~1organizations/get/responses/401"
+          },
+          "403": {
+            "$ref": "#/paths/~1organizations/get/responses/403"
+          },
+          "404": {
+            "$ref": "#/paths/~1milestones~1%7BmilestoneId%7D/put/responses/404"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/insights": {
+      "post": {
+        "tags": [
+          "insights"
+        ],
+        "summary": "insights: create",
+        "operationId": "insights:create",
+        "parameters": [
+          {
+            "name": "token",
+            "in": "header",
+            "description": "",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "",
+          "content": {
+            "application/json": {
+              "schema": {
+                "title": "InsightscreateRequest",
+                "required": [
+                  "name",
+                  "value",
+                  "product"
+                ],
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  },
+                  "product": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "name": "Days of fermentation",
+                "value": "30",
+                "product": "62fe9ae8ed3008d231da2c81"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "headers": {}
+          }
+        },
+        "deprecated": false
+      },
+      "get": {
+        "tags": [
+          "insights"
+        ],
+        "summary": "insights: list",
+        "operationId": "insights:list",
+        "parameters": [
+          {
+            "name": "productId",
+            "in": "query",
+            "description": "",
+            "required": true,
+            "style": "form",
+            "explode": true,
+            "schema": {
+              "type": "string",
+              "example": "618ed8709d21fd660da99cd7"
+            }
+          },
+          {
+            "name": "token",
+            "in": "header",
+            "description": "",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Array": {
+                      "description": "list of maximum 3 elements",
+                      "type": "array"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/insights/{insightId}": {
+      "put": {
+        "tags": [
+          "insights"
+        ],
+        "summary": "insights: update",
+        "operationId": "insights:update",
+        "parameters": [
+          {
+            "name": "insightsId",
+            "in": "path",
+            "description": "",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "6123d8180d21fd660da99c86"
+            }
+          },
+          {
+            "name": "token",
+            "in": "header",
+            "description": "",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "",
+          "content": {
+            "application/json": {
+              "schema": {
+                "title": "MilestonesupdateRequest",
+                "required": [],
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  },
+                  "product": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "name": "Days of fermentation updated",
+                "value": "15",
+                "product": "62fe9ae8ed3008d231da2c81"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "headers": {}
+          }
+        },
+        "deprecated": false
+      },
+      "delete": {
+        "tags": [
+          "insights"
+        ],
+        "summary": "insights: destroy",
+        "operationId": "insights:destroy",
+        "parameters": [
+          {
+            "name": "insightsId",
+            "in": "path",
+            "description": "",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "6123d8180d21fd660da99c86"
+            }
+          },
+          {
+            "name": "token",
+            "in": "header",
+            "description": "",
+            "required": true,
+            "style": "simple",
+            "schema": {
+              "type": "string",
+              "example": "sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "",
+            "headers": {}
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/productSchemas": {
+      "get": {
+        "tags": [
+          "Product Schemas"
+        ],
+        "summary": "Product Schemas: list",
+        "operationId": "ProductSchemas:list",
+        "description": "Retrieve a paginated list of product schemas.\n\n### Permissions\nRequired: `productSchemas:read`\n\n### Query Parameters\n- `page`: Page number for pagination\n- `productId`: Filter by product ID\n",
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "description": "Page number for pagination",
+            "required": false,
+            "style": "form",
+            "schema": {
+              "type": "integer",
+              "example": 1
+            }
+          },
+          {
+            "name": "productId",
+            "in": "query",
+            "description": "Filter by product ID",
+            "required": false,
+            "style": "form",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of product schemas retrieved successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "collection": {
+                      "type": "array",
+                      "description": "Array of product schemas"
+                    },
+                    "totalDocs": {
+                      "type": "number",
+                      "description": "Total number of documents"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication failed"
+          },
+          "403": {
+            "description": "Authorization failed - insufficient permissions"
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/milestoneSchemas": {
+      "/milestoneSchemas": {
+        "post": {
+          "tags": [
+            "Milestones Schemas"
+          ],
+          "summary": "Milestones Schemas: create",
+          "operationId": "MilestonesSchemas:create",
+          "description": "Create a new milestone schema.\n\n### Permissions\nRequired: `milestoneSchemas:write`\n\n### Request Body\nRequired fields:\n- `name`: Name of the milestone schema\n- `schema`: Schema definition (JSON Schema format)\n- `productSchema`: ID of the product schema this milestone schema belongs to\n",
+          "security": [
+            {
+              "BearerAuth": []
+            }
+          ],
+          "requestBody": {
+            "description": "Milestone schema data to create",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "description": "Name of the milestone schema"
+                    },
+                    "schema": {
+                      "type": "object",
+                      "description": "Schema definition"
+                    },
+                    "productSchema": {
+                      "type": "string",
+                      "description": "Product schema ID"
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "schema",
+                    "productSchema"
+                  ],
+                  "name": "Germination Test Schema",
+                  "schema": {
+                    "type": "object",
+                    "title": "Germination Test Schema",
+                    "properties": {
+                      "occurred_at": {
+                        "type": "string",
+                        "title": "Fecha",
+                        "format": "date"
+                      },
+                      "sample": {
+                        "type": "string",
+                        "title": "Muestra"
+                      },
+                      "ID": {
+                        "type": "string",
+                        "title": "Identificador"
+                      },
+                      "firstCounting": {
+                        "type": "string",
+                        "title": "Primer Conteo %"
+                      },
+                      "normalPlantlet": {
+                        "type": "string",
+                        "title": "Plántulas normales"
+                      },
+                      "hardSeeds": {
+                        "type": "string",
+                        "title": "Semillas duras"
+                      },
+                      "freshSeeds": {
+                        "type": "string",
+                        "title": "Semillas frescas"
+                      },
+                      "anomalousPlantlet": {
+                        "type": "string",
+                        "title": "Plántulas anormales"
+                      },
+                      "deadSeeds": {
+                        "type": "string",
+                        "title": "Semillas muertas"
+                      },
+                      "certUrl": {
+                        "type": "string",
+                        "title": "Certificado de Análisis"
+                      }
+                    }
+                  },
+                  "productSchema": "624b28369b22439a4c743669"
+                }
+              }
+            },
+            "required": true
+          },
+          "responses": {
+            "201": {
+              "description": "Milestone schema created successfully",
+              "headers": {},
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "_id": {
+                        "type": "string",
+                        "description": "The ID of created milestone schema"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "productSchema": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "example": {
+                    "_id": "114b28369b2243009c743667",
+                    "name": "Germination Test Schema",
+                    "productSchema": "624b28369b22439a4c743669"
+                  }
+                }
+              }
+            },
+            "400": {
+              "$ref": "#/paths/~1organizations/post/responses/400"
+            },
+            "401": {
+              "$ref": "#/paths/~1organizations/get/responses/401"
+            },
+            "403": {
+              "$ref": "#/paths/~1organizations/get/responses/403"
+            }
+          },
+          "deprecated": false
+        },
+        "get": {
+          "tags": [
+            "Milestone Schemas"
+          ],
+          "summary": "Milestone Schemas: list",
+          "operationId": "MilestoneSchemas:list",
+          "description": "Retrieve a paginated list of milestone schemas.\n\n### Permissions\nRequired: `milestoneSchemas:read`\n\n### Query Parameters\n- `page`: Page number for pagination\n- `productId`: Filter by product ID\n",
+          "security": [
+            {
+              "BearerAuth": []
+            }
+          ],
+          "parameters": [
+            {
+              "name": "page",
+              "in": "query",
+              "description": "Page number for pagination",
+              "required": false,
+              "style": "form",
+              "schema": {
+                "type": "integer",
+                "example": 1
+              }
+            },
+            {
+              "name": "productId",
+              "in": "query",
+              "description": "Filter by product ID",
+              "required": false,
+              "style": "form",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "List of milestone schemas retrieved successfully",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "collection": {
+                        "type": "array",
+                        "description": "Array of milestone schemas"
+                      },
+                      "totalDocs": {
+                        "type": "number",
+                        "description": "Total number of documents"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "401": {
+              "description": "Authentication failed"
+            },
+            "403": {
+              "description": "Authorization failed - insufficient permissions"
+            }
+          },
+          "deprecated": false
+        }
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Organizations"
+    },
+    {
+      "name": "Products Schemas"
+    },
+    {
+      "name": "Products"
+    },
+    {
+      "name": "Milestones Schemas"
+    },
+    {
+      "name": "Milestones"
+    },
+    {
+      "name": "insights"
+    }
+  ]
+}

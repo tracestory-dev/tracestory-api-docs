@@ -1,0 +1,77 @@
+---
+id: organizations-search
+title: "Organizations: search"
+description: "Search organizations by name or other criteria."
+sidebar_label: "Organizations: search"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVllvGzcQ/isD+iURVj6SPi2KAsrVOmgb11aaB9vAUuSslgmX3Ay5slVB/70YcnXZTlr0sX6xlpzz4zfHSkQ5D6K8Fh9oLp35S0bjXRC3hfAdUvo616I8vC4DSlKNKITGoMh0fCpKcZWOwe/LwmwJTrYInsDHBgkUmYhk5PGNu3FHR0dwgdSaEFj6xl3i194Q6hKqAzslodTVRuWPHmkJF5JkixEp3LgxVF/5sCphCCN9Qohk3Dzdd3KOVQkXco7g+naGBLUn6OTcuOTkxolCBFQ9mbgU5fVKvEJJSJM+NqK8vl3fFqLb+kwCnJooRfIlCmHc3seT4GwuachTlLW0AQsR4tKyqdpTy2GoBlspypWIy47PcyJivS62Xjmh7zv9dq7/JQTjIs6RRCHwXrYdy56tGRTC0HkXMLDwi9NT/vdk9oShtzEAYSSDC9QQeqUwhLq3lsNX3kV0kQ3IrrNGpWBPPge2snockp99RhVFITpiwkaTY1DeWlTZ91ZWEsnHEE34FHx9SFuxLkT0Udo3XoU9GxnLR0amLLoB2tegvepbdDGIdforxA+nZ49RYWKhi0OWUEtjUYsk/fJpaU9DhIMwjMG40Ne1UQZdhG5XS0wVobEjVDLuvXKLsfFc03NMwEkmtzjJNX3YBrgaaLHhek9WlKKJsQvlyYnszDhIp2f+/jiSVBiip+Wx8kydhSQjZzY9RmKIcbVPMJqYKDbdasDk4nx4eKn44deFYJc557Pj00dgH8GhNrwZ0B6KmFsEHELLh9MGHyr2AQO8/zSFZ++vPvwOn3AGU/8F3fNULPLAxDFMrE1aXDcYEotTAYGEhbRGJ0uR9cE4OHytBqVG2ra8X/wdRL8fJPLV2TGMRh9mURoHMplL4YxGNw4AxvA6gwRL3xOEZYjYgtStcSZEkpFbLHFSEBt8ED6g0503TBHyC6NRc2dOhvaJPzhKbgNIQjAh9KjhzsQGQofK1EaBstK0AYxTttfGzaGSSvnexXNdgXQaqj4gneeG/YKzOk+imC0zPpcDitvkJloP6EUP1QF81YBfjqLKXbmCjrA294P6O0+tjOUDzRKyMPzIqY4/38Vx8vHTdpQciPPhGEajS29x/EoG1DBJ/SlBT97Cs8tXk9fPR6MSPgakDJEMwcwdaiBvMUBsZASNtXHpIQztV2W2vxt5Q9xscG8OQu2tZY40CJ2MEclBRRh8Twqnyw5Lmbpblc299m3rHUzSWWBbVRqXBVR3PG35h0aL+VdizKB5OdgENpo1D/ogy3fkda9i+t0ay/XjcP/mKnXlw/vN2Qbm/O6/mhrVUlnMQA80a+QCQTrA+87knQOiaXHAUDNbGIgK77sqU4+VPzXIVZIpk1QxFMxoaPsQwW/KyOFdFmKlq+gJ82eANOrRLhNjHS6Q2I7P9dOyW2W5q46D0QjKa9xkswH8sMTeEnneRTK0P5yewUcnB3qhZnB/4/d1cy5T43LT2IbGGi+ZDjOjNRd9CX/uJGDWx2+2enb5zhO0nJzGKI0N4N3DFsBpyn26FxAwN4urYeuB9G6YsEldj6dR50NsZRqlw+ZxuA7C0/vgajfN/x+r4bADRLyPJ52VxjE4aSquhjF6LZ4ao7eFaHyIfL1azWTAj2TXaz7OWxsPV20CD8zdmP4nKDcL35NBfcHl3k64kLZnGcG747939N3l8Ttuh7V05/V2txCkNboQuZ2nxLMOd9ku7mk92v7YynZ1+fntVKzXfwM2y4L+
+sidebar_class_name: "get api-method"
+info_path: docs/api/tracestory-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Organizations: search"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/searchOrganizations"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Search organizations by name or other criteria.
+
+### Permissions
+Required: `organizations:read`
+
+### Query Parameters
+- `query`: Search query string
+- `page`: Page number for pagination
+
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./organizations-search.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./organizations-search.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./organizations-search.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,29 @@
+{
+  "id": "api/tracestory-api",
+  "title": "Tracestory API",
+  "description": "# Tracestory API Documentation",
+  "source": "@site/docs/api/tracestory-api.info.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/tracestory-api",
+  "permalink": "/docs/api/tracestory-api",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "id": "tracestory-api",
+    "title": "Tracestory API",
+    "description": "# Tracestory API Documentation",
+    "sidebar_label": "Introduction",
+    "sidebar_position": 0,
+    "hide_title": true,
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "insights: create",
+    "permalink": "/docs/api/insights-create"
+  }
+}

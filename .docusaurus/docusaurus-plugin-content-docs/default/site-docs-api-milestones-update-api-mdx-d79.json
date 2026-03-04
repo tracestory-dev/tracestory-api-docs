@@ -1,0 +1,35 @@
+{
+  "id": "api/milestones-update",
+  "title": "Milestones: update",
+  "description": "Update an existing milestone by ID.",
+  "source": "@site/docs/api/milestones-update.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/milestones-update",
+  "permalink": "/docs/api/milestones-update",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "milestones-update",
+    "title": "Milestones: update",
+    "description": "Update an existing milestone by ID.",
+    "sidebar_label": "Milestones: update",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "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",
+    "sidebar_class_name": "put api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Milestones: list",
+    "permalink": "/docs/api/milestones-list"
+  },
+  "next": {
+    "title": "Organizations: create",
+    "permalink": "/docs/api/organizations-create"
+  }
+}

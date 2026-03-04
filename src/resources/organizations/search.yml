@@ -1,63 +1,51 @@
 get:
   tags:
-  - Organizations
+    - Organizations
   summary: 'Organizations: search'
   operationId: Organizations:search
+  description: |
+    Search organizations by name or other criteria.
+
+    ### Permissions
+    Required: `organizations:read`
+
+    ### Query Parameters
+    - `query`: Search query string
+    - `page`: Page number for pagination
+  security:
+    - BearerAuth: []
   parameters:
-  - name: search
-    in: query
-    description: ''
-    required: false
-    style: form
-    explode: true
-    schema:
-      type: string
-      example: nameOfOrganization
-  - name: token
-    in: header
-    description: ''
-    required: true
-    style: simple
-    schema:
-      type: string
-      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+    - name: query
+      in: query
+      description: Search query
+      required: false
+      style: form
+      schema:
+        type: string
+    - name: page
+      in: query
+      description: Page number for pagination
+      required: false
+      style: form
+      schema:
+        type: integer
+        example: 1
   responses:
     '200':
-      description: ''
-      headers: {}
+      description: Search results retrieved successfully
       content:
         application/json:
           schema:
             type: object
             properties:
               collection:
-                description: Array of organizations
                 type: array
+                description: Array of organizations
               totalDocs:
-                description: ''
                 type: number
-              limit:
-                description: ''
-                type: number
-              totalPages:
-                description: ''
-                type: number
-              page:
-                description: ''
-                type: number
-              pagingCounter:
-                description: ''
-                type: number
-              hasPrevPage:
-                description: ''
-                type: number
-              hasNextPage:
-                description: ''
-                type: number
-              prevPage:
-                description: ''
-                type: number
-              nextPage:
-                description: ''
-                type: number
+                description: Total number of documents
+    '401':
+      description: Authentication failed
+    '403':
+      description: Authorization failed - insufficient permissions
   deprecated: false

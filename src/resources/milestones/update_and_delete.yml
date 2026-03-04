@@ -1,66 +1,91 @@
 put:
   tags:
-  - Milestones
+    - Milestones
   summary: 'Milestones: update'
   operationId: Milestones:update
+  description: |
+    Update an existing milestone by ID.
+
+    ### Permissions
+    Required: `milestones:write`
+
+    ### Path Parameters
+    - `milestoneId`: The unique identifier of milestone
+  security:
+    - BearerAuth: []
   parameters:
-  - name: milestoneId
-    in: path
-    description: ''
-    required: true
-    style: simple
-    schema:
-      type: string
-      example: 6123d8180d21fd660da99c86
-  - name: token
-    in: header
-    description: ''
-    required: true
-    style: simple
-    schema:
-      type: string
-      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+    - name: milestoneId
+      in: path
+      description: The unique identifier of milestone
+      required: true
+      style: simple
+      schema:
+        type: string
+        example: 62fe9ae8ed3008d231da2c81
   requestBody:
-    description: ''
+    description: Updated milestone data
     content:
       application/json:
         schema:
           "$ref": "../../models.yaml#/components/schemas/MilestonesupdateRequest"
         example:
-          dataSchema:
-            sample: muestra updated
-            certUrl: certificador de analisis updated
-            hardSeeds: semillas duras updated
+          name: "Updated Milestone Name"
+          description: "Updated milestone description"
+          productId: "62fe9ae8ed3008d231da2c81"
+          date: "2023-12-31"
     required: true
   responses:
     '201':
-      description: ''
+      description: Milestone updated successfully
       headers: {}
+      content:
+        application/json:
+          example:
+            _id: "62fe9ae8ed3008d231da2c81"
+            name: "Updated Milestone Name"
+    '400':
+      $ref: "../../models.yaml#/components/responses/BadRequest"
+    '401':
+      $ref: "../../models.yaml#/components/responses/Unauthorized"
+    '403':
+      $ref: "../../models.yaml#/components/responses/Forbidden"
+    '404':
+      $ref: "../../models.yaml#/components/responses/NotFound"
   deprecated: false
 delete:
   tags:
-  - Milestones
+    - Milestones
   summary: 'Milestones: destroy'
   operationId: Milestones:destroy
+  description: |
+    Delete a milestone by ID.
+
+    ### Permissions
+    Required: `milestones:delete`
+
+    ### Path Parameters
+    - `milestoneId`: The unique identifier of milestone
+
+    **Warning**: This action cannot be undone.
+  security:
+    - BearerAuth: []
   parameters:
-  - name: milestoneId
-    in: path
-    description: ''
-    required: true
-    style: simple
-    schema:
-      type: string
-      example: 6123d8180d21fd660da99c86
-  - name: token
-    in: header
-    description: ''
-    required: true
-    style: simple
-    schema:
-      type: string
-      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+    - name: milestoneId
+      in: path
+      description: The unique identifier of milestone
+      required: true
+      style: simple
+      schema:
+        type: string
+        example: 62fe9ae8ed3008d231da2c81
   responses:
     '201':
-      description: ''
+      description: Milestone deleted successfully
       headers: {}
+    '401':
+      $ref: "../../models.yaml#/components/responses/Unauthorized"
+    '403':
+      $ref: "../../models.yaml#/components/responses/Forbidden"
+    '404':
+      $ref: "../../models.yaml#/components/responses/NotFound"
   deprecated: false

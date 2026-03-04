@@ -3,10 +3,23 @@ get:
   - Organizations
   summary: 'Organizations: list'
   operationId: Organizations:list
+  description: |
+    Retrieve a paginated list of organizations accessible to the authenticated user.
+
+    ### Permissions
+    Required: `organizations:read`
+
+    ### Query Parameters
+    - `page`: Page number for pagination (starts at 1)
+
+    ### Response
+    Returns a paginated list of organizations with pagination metadata.
+  security:
+  - BearerAuth: []
   parameters:
   - name: page
     in: query
-    description: ''
+    description: Page number for pagination
     required: true
     style: form
     explode: true
@@ -14,17 +27,9 @@ get:
       type: integer
       format: int32
       example: 1
-  - name: token
-    in: header
-    description: ''
-    required: true
-    style: simple
-    schema:
-      type: string
-      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
   responses:
     '200':
-      description: ''
+      description: List of organizations retrieved successfully
       headers: {}
       content:
         application/json:
@@ -35,65 +40,104 @@ get:
                 description: Array of organizations
                 type: array
               totalDocs:
-                description: ''
+                description: Total number of documents
                 type: number
               limit:
-                description: ''
+                description: Number of items per page
                 type: number
               totalPages:
-                description: ''
+                description: Total number of pages
                 type: number
               page:
-                description: ''
+                description: Current page number
                 type: number
               pagingCounter:
-                description: ''
+                description: Current page counter
                 type: number
               hasPrevPage:
-                description: ''
+                description: Whether there is a previous page
                 type: number
               hasNextPage:
-                description: ''
+                description: Whether there is a next page
                 type: number
               prevPage:
-                description: ''
+                description: Previous page number
                 type: number
               nextPage:
-                description: ''
+                description: Next page number
                 type: number
+      examples:
+        organizations_list:
+          summary: Example response with organizations list
+          value:
+            collection:
+              - _id: "17d876180d2123660gbm9c86"
+                name: "Sample Organization"
+                logoUrl: "https://example.com/logo.png"
+                country: "argentina"
+                state: "cordoba"
+                city: "rio cuarto"
+                address: "Main Street 123"
+                coordinates: "-31.501897187263943, -64.29011238332932"
+                media:
+                  network: "https://example.com"
+                  whatsapp: "543511234567"
+                  other: "https://other-link.com"
+                data:
+                  description: "Organization description"
+                  image: "https://example.com/image.png"
+                  nameFile1: "File 1"
+                  nameFile2: "File 2"
+                  nameFile3: "File 3"
+                  file1: "https://example.com/file1.pdf"
+                  file2: "https://example.com/file2.pdf"
+                  file3: "https://example.com/file3.pdf"
+                  alert: true
+            totalDocs: 1
+            limit: 10
+            totalPages: 1
+            page: 1
+            pagingCounter: 1
+            hasPrevPage: false
+            hasNextPage: false
+    '401':
+      $ref: "../../models.yaml#/components/responses/Unauthorized"
+    '403':
+      $ref: "../../models.yaml#/components/responses/Forbidden"
   deprecated: false
 post:
   tags:
   - Organizations
   summary: 'Organizations: create'
   operationId: Organizations:create
-  parameters:
-  - name: token
-    in: header
-    description: ''
-    required: true
-    style: simple
-    schema:
-      type: string
-      example: sbTm95pBz4JIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2M789NjczZmFkZGU3ODRmN2YyZaaaZWIiLCJ1c2VySWmBOiI2MjNlMmZiZWJlYWI1ZmZkMGUzNWNjMDEiLCJpYXQiOjE2NjAxNjI2OTl9.5p28uvWq0WfUMa_ffma91gm2HvhBKdpKvxZhlH2c2QU
+  description: |
+    Create a new organization.
+
+    ### Permissions
+    Required: `organizations:write`
+
+    ### Request Body
+    All fields are optional except those marked as required by your organization's schema.
+  security:
+  - BearerAuth: []
   requestBody:
-    description: ''
+    description: Organization data to create
     content:
       application/json:
         schema:
           "$ref": "../../models.yaml#/components/schemas/OrganizationscreateRequest"
         example:
-          name: name
+          name: "Sample Organization"
           media:
             network: https://google.com
             whatsapp: '123123123'
             other: https://google.com
           data:
-            description: description
+            description: "A sample organization for testing purposes"
             image: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
-            nameFile1: file 1
-            nameFile2: file 2
-            nameFile3: file 3
+            nameFile1: "Certification Document"
+            nameFile2: "Quality Standards"
+            nameFile3: "Regulatory Compliance"
             file1: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
             file2: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
             file3: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
@@ -101,12 +145,34 @@ post:
           logoUrl: https://tracestory-prod.s3.sa-east-1.amazonaws.com/5e2a2947-f59a-49a7-9396-c137be0ae8df/descarga.png
           country: argentina
           state: cordoba
-          city: rio cuardo
-          address: mi*** 6**
+          city: "rio cuarto"
+          address: "Av. San Martin 123"
           coordinates: "-31.501897187263943, -64.29011238332932"
-    required: false
+    required: true
   responses:
     '201':
-      description: ''
+      description: Organization created successfully
       headers: {}
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              _id:
+                type: string
+                description: The ID of created organization
+              name:
+                type: string
+              logoUrl:
+                type: string
+          example:
+            _id: "17d876180d2123660gbm9c86"
+            name: "Sample Organization"
+            logoUrl: "https://example.com/logo.png"
+    '400':
+      $ref: "../../models.yaml#/components/responses/BadRequest"
+    '401':
+      $ref: "../../models.yaml#/components/responses/Unauthorized"
+    '403':
+      $ref: "../../models.yaml#/components/responses/Forbidden"
   deprecated: false

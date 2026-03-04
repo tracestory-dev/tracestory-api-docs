@@ -1,0 +1,35 @@
+{
+  "id": "api/milestones-list",
+  "title": "Milestones: list",
+  "description": "Retrieve a paginated list of milestones.",
+  "source": "@site/docs/api/milestones-list.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/milestones-list",
+  "permalink": "/docs/api/milestones-list",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "milestones-list",
+    "title": "Milestones: list",
+    "description": "Retrieve a paginated list of milestones.",
+    "sidebar_label": "Milestones: list",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "eJzVVllvGzcQ/isD+iURVj6SPC2KAsrVOkga11aaB9vAUuSsxIRLboZc2aqg/14MubosOyj6Vr94Rc758ZtjKaKcBlFei0/GYojeYRC3hfAtkozGu3Mtyp270poQRSE0BkWmZQlRikuMZHCOIKGVU+NkRA0sCb6GZqN8fONu3NHREVwgNSYE4124cZf4ozOEuoRqK1oSSl2t5f/skBZwIUk2GJHCjRtC1copViVcyCmC65oJEtSe1gEY77IUed2peK6rEt4bG5FgsoD+FM7f3jhRiICqIxMXorxeitcoCWnUxZkor29Xt4VoN46TgJMNilKwf1EIwwD84AAPYHk6NFEI6tMWZS1twEKEuLBst/bUcExqho0U5VLERcvnxkWcIolC4L1sWpY9W62KbTzrTH8e1GMg/JdwQiTjpmLFABGG1ruAge9fnJ7yv32vHw/IANSTRkPolMIQ6s5ajld5F9FFNiLb1hqVIDv5FtjS8jASP/mGiknZEtM2mhyH8taiyv43spJIHmIy4tP98MSqENFHad96FXYM5Oc8sDBm0fVb+xq0V12DLgaxSn+FeHV6dggLswxd7FOEWhqLWiTpl49LezJ/7wrDEIwLXV0bZdBFaLelJditxpZQcUFuXrbBOPNc1lNMqElmujjZyZ0rguZrvndkRSlmMbahPDmRrRkG6fTE3x9Hkop1aHGsPLNkLsnIiU0PkJhhXO0TeiYmNo03GjC6OO8fWyp+7FUh2GVO9ez49ADjI9jXhrc9yH21c6+AfUT5cDzDh4pdwAAfvo7h2Yerz3/AV5zA2H9H9zyVqdwzcQwja5MWlwiGGKCvFZAwl9boZCmyPhgH+480Q6mRNo3vd38H0e8GiXx1dgyDwedJlMaBTOZSOIPBjQOAIbzJIMHCdwRhESI2IHVjnAmRZPQEnjgpiDN8ED6g0603zAzyc6NRc+knQ56m0vWB9o6S2wCSEEwIHWq4M3EGoUVlaqNAWWmaAMYp22njplBJpXznuL+CdBqqLiCd5879grM6T6KYLTM+lz2Km+RGWvfoRQ/VHnxVj1+OosqduYKWsDb3vfp7T42M5QPNErIw/MKpDr/dxWHy8etmpuyJ36RhMRhceovD1zKghlHqSQl68haeXb4evXk+GJTwJSBliGQIZupQA3mLAeJMRtBYG5cewtBuMWb728HXx80Gd6Yh1N5a5sgMoZUxIjmoCIPvSOF40WIpU0ersrk3vmm8g1E6C2yrSnOzgOqOTET+0GgxfyXG9JqXvU1go1lzlw6B5fv5kL63zWHn5ip14v379dka5vzuH02NaqEsZqB7ms0krwwO8L41eduAaBrsMdTMFgaiwvu2ytRj5a8z5CrJlEmqGApmNDQdD5l1GTm8y0KsdBU9Yf4ZII17tIvEWIdzJLbjc/007FZZbqbDYDSC8hrX2awB3y+xd0Sel5IM7avTM/jiZE8v1AzuJ35fN+UyNS43jU1orPGS6TAxWnPRl/DXVgImXXyyw7PL956g4eQ0RmlsAO8etgBOU+7SvYCAuVlc9ZsPpHfDhE3qejyEWh9iI9P47HeMnUUQHtsEl9vh/b9fCvuBH/E+nrRWGseQpFm47GfmtWj2luaZD5FPl8uJDPiF7GrFx3kP40mqTeDpuB3FT4L309Xx0ci+42K7lM6l7VhE8H74770+sRv+zN/O0rl1ervdBNIOXYjcxxMIWZHbaxt3tA5WPbayWVV+ezcWq9U/lO55UA==",
+    "sidebar_class_name": "get api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Milestones: destroy",
+    "permalink": "/docs/api/milestones-destroy"
+  },
+  "next": {
+    "title": "Milestones: update",
+    "permalink": "/docs/api/milestones-update"
+  }
+}

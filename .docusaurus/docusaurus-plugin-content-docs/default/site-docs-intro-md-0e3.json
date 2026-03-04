@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "Welcome to Tracestory API Documentation",
+  "description": "This is the official API documentation for Tracestory.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Products: update",
+    "permalink": "/docs/api/products-update"
+  },
+  "next": {
+    "title": "Use Cases",
+    "permalink": "/docs/use-cases"
+  }
+}

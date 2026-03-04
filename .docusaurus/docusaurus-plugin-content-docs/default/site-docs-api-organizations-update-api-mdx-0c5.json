@@ -1,0 +1,35 @@
+{
+  "id": "api/organizations-update",
+  "title": "Organizations: update",
+  "description": "Update an existing organization by ID.",
+  "source": "@site/docs/api/organizations-update.api.mdx",
+  "sourceDirName": "api",
+  "slug": "/api/organizations-update",
+  "permalink": "/docs/api/organizations-update",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": null,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "organizations-update",
+    "title": "Organizations: update",
+    "description": "Update an existing organization by ID.",
+    "sidebar_label": "Organizations: update",
+    "hide_title": true,
+    "hide_table_of_contents": true,
+    "api": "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",
+    "sidebar_class_name": "put api-method",
+    "info_path": "docs/api/tracestory-api",
+    "custom_edit_url": null
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Organizations: search",
+    "permalink": "/docs/api/organizations-search"
+  },
+  "next": {
+    "title": "Product Schemas: list",
+    "permalink": "/docs/api/product-schemas-list"
+  }
+}

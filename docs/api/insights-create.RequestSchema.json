@@ -1,0 +1,1 @@
+{"title":"Body","body":{"description":"","content":{"application/json":{"schema":{"title":"InsightscreateRequest","required":["name","value","product"],"type":"object","properties":{"name":{"type":"string"},"value":{"type":"string"},"product":{"type":"string"}}},"example":{"name":"Days of fermentation","value":"30","product":"62fe9ae8ed3008d231da2c81"}}},"required":true}}

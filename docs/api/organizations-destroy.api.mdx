@@ -1,0 +1,78 @@
+---
+id: organizations-destroy
+title: "Organizations: destroy"
+description: "Delete an organization by ID."
+sidebar_label: "Organizations: destroy"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdV0tv3DYQ/itT+pIstH4lcFKhKODENuogTQLbqQ+2AXHF0YqJRMrkyPZmof9eDKl9yBsH6SWHnlZLzfPjzDejuSA59SK9Eh/dVBr9TZK2xoubRNgGXfh3qkQ6fJ0q9OTsTCRCoc+dbvhYpOIIKyQEacCuycNkBqdH29fm2mxtbcEndLX2ng1dmzO8bbVDlUJmH7lgU9lSSVIJn6STNRI6f23GQ4VTlaVwUSK0Rt+2CFqhIV1odGCLQTRscTS6lM5oMx2NWEt7kHmINJfGWIIJ21HW4Pa1EYnwmLdO00ykV3PxBqVDd9hSKdKrm+4mEc0yrCBgZI0iFcPoRCI0I9RIKjdg+6m4RSJcD5ZIybWYCE+zil15XTcVcqB5ibUU6VzQrAlvyGkzFYnABxlkUrH3Sr1+dbD3elft7+2/ODjYnU7q3/PXB6LjXBz6xhqPno3s7+7xzzDY9UqAeEsKfJvn6H3RVhVXRYlSBTjmXZeIl98zwwByqnk0VEhdoQLrINRGiDm3htAQ68qmqXrRnS+eDcw3k7WTL5iTSETjuHhJxyxq9F5O8ceofDaypdI6/Q3Vxv0cO8eBRTsQ3020mQKVCHIzkdah6Djzpf21KIauui4i9OL7CLHUAKAxaOPbotC5RkPQrHrpFwN2Yt1EK4Xmv6M1TOrHYK3cLJB6uYnUGXrbuhyBe7ewrVG/GIwPluCE/f7282jcl5LgXvq1oJ+GYc1BF4FQ2DjMJTEbFLLymIgaqbRM1rErORVmm1TsDKh1Zz6kpi4wnLtb8FfrKpGKkqjx6c6ObPTYS6Mm9mGbnMzRk3Wz7dzWIhF30mk5qTB2+g1zXGEDVJoCMBdLDTj8dNrfisz5VrpEsMuI0t727gZyWzDUhiObtzUaWtL41hYMaYQPmUwfKbYePby7vIBn784/foBLnMCF/YrmORTWPWrgbTisqqDFbIuePPS0CxLuZKVVsESsD9rAsEsj8S1H3V/2HsiuB4n8am8bRqOPE5LagAzmQjij0bUBgDG8jSDBzLYO/MwT1iBVrY325CRZxzzZevwe/6BRjdVMDc7eaYWKp28wNByCwVFw60E6BO19iwruNZXgG8x1oXPIK6lrD9rkVau4aDOZ57Y1dKoykEZB1np0pyqM6X3O6jSIYrTM+Jz1KC6TO1SqR48sZAP4sh6/GEUWJ20GjcNCP/TqJ9bVktJHmilEYfiDUx1/uadx8PHncoEYiPPhGEajM1vh+I30qOAwDLAAvbMVPDt7c/j2Oa8Hnz26CJH0Xk8NKnC2Qg/EDayw0CZchHbrbBztr1adPm42uLb/QGGrimukRGgkEToDmevZ7GLWYBr3kiyae2vr2ho4DGeebWUOpcoSyO6dJuSHfm9KIAsV02suGZKNRs0BJ7B846xqcwrPta64fwyuvzkPlDl8vzhbwBzv/b0uMJ/lFUag+zIr5V3YDfGh0XG1BNI19hgqrhYGIsOHJoulx8qXJXKXxJIJqugTrmioW09gF21k8D4KsdI5WYfxr4ewvmE1CxVr8A4d27Gxf2p2m1c8TcdeK4TcKlxkswB82GKB0v2ihl7u7sH6SGdw/447DLepNpE0lqGxxgtYzjUW/2clAZOWnhzx7PKEpwknp5CkrjxY85gCOM3BnE3AYySL836ThXBvGLAJrCe6RDTWUy3DdOx32OHWD0+s/fPVrP2/fgH0o5/wgXaaSmrDeIVBOe+H7NVg4edtLH30BXCTiNJ6YtH5fCI9fnZV1/HxbYuOPy5uVhM1TGKlPT+vJvyTsD9boPj85yB4KqX+UJpZmO5Vy/9EIr7ibPOTprvpFqt+CDcKMZE2tKa+sX3xorDcVY6O3x9fHIuu+xdC7yhE
+sidebar_class_name: "delete api-method"
+info_path: docs/api/tracestory-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Organizations: destroy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/organizations/{organizationId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Delete an organization by ID.
+
+### Permissions
+Required: `organizations:delete`
+
+### Path Parameters
+- `organizationId`: The unique identifier of organization
+
+**Warning**: This action cannot be undone.
+
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./organizations-destroy.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./organizations-destroy.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./organizations-destroy.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

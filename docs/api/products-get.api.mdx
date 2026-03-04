@@ -1,0 +1,76 @@
+---
+id: products-get
+title: "Products: get"
+description: "Get a single product by ID."
+sidebar_label: "Products: get"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVltv2zYU/isHzEtryImTDEMnDAPc61Jsa5Ck60MSTLR4ZJ2WIlWScuIZ+u/DIeVbkqJ9XF4ik+f68TuXlQhy7kV+Lc6dVV0ZvLjNhG3RyUDWnCmRb27yOQaRCYW+dNTytcjFOwwgwZOZa4Q2ScJsCWevD2/MjTk4OIBzdA15T9b4G3OBXztyqHIo2rVdh1IVG2kZajiXTjYY0PkbM95Inqkih6saoTP0tUMghSZQRejAVmvnN0ZkwmPZOQpLkV+vxEuUDt20C7XIr2/720y0G/NRwMgGRS42XkQmiHNrZagfJfw9/yITbshR5MF1mAkflpodeGpajRxeWWMjRb4SYdnGm+DIzEUm8F5GmVz8fFLhLxJfoDqdTF6ok9NjJU/KF8ei5wwc+tYaj56NnEwm/G8/zuHVwGFwhAtU4LuyRO+rTuulyERpTUATWFO2raYyvvjRZ8/qq8cx2tlnjOm1jvkRKDn/h9RTiTwdzNlr0WcD3j+qE6X7B7c/qrx72se/TPw0OX4MF9ODXzOhAJUkjUpE6dOnpa2jf3eFYQxkfFdVVBKaAO2W9qKP8bcOSxmYF5XUHjPRYKgtl1iqrMi3XBytC+NotaFkH0ntFmvKdk6LXNQhtD4/OpItjb00ambvD4OTJfpg3fKwtI3IxEI6kjMdXytyh0xlI4IUItOuNhowPT8bmCFLZkafCXaZkj4+nDzC+QD2teG1LbsGTYjIpJqGfWz5kIvogWLn0cP7T1fw7P3lh7/gE87gyn5B8xwq60DumTiEqdZRi0sNffAw1BxIWEhNKloKrA9kYP+5apQK3aY9/W7vINjdIJGvjg9hNPowC5IMyGguhjMa3RgAGMOrBBIsbefAL33ABqRqyJAPTgbrwDpOCkKND8IHNKq1xBxxdkEKFXfMaMi6uTRDoIOj6NaDdAjkfYcK7ijU4FssqaISSi2p8UCm1J0iM4dClqXtDLdLkEZB0Xl0Z6nDnnBWZ1EUk2XG52JAcZPcVKkBvWCh2IOvGPBLURSpuRbQOqzoflB/a10jQ/5AM4ckDL9yquPPd2Ecffy26f174nw4htHowmocv5QeFUxjA4vQO6vh2cXL6avno1EOHz26BJH0nuYGFTir0UOoJTeBikx8CHK7ZZnsb8fTEDcb3JlZUFmtmSM1QitDQGegcOht50q8WraYyzICk8y9sk1jDUzjmWdbRZxvGRR3jgLyh0KN6SsyZtC8GGwCG02au3TwLL9uDfzdkOb6Mbh7cxnb9v79+mwNc3r3P6jCcllqTEAPNKvlAkEawPuW0g4AgRocMFTMFgaiwPu2SNRj5U81cpUkykRV9BkzGprOB7DrMjJ4l4RY6TJYh+mnhzixUS8jYw0u0LEdm+qnYbel5rY69qQQSqtwnc0a8P0Se+Oc5e0hQfvT5Bg+GjnQCxWD+ye/r5lzmZJJTWMTGmucMh1mpBQXfQ5/byVg1oVv9np2+dY6aDg5hUGS9mDNwxbAacpdumfgMTWLy2F5gfhuGLGJXY/HUWt9aGScgMPaslnP4In9bLUd8//TVW2Y4wHvw1GrJRnOMo631TAQr9ebmReZyLdb2m0mausDC6xWM+nxo9N9z8dfO3S8+91up1+cmoo8f28H8DexerZO/vl3s/hWDsOhNMs4hHXHv0QmvuByb9nsb/tMpJ4ag0z33OrasKP5aEfjUb5ZIN69uRJ9/x9qDiiC
+sidebar_class_name: "get api-method"
+info_path: docs/api/tracestory-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Products: get"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/products/{productId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Get a single product by ID.
+
+### Permissions
+Required: `products:read`
+
+### Path Parameters
+- `productId`: The unique identifier of product
+
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./products-get.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./products-get.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./products-get.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      
