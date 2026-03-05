@@ -25,14 +25,14 @@
     "docusaurus-plugin-openapi-docs": "^4.7.1",
     "docusaurus-theme-openapi-docs": "^4.7.1",
     "prism-react-renderer": "^2.3.0",
-    "react": "^18.2.0",
+    "react": "^19.2.4",
     "react-dom": "^18.2.0"
   },
   "devDependencies": {
     "@apidevtools/swagger-cli": "^4.0.4",
     "@docusaurus/module-type-aliases": "^3.9.2",
     "@docusaurus/tsconfig": "^3.9.2",
-    "@types/react": "^18.2.0",
+    "@types/react": "^19.2.14",
     "typescript": "^5.2.0"
   },
   "browserslist": {
