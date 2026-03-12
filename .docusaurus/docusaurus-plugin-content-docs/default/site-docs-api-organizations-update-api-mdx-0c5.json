@@ -5,7 +5,7 @@
   "source": "@site/docs/api/organizations-update.api.mdx",
   "sourceDirName": "api",
   "slug": "/api/organizations-update",
-  "permalink": "/docs/api/organizations-update",
+  "permalink": "/tracestory-api-docs/docs/api/organizations-update",
   "draft": false,
   "unlisted": false,
   "editUrl": null,
@@ -26,10 +26,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Organizations: search",
-    "permalink": "/docs/api/organizations-search"
+    "permalink": "/tracestory-api-docs/docs/api/organizations-search"
   },
   "next": {
     "title": "Product Schemas: list",
-    "permalink": "/docs/api/product-schemas-list"
+    "permalink": "/tracestory-api-docs/docs/api/product-schemas-list"
   }
 }

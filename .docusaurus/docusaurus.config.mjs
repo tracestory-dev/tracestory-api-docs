@@ -7,8 +7,11 @@ export default {
   "title": "Tracestory API",
   "tagline": "API Documentation",
   "favicon": "img/favicon.svg",
-  "url": "https://tracestory.github.io",
-  "baseUrl": "/",
+  "url": "https://tracestory-dev.github.io",
+  "baseUrl": "/tracestory-api-docs/",
+  "organizationName": "tracestory-dev",
+  "projectName": "tracestory-api-docs",
+  "trailingSlash": false,
   "onBrokenLinks": "warn",
   "markdown": {
     "format": "mdx",

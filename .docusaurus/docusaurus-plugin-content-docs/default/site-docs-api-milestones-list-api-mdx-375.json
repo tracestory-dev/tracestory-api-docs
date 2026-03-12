@@ -5,7 +5,7 @@
   "source": "@site/docs/api/milestones-list.api.mdx",
   "sourceDirName": "api",
   "slug": "/api/milestones-list",
-  "permalink": "/docs/api/milestones-list",
+  "permalink": "/tracestory-api-docs/docs/api/milestones-list",
   "draft": false,
   "unlisted": false,
   "editUrl": null,
@@ -26,10 +26,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Milestones: destroy",
-    "permalink": "/docs/api/milestones-destroy"
+    "permalink": "/tracestory-api-docs/docs/api/milestones-destroy"
   },
   "next": {
     "title": "Milestones: update",
-    "permalink": "/docs/api/milestones-update"
+    "permalink": "/tracestory-api-docs/docs/api/milestones-update"
   }
 }

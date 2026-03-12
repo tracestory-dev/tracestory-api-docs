@@ -75,10 +75,6 @@ paths:
 
   "/milestoneSchemas/{id}":
     $ref: "./resources/milestoneSchemas/show.yml"
-
-  "/qr/{id}":
-    $ref: "./resources/qr/_qrSchemas.yml"
-
 tags:
 - name: Organizations
 - name: Products

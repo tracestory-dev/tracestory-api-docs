@@ -5,7 +5,7 @@
   "source": "@site/docs/api/milestones-update.api.mdx",
   "sourceDirName": "api",
   "slug": "/api/milestones-update",
-  "permalink": "/docs/api/milestones-update",
+  "permalink": "/tracestory-api-docs/docs/api/milestones-update",
   "draft": false,
   "unlisted": false,
   "editUrl": null,
@@ -26,10 +26,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Milestones: list",
-    "permalink": "/docs/api/milestones-list"
+    "permalink": "/tracestory-api-docs/docs/api/milestones-list"
   },
   "next": {
     "title": "Organizations: create",
-    "permalink": "/docs/api/organizations-create"
+    "permalink": "/tracestory-api-docs/docs/api/organizations-create"
   }
 }

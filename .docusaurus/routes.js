@@ -3,187 +3,181 @@ import ComponentCreator from '@docusaurus/ComponentCreator';
 
 export default [
   {
-    path: '/__docusaurus/debug',
-    component: ComponentCreator('/__docusaurus/debug', '5ff'),
+    path: '/tracestory-api-docs/__docusaurus/debug',
+    component: ComponentCreator('/tracestory-api-docs/__docusaurus/debug', '6c1'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/config',
-    component: ComponentCreator('/__docusaurus/debug/config', '5ba'),
+    path: '/tracestory-api-docs/__docusaurus/debug/config',
+    component: ComponentCreator('/tracestory-api-docs/__docusaurus/debug/config', '0bf'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/content',
-    component: ComponentCreator('/__docusaurus/debug/content', 'a2b'),
+    path: '/tracestory-api-docs/__docusaurus/debug/content',
+    component: ComponentCreator('/tracestory-api-docs/__docusaurus/debug/content', '497'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/globalData',
-    component: ComponentCreator('/__docusaurus/debug/globalData', 'c3c'),
+    path: '/tracestory-api-docs/__docusaurus/debug/globalData',
+    component: ComponentCreator('/tracestory-api-docs/__docusaurus/debug/globalData', '1df'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/metadata',
-    component: ComponentCreator('/__docusaurus/debug/metadata', '156'),
+    path: '/tracestory-api-docs/__docusaurus/debug/metadata',
+    component: ComponentCreator('/tracestory-api-docs/__docusaurus/debug/metadata', '2d2'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/registry',
-    component: ComponentCreator('/__docusaurus/debug/registry', '88c'),
+    path: '/tracestory-api-docs/__docusaurus/debug/registry',
+    component: ComponentCreator('/tracestory-api-docs/__docusaurus/debug/registry', '6a4'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/routes',
-    component: ComponentCreator('/__docusaurus/debug/routes', '000'),
+    path: '/tracestory-api-docs/__docusaurus/debug/routes',
+    component: ComponentCreator('/tracestory-api-docs/__docusaurus/debug/routes', '638'),
     exact: true
   },
   {
-    path: '/docs',
-    component: ComponentCreator('/docs', 'b6c'),
+    path: '/tracestory-api-docs/docs',
+    component: ComponentCreator('/tracestory-api-docs/docs', '19d'),
     routes: [
       {
-        path: '/docs',
-        component: ComponentCreator('/docs', '668'),
+        path: '/tracestory-api-docs/docs',
+        component: ComponentCreator('/tracestory-api-docs/docs', '669'),
         routes: [
           {
-            path: '/docs',
-            component: ComponentCreator('/docs', '502'),
+            path: '/tracestory-api-docs/docs',
+            component: ComponentCreator('/tracestory-api-docs/docs', '9fa'),
             routes: [
               {
-                path: '/docs/api/milestone-schemas-list',
-                component: ComponentCreator('/docs/api/milestone-schemas-list', '8ea'),
+                path: '/tracestory-api-docs/docs/api/milestone-schemas-list',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/milestone-schemas-list', 'e30'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/milestone-schemas-show',
-                component: ComponentCreator('/docs/api/milestone-schemas-show', '7ca'),
+                path: '/tracestory-api-docs/docs/api/milestone-schemas-show',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/milestone-schemas-show', 'ea5'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/milestones-create',
-                component: ComponentCreator('/docs/api/milestones-create', '865'),
+                path: '/tracestory-api-docs/docs/api/milestones-create',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/milestones-create', 'ddf'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/milestones-destroy',
-                component: ComponentCreator('/docs/api/milestones-destroy', '84b'),
+                path: '/tracestory-api-docs/docs/api/milestones-destroy',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/milestones-destroy', '5f3'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/milestones-list',
-                component: ComponentCreator('/docs/api/milestones-list', '6b4'),
+                path: '/tracestory-api-docs/docs/api/milestones-list',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/milestones-list', '2ed'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/milestones-update',
-                component: ComponentCreator('/docs/api/milestones-update', '5a4'),
+                path: '/tracestory-api-docs/docs/api/milestones-update',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/milestones-update', '684'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/organizations-create',
-                component: ComponentCreator('/docs/api/organizations-create', '42c'),
+                path: '/tracestory-api-docs/docs/api/organizations-create',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/organizations-create', 'f72'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/organizations-destroy',
-                component: ComponentCreator('/docs/api/organizations-destroy', '8e5'),
+                path: '/tracestory-api-docs/docs/api/organizations-destroy',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/organizations-destroy', '6fa'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/organizations-get',
-                component: ComponentCreator('/docs/api/organizations-get', 'c23'),
+                path: '/tracestory-api-docs/docs/api/organizations-get',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/organizations-get', '2c8'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/organizations-list',
-                component: ComponentCreator('/docs/api/organizations-list', 'de0'),
+                path: '/tracestory-api-docs/docs/api/organizations-list',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/organizations-list', '126'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/organizations-search',
-                component: ComponentCreator('/docs/api/organizations-search', 'f4c'),
+                path: '/tracestory-api-docs/docs/api/organizations-search',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/organizations-search', 'e13'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/organizations-update',
-                component: ComponentCreator('/docs/api/organizations-update', 'a00'),
+                path: '/tracestory-api-docs/docs/api/organizations-update',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/organizations-update', 'dfd'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/product-schemas-list',
-                component: ComponentCreator('/docs/api/product-schemas-list', '311'),
+                path: '/tracestory-api-docs/docs/api/product-schemas-list',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/product-schemas-list', '286'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/products-copy',
-                component: ComponentCreator('/docs/api/products-copy', 'a0f'),
+                path: '/tracestory-api-docs/docs/api/products-copy',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/products-copy', '9c6'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/products-create',
-                component: ComponentCreator('/docs/api/products-create', '4f6'),
+                path: '/tracestory-api-docs/docs/api/products-create',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/products-create', 'f55'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/products-delete',
-                component: ComponentCreator('/docs/api/products-delete', 'dd4'),
+                path: '/tracestory-api-docs/docs/api/products-delete',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/products-delete', '111'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/products-get',
-                component: ComponentCreator('/docs/api/products-get', '224'),
+                path: '/tracestory-api-docs/docs/api/products-get',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/products-get', 'ba0'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/products-list',
-                component: ComponentCreator('/docs/api/products-list', '2e8'),
+                path: '/tracestory-api-docs/docs/api/products-list',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/products-list', 'a54'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/products-update',
-                component: ComponentCreator('/docs/api/products-update', '09c'),
+                path: '/tracestory-api-docs/docs/api/products-update',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/products-update', 'bd3'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/qr',
-                component: ComponentCreator('/docs/api/qr', '7b0'),
+                path: '/tracestory-api-docs/docs/api/tracestory-api',
+                component: ComponentCreator('/tracestory-api-docs/docs/api/tracestory-api', 'a2e'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/api/tracestory-api',
-                component: ComponentCreator('/docs/api/tracestory-api', '604'),
+                path: '/tracestory-api-docs/docs/intro',
+                component: ComponentCreator('/tracestory-api-docs/docs/intro', 'b11'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/intro',
-                component: ComponentCreator('/docs/intro', '13e'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/use-cases',
-                component: ComponentCreator('/docs/use-cases', 'f6b'),
+                path: '/tracestory-api-docs/docs/use-cases',
+                component: ComponentCreator('/tracestory-api-docs/docs/use-cases', '178'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               }
@@ -194,8 +188,8 @@ export default [
     ]
   },
   {
-    path: '/',
-    component: ComponentCreator('/', 'e5f'),
+    path: '/tracestory-api-docs/',
+    component: ComponentCreator('/tracestory-api-docs/', 'ffa'),
     exact: true
   },
   {

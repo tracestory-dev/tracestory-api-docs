@@ -5,7 +5,7 @@
   "source": "@site/docs/api/products-list.api.mdx",
   "sourceDirName": "api",
   "slug": "/api/products-list",
-  "permalink": "/docs/api/products-list",
+  "permalink": "/tracestory-api-docs/docs/api/products-list",
   "draft": false,
   "unlisted": false,
   "editUrl": null,
@@ -26,10 +26,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Products: get",
-    "permalink": "/docs/api/products-get"
+    "permalink": "/tracestory-api-docs/docs/api/products-get"
   },
   "next": {
     "title": "Products: update",
-    "permalink": "/docs/api/products-update"
+    "permalink": "/tracestory-api-docs/docs/api/products-update"
   }
 }

@@ -5,7 +5,7 @@
   "source": "@site/docs/api/organizations-get.api.mdx",
   "sourceDirName": "api",
   "slug": "/api/organizations-get",
-  "permalink": "/docs/api/organizations-get",
+  "permalink": "/tracestory-api-docs/docs/api/organizations-get",
   "draft": false,
   "unlisted": false,
   "editUrl": null,
@@ -26,10 +26,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Organizations: destroy",
-    "permalink": "/docs/api/organizations-destroy"
+    "permalink": "/tracestory-api-docs/docs/api/organizations-destroy"
   },
   "next": {
     "title": "Organizations: list",
-    "permalink": "/docs/api/organizations-list"
+    "permalink": "/tracestory-api-docs/docs/api/organizations-list"
   }
 }

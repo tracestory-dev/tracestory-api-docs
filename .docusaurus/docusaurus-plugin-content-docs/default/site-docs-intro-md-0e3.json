@@ -5,7 +5,7 @@
   "source": "@site/docs/intro.md",
   "sourceDirName": ".",
   "slug": "/intro",
-  "permalink": "/docs/intro",
+  "permalink": "/tracestory-api-docs/docs/intro",
   "draft": false,
   "unlisted": false,
   "tags": [],
@@ -13,11 +13,11 @@
   "frontMatter": {},
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "Qr/{id}",
-    "permalink": "/docs/api/qr"
+    "title": "Products: update",
+    "permalink": "/tracestory-api-docs/docs/api/products-update"
   },
   "next": {
     "title": "Use Cases",
-    "permalink": "/docs/use-cases"
+    "permalink": "/tracestory-api-docs/docs/use-cases"
   }
 }

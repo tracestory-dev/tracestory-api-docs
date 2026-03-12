@@ -5,7 +5,7 @@
   "source": "@site/docs/api/tracestory-api.info.mdx",
   "sourceDirName": "api",
   "slug": "/api/tracestory-api",
-  "permalink": "/docs/api/tracestory-api",
+  "permalink": "/tracestory-api-docs/docs/api/tracestory-api",
   "draft": false,
   "unlisted": false,
   "editUrl": null,
@@ -24,6 +24,6 @@
   "sidebar": "tutorialSidebar",
   "next": {
     "title": "Milestone Schemas: list",
-    "permalink": "/docs/api/milestone-schemas-list"
+    "permalink": "/tracestory-api-docs/docs/api/milestone-schemas-list"
   }
 }

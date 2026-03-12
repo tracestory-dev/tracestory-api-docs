@@ -5,7 +5,7 @@
   "source": "@site/docs/api/products-copy.api.mdx",
   "sourceDirName": "api",
   "slug": "/api/products-copy",
-  "permalink": "/docs/api/products-copy",
+  "permalink": "/tracestory-api-docs/docs/api/products-copy",
   "draft": false,
   "unlisted": false,
   "editUrl": null,
@@ -26,10 +26,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Product Schemas: list",
-    "permalink": "/docs/api/product-schemas-list"
+    "permalink": "/tracestory-api-docs/docs/api/product-schemas-list"
   },
   "next": {
     "title": "Products: create",
-    "permalink": "/docs/api/products-create"
+    "permalink": "/tracestory-api-docs/docs/api/products-create"
   }
 }

@@ -5,7 +5,7 @@
   "source": "@site/docs/api/organizations-create.api.mdx",
   "sourceDirName": "api",
   "slug": "/api/organizations-create",
-  "permalink": "/docs/api/organizations-create",
+  "permalink": "/tracestory-api-docs/docs/api/organizations-create",
   "draft": false,
   "unlisted": false,
   "editUrl": null,
@@ -26,10 +26,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Milestones: update",
-    "permalink": "/docs/api/milestones-update"
+    "permalink": "/tracestory-api-docs/docs/api/milestones-update"
   },
   "next": {
     "title": "Organizations: destroy",
-    "permalink": "/docs/api/organizations-destroy"
+    "permalink": "/tracestory-api-docs/docs/api/organizations-destroy"
   }
 }

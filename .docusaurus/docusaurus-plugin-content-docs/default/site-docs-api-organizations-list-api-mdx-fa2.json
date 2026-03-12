@@ -5,7 +5,7 @@
   "source": "@site/docs/api/organizations-list.api.mdx",
   "sourceDirName": "api",
   "slug": "/api/organizations-list",
-  "permalink": "/docs/api/organizations-list",
+  "permalink": "/tracestory-api-docs/docs/api/organizations-list",
   "draft": false,
   "unlisted": false,
   "editUrl": null,
@@ -26,10 +26,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Organizations: get",
-    "permalink": "/docs/api/organizations-get"
+    "permalink": "/tracestory-api-docs/docs/api/organizations-get"
   },
   "next": {
     "title": "Organizations: search",
-    "permalink": "/docs/api/organizations-search"
+    "permalink": "/tracestory-api-docs/docs/api/organizations-search"
   }
 }
