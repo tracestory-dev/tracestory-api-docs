@@ -44,6 +44,23 @@ Add the token to the `Authorization` header with `Bearer` prefix:
 Authorization: Bearer <your-jwt-token>
 ```
 
+### X-Audience Header
+
+All API requests also require an `X-Audience` header to identify your integration:
+
+```
+X-Audience: AUDIENCE_ID
+```
+
+The `AUDIENCE_ID` will be provided by customer support. Contact [support@tracestory.com](mailto:support@tracestory.com) to obtain your audience identifier.
+
+### Example Request with Headers
+
+```bash
+curl -X GET "https://api.tracestory.com/organizations?page=1" \
+  -H "Authorization: Bearer <your-jwt-token>" \
+  -H "X-Audience: <your-audience-id>"
+```
 ### Token Requirements
 
 - Tokens are issued by Zitadel with claims including `accountId` and `userId`
