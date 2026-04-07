@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@apidevtools/swagger-cli": "^4.0.4",
-    "@docusaurus/module-type-aliases": "^3.9.2",
+    "@docusaurus/module-type-aliases": "^3.10.0",
     "@docusaurus/tsconfig": "^3.9.2",
     "@types/react": "^18.2.0",
     "typescript": "^5.2.0"
